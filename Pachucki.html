@@ -1,0 +1,1502 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>full</title>
+  <style>
+
+html {
+color: #1a1a1a;
+background-color: #fdfdfd;
+}
+body {
+margin: 0 auto;
+max-width: 36em;
+padding-left: 50px;
+padding-right: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+hyphens: auto;
+overflow-wrap: break-word;
+text-rendering: optimizeLegibility;
+font-kerning: normal;
+}
+@media (max-width: 600px) {
+body {
+font-size: 0.9em;
+padding: 12px;
+}
+h1 {
+font-size: 1.8em;
+}
+}
+@media print {
+html {
+background-color: white;
+}
+body {
+background-color: transparent;
+color: black;
+font-size: 12pt;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+}
+p {
+margin: 1em 0;
+}
+a {
+color: #1a1a1a;
+}
+a:visited {
+color: #1a1a1a;
+}
+img {
+max-width: 100%;
+}
+svg {
+height: auto;
+max-width: 100%;
+}
+h1, h2, h3, h4, h5, h6 {
+margin-top: 1.4em;
+}
+h5, h6 {
+font-size: 1em;
+font-style: italic;
+}
+h6 {
+font-weight: normal;
+}
+ol, ul {
+padding-left: 1.7em;
+margin-top: 1em;
+}
+li > ol, li > ul {
+margin-top: 0;
+}
+blockquote {
+margin: 1em 0 1em 1.7em;
+padding-left: 1em;
+border-left: 2px solid #e6e6e6;
+color: #606060;
+}
+code {
+font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+font-size: 85%;
+margin: 0;
+hyphens: manual;
+}
+pre {
+margin: 1em 0;
+overflow: auto;
+}
+pre code {
+padding: 0;
+overflow: visible;
+overflow-wrap: normal;
+}
+.sourceCode {
+background-color: transparent;
+overflow: visible;
+}
+hr {
+border: none;
+border-top: 1px solid #1a1a1a;
+height: 1px;
+margin: 1em 0;
+}
+table {
+margin: 1em 0;
+border-collapse: collapse;
+width: 100%;
+overflow-x: auto;
+display: block;
+font-variant-numeric: lining-nums tabular-nums;
+}
+table caption {
+margin-bottom: 0.75em;
+}
+tbody {
+margin-top: 0.5em;
+border-top: 1px solid #1a1a1a;
+border-bottom: 1px solid #1a1a1a;
+}
+th {
+border-top: 1px solid #1a1a1a;
+padding: 0.25em 0.5em 0.25em 0.5em;
+}
+td {
+padding: 0.125em 0.5em 0.25em 0.5em;
+}
+header {
+margin-bottom: 4em;
+text-align: center;
+}
+#TOC li {
+list-style: none;
+}
+#TOC ul {
+padding-left: 1.3em;
+}
+#TOC > ul {
+padding-left: 0;
+}
+#TOC a:not(:hover) {
+text-decoration: none;
+}
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+table {
+display: table; overflow: auto;
+max-width: 100%;
+border-collapse: collapse;
+page-break-inside: avoid;
+}
+table th {
+text-align: center;
+font-weight: bold;
+}
+table td,table th {
+border: 1px solid #dfe2e5;
+padding: 6px 13px;
+}
+table tr {
+background-color: #fff;
+border-top: 1px solid #c6cbd1;
+}
+table tr:nth-child(2n) {
+background-color: #f6f8fa;
+}
+</style>
+</head>
+<body>
+<p><img role="img" aria-label="image" src="data:image/jpeg;base64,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" alt="image" /></p>
+<p>Cultural Holes: Beyond Relationality in Social Networks and
+Culture</p>
+<p>Author(s): Mark A. Pachucki and Ronald L. Breiger</p>
+<p>Source: Annual Review of Sociology, 2010, Vol. 36 (2010),
+pp. 205-224</p>
+<p>Published by: Annual Reviews</p>
+<p>Stable URL: https://www.jstor.org/stable/25735075</p>
+<h2 id="accessibility-support">Accessibility support:</h2>
+<p>If you experience accessibility issues with this file, report them
+here</p>
+<p>JSTOR is a not-for-profit service that helps scholars, researchers,
+and students discover, use, and build upon a wide range of content in a
+trusted digital archive. We use information technology and tools to
+increase productivity and .facilitate new forms of scholarship. For more
+information about JSTOR, please contact support@jstor.org</p>
+<p>Your use of the JSTOR archive indicates your acceptance of the Terms
+&amp; Conditions of Use, available at https://about.jstor.org/terms</p>
+<p>Annual Reviews is collaborating with JSTOR to digitize, preserve and
+extend access to Annual Review of Sociology</p>
+<h1 id="cultural-holes-beyond-relationality-in-social-networks-and-culture">Cultural
+Holes: Beyond Relationality in Social Networks and Culture</h1>
+<p>Mark A. Pachucki
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>1</mn></msup><annotation encoding="application/x-tex">^{1}</annotation></semantics></math>
+and Ronald L. Breiger
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^{2}</annotation></semantics></math></p>
+<p>Annu. Rev. Sociol. 2010. 36:205–24</p>
+<p>The Annual Review of Sociology is online at soc.annualreviews.org</p>
+<p>First published online as a Review in Advance on April 20, 2010</p>
+<p>This article’s doi: 10.1146/annurev.soc.012809.102615</p>
+<p>Copyright © 2010 by Annual Reviews. All rights reserved</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>1</mn></msup><annotation encoding="application/x-tex">^{1}</annotation></semantics></math>
+Department of Sociology, Harvard University, Cambridge, Massachusetts
+02138; email: pachucki@fas.harvard.edu</p>
+<p>0360-0572/10/0811-0205$20.00</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^{2}</annotation></semantics></math>
+Department of Sociology, University of Arizona, Tucson, Arizona 85721;
+email: breiger@arizona.edu</p>
+<p>Key Words</p>
+<p>interaction, meaning, structure, boundaries, local practices</p>
+<h2 id="abstract">Abstract</h2>
+<p>A burgeoning literature spanning sociologies of culture and social
+network methods has for the past several decades sought to explicate the
+relationships between culture and connectivity. A number of promising
+recent moves toward integration are worthy of review, comparison,
+critique, and synthesis. Network thinking provides powerful techniques
+for specifying cultural concepts ranging from narrative networks to
+classification systems, tastes, and cultural repertoires. At the same
+time, we see theoretical advances by sociologists of culture as
+providing a corrective to network analysis as it is often portrayed, as
+a mere collection of methods. Cultural thinking complements and sets a
+new agenda for moving beyond predominant forms of structural analysis
+that ignore action, agency, and intersubjective meaning. The notion of
+“cultural holes” that we use to organize our review points both to the
+cultural contingency of network structure and to the increasingly
+permeable boundary between studies of culture and research on social
+networks.</p>
+<p>Culture: refers in our usage not to national character or ultimate
+values, but rather to meanings, local practices, discourse, repertoires,
+and norms</p>
+<p>Structuralism: the privileging of structure (as against culture, for
+example) in explanations of social life and behavior</p>
+<p>Structure: refers in our usage to patterning of social connections
+among individuals, among groups and other aggregates, and between
+levels</p>
+<p>Cultural hole: contingencies of meaning, practice, and discourse that
+enable social structure and structural holes; four aspects are
+identified in this review</p>
+<p>Structural hole: the lack of ties between contacts of an actor who
+tend to be connected only through ties to that actor</p>
+<h2 id="introduction">INTRODUCTION</h2>
+<p>The oft-proclaimed breakthrough in the 1970s that “firmly
+established” social network analysis as a method of structural analysis
+(Scott 2000, pp. 33–37) defined itself in opposition to culture. In the
+1970s, the term “culture” implied culture writ large, as national
+character or the ultimate values of a society, whereas today it is more
+likely to refer to local practices and meanings, discourse, and
+repertoires. Although it is more common today to formally analyze social
+ties within and between social groups with an awareness of and even
+appreciation for the possibilities and nuances of culture, such ideas
+were rarely engaged in an explicit fashion during the strong
+structuralism of the 1970s. In a highly influential paper from the
+earlier period, White et al. (1976) announced, “[t]he cultural and
+social-psychological meanings of actual ties are largely bypassed…. We
+focus instead on interpreting the patterns among types of tie” (p. 734).
+Blau (1977a, p. 245) proclaimed that, “social structure is not culture.”
+These sentiments have had a long half-life, and a form of historical
+path dependency combined with the counterproductive and superficial
+culture-versus-structure dichotomy have contributed to a lack of
+conceptual clarity.</p>
+<p>In this review, we argue that contemporary work on culture (commonly
+instantiated by, e.g., meanings, local practices, discourse,
+repertoires, and norms) and social networks (often operationalized by
+dyadic social ties, homophily, actor nodes, dual networks of persons and
+groups, and social position) can for important purposes be usefully seen
+as mutually constitutive and coevolving with common roots in relational
+thinking. However, much empirical analysis has tended to treat these
+domains as discrete realms rather than together. Indeed, with few
+exceptions until recent decades, the perspective advanced by cultural
+sociologists that sees culture as a dynamic process of meaning-making
+has not been matched by empirical social network analysis of how this
+dynamism influences, and is influenced by, the structure of social ties,
+either at the egocentric or wholenetwork level. Likewise, the relational
+perspective often advanced by social network scholars which privileges
+dimensions of connectivity and social position typically fails to
+account for the range in social meanings by which individuals understand
+and construct their world, or the full range of materials, resources,
+and ideas that may flow across such connections.</p>
+<p>We are far from the first to recognize either the affinities or the
+disjunctions between culture and social network perspectives, but to
+date there has not been a synthesis of such ideas.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>1</mn></msup><annotation encoding="application/x-tex">^{1}</annotation></semantics></math>
+Although our aim in this review is to be as comprehensive as possible,
+by necessity we restrict ourselves to sociological inquiry that
+substantially crosscuts culture and network dimensions. We thus narrow
+our attention to research that explicitly engages formal network methods
+or social network data in service of the analysis of culture, as well as
+research grounded in culture that interrogates relational network
+contexts. With few exceptions, we bypass research that simply
+incorporates a network attribute, network effect, or similar parameter
+in a regression modeling framework.</p>
+<p>After a review of recent scholarship, we introduce the heuristic of
+cultural holes, which could be considered as dual to the concept of
+“structural holes” (Burt 1992), according to which certain types of
+local mediation in network structure serve to channel information in
+particular ways. Our introduction of this idea does two kinds of work
+for us. In the first sense, we explain how each thematic area of
+intellectual overlap might be thought to serve as a bridge between
+subcultures of academic scholarship, in effect spanning a disciplinary
+structural hole. In an alternate sense, however, we provoke the idea
+that the notion of bridging in the predominant social network definition
+may be usefully reconceptualized as having a great deal of cultural
+contingency. Going further, we portray recent work as showing how
+culture prods, evokes, and constitutes social networks in ways that may
+be envisioned and modeled by new analytic methods. We close with a
+discussion of how thinking in this way may help to productively address
+unresolved questions faced by current researchers.</p>
+<h2 id="spanning-the-boundary-between-networks-and-culture">SPANNING THE
+BOUNDARY BETWEEN NETWORKS AND CULTURE</h2>
+<p>To posit antagonistic camps of culture and network perspectives would
+be to construct a false dichotomy, and so we wish to avoid any such
+fallacy. Among sociologists, attention to culture has often been
+accompanied by a deeply relational perspective on social life. This
+trend could reasonably be traced through to a wide range of theories,
+such as those advanced by Simmel on social meaning, reciprocity, and
+interaction (Simmel 1971); Tarde (1899) on homophily, social influence,
+and diffusion; Von Wiese on action in the context of network relations
+(Von Wiese &amp; Becker 1932); Blau (1977b) on crosscutting social
+circles (see also “Blau space” as described by McPherson &amp;
+Ranger-Moore 1991); Elias (1978) on figurational (or process) sociology;
+DiMaggio (1987) on genres and structural equivalence; and Bourdieu
+(1993) on fields and social relations. But not until recent decades has
+a critical mass of network scholars and sociologists of culture started
+to become attuned to—and to self-consciously grapple with—the range of
+challenges faced by one another in empirical analysis. We see these as
+developments worthy of further investigation.</p>
+<p>Explicit critiques of network explanation issuing from cultural
+discourses have highlighted ideas that network analysis tends to obscure
+or simplify. Fine &amp; Kleinman (1979), for instance, stress the need
+for network scholars of diffusion to take meaning and symbolic
+interaction into account, utilizing concepts familiar to network
+scholars—multiple group membership, weak ties, structural roles, and
+media diffusion—and explain how they function as cultural interlocks.
+Brint (1992) similarly takes a stand against the minimization of
+cultural explanation, offering a critique positing that the highly
+structuralist school of early network thinking tended to defocalize
+culture in order to make social structure more amenable to analysis. In
+downplaying the embeddedness of culture in this way, Brint argues,
+network scholars undermine their ability to make inference from purely
+structural explanations (Brint 1992, pp. 199–200).</p>
+<p>A focus on the roles of discourse has become increasingly prominent
+in network analysis as well. One claim along these lines is that social
+networks are essentially discursive and, hence, in essence cultural
+products that should be analyzed with reference to construction of
+meaning (Somers 1994, Mische 2003, Spillman 2005). Emirbayer &amp;
+Goodwin (1994) describe how cultural discourses help to construct
+networks of relationships, and they take issue with the propensity of
+network thinking to ignore actors’ identities, agency, and history in
+accounting for change. In their view, microlevel attention to dynamics
+of discourse and events is essential to understanding macrolevel
+structure because cultural discourses are embedded within network
+patterns of social relationships. Emirbayer (1997) further explicates
+the need for more finely specified relational methods and challenges
+scholars to focus on boundaries, network dynamics, and causality [the
+title of this review is, in part, a dialogue with Emirbayer’s (1997)
+agenda-setting call to action].</p>
+<p>Even amid critiques of deeply structuralist network thinking, some
+cultural thinkers began to more purposively illustrate affinities
+between these realms; indeed, some even began to incorporate network
+methods in theorizing culture. In exploring meaning-making, Fine &amp;
+Kleinman (1983) advance the claim that a network perspective less
+burdened with heavy</p>
+<p>Relationality: an emphasis on dynamic processes of connections and
+transactions, as opposed to substances and isolated individuals</p>
+<p>Tastes: cultural preferences that distinguish and unify both
+individuals and groups and that can be publicly expressed or privately
+held</p>
+<p>structuralism shares a similarly relational perspective to symbolic
+interactionist approaches. With attention to this relationality, they
+suggest that action in causal explanation can be more finely specified
+by scrutiny of multiple meanings, expectations, and change over time:
+“Understanding actors’ meanings is crucial for any analysis of social
+structure. Researchers must examine respondents’ meanings and the
+networks of which they are a part” (p. 106). In a foundational piece on
+culture, classification, and meaning-making, DiMaggio (1987) adopts the
+network logic of structural equivalence to highlight “processes by which
+genre distinctions are created, ritualized, and eroded, and processes by
+which tastes are produced as part of the sense-making and
+boundary-defining activities of social groups” (p. 441). Both articles
+illustrate different types of deliberate engagement beginning to take
+place.</p>
+<p>During the same decade, anomalies arising within network analysis
+pushed investigators to consider taste, cognition, and
+identity—previously ignored in structural analysis of networks. A
+concern for understanding patterns of shared tastes led Carley (1986) to
+develop a “constructuralist” model of relationships between symbols of
+cultural importance. Subsequent developments have helped to shed light
+on taste homophily and group formation (Mark 1998, 2003; McPherson et
+al. 2001). A major intersection of network and cultural thinking was
+traversed in White’s upending and reconceptualization of network theory
+in Identity and Control (1992, 2008). In sharp contrast to 1970s
+structuralism, White uses the mechanisms of identity formation and
+narrative to explain how actors in social space maintain and move
+between social positions. White suggests that scholars should heed how
+individuals interact with different publics and advocates looking at
+action in “netdoms” (network domains). In contrast to his earlier
+research on vacancy chains (White 1970) and structural equivalence
+(White et al. 1976, Boorman &amp; White 1976), in Identity and Control
+White makes the claims that agency is “the dynamic face of
+networks,”</p>
+<p>that “stories describe the ties in networks,” and that “a social
+network is a network of meanings” (White 1992, pp. 65, 67, 245, 315).
+Despite critics who claim that, in White’s Identity and Control
+approach, it is social structure rather than culture that “often turns
+out to be the first among equals” (Emirbayer 2004, p. 8), the work has
+stimulated a great deal of fresh theorizing by White and collaborators
+about culture and networks (White 2007; White &amp; Godart 2007; Mohr
+&amp; White 2008; White et al. 2007, 2008).</p>
+<p>Other theorists have in their own distinctive work incorporated
+insights from this approach, such as Fuchs’s (2001) advancement of
+theories of interaction that conceive of networks as helping to
+construct the world around us, McFarland &amp; Pals’s (2005) social
+psychological analysis of network effects and identity change, and
+Collins’s (2003, 2004) theorization of how interaction in networks is
+deeply implicated in local microcultures. With respect to our own
+agenda, we note that White &amp; Godart (2007, pp. 2, 17) explicitly
+reject conceiving of the relation between structure and culture as
+“interdependent yet autonomous,” preferring instead to view both
+structure and culture, social networks and discursive forms, as
+second-order processes that need to be accounted for by the dynamics of
+identity and control among network domains. Alternative theorization of
+interaction, local meaning, and networks can be seen in work on group
+styles, in part extending a Goffmanian perspective (Eliasoph &amp;
+Lichterman 2002), and in network contexts extending Blau’s work
+(Entwistle et al. 2007).</p>
+<p>A significant boon to thinking about culture and networks in terms of
+one another came from the formation of a working group on “meaning and
+measurement” within the American Sociological Association’s Sociology of
+Culture section, which led to an important volume of articles (DiMaggio
+1994). From this collection, substantive conceptual and methodological
+discussions have been extended regarding the duality of culture and
+practices (Mohr &amp; Duquenne 1997, Mohr 1998, Breiger &amp; Mohr 2004,
+Mohr &amp; White 2008). Although unquestionably dominated by network
+scholars, the continued growth since the 1970s of the International
+Network for Social Network Analysis (INSNA) has provided a venue for the
+percolation of ideas (for a short history, see Wellman 2000). And
+network thinking has permeated much of sociology’s broader terrain (for
+reviews, see Gartrell 1987 on social evaluation, Scott 1991 on corporate
+power, Podolny &amp; Page 1998 on organization, Lin 1999 on status
+attainment, Watts 2004 and Borgatti et al. 2009 on interdisciplinary
+network research, Smith &amp; Christakis 2008 on health).</p>
+<h2 id="moving-beyond-relationality">MOVING BEYOND RELATIONALITY</h2>
+<p>A growing body of recent work has instantiated and developed the core
+idea we advance here—namely, that networks and culture are mutually
+constitutive and so deserve deeper analytic consideration in light of
+one another. We review several areas of thematic focus emergent in the
+sociological landscape and describe developments in narrative networks
+and textual analysis; the civic sphere; relational organizing
+principles, such as fields and actor networks; and taste. Although we
+strive to delineate major lines of significant contributions, no such
+effort can be exhaustive. Indeed, recent theoretical syntheses on
+relational approaches highlight the timeliness of considering culture
+and social networks in a variety of forums, from modeling institutions
+and organizations (Mohr &amp; White 2008) to meaning structures (Fuhse
+2009).
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>2</mn></msup><annotation encoding="application/x-tex">^{2}</annotation></semantics></math></p>
+<h2 id="narrative-networks-and-textual-analysis">Narrative Networks and
+Textual Analysis</h2>
+<p>One area of productive overlap concerns the analysis of cultural
+discourse using network concepts and relational methods. This
+perspective sees stories, textual accounts, and conversations as
+culturally and historically embedded. Scholars in this realm illustrate
+how narrative can serve to describe, construct, and transform a web of
+relationships. Franzosi (1998, 2004) explains how a shift toward
+narrative thinking involving actors, actions, and temporally ordered
+events departs from more traditional structural analysis methods. He
+takes pains to specify that the difference is not merely methodological,
+but epistemological and intimately connected with human agency: “[A]
+view of social reality fundamentally based on narrative data shifts
+sociologists’ concerns away from variables to actors, away from
+regression-based statistical models to networks, and away from a
+variable-based conception of causality to narrative sequences” (Franzosi
+1998, p. 527).</p>
+<p>Those who analyze text (i.e., stories, narratives, correspondence)
+share much with those who focus on discursive communication and
+conversation. Somers’s work exemplifies these ideas in a synthetic way,
+not merely borrowing items from a network approach, but rather creating
+a new orientation in dialogue with network and other relational
+approaches. In a study of citizenship practices among eighteenth-century
+English working communities, for example, Somers (1993) seeks a
+sociology of relationships among public spheres, community associational
+life, and patterns of political culture; in her vision, a social network
+seems a natural way of thinking about these issues. Elsewhere, she
+explains that narrativity is a relational concept: “A relational setting
+is a pattern of relationships among institutions, public narratives, and
+social practices. As such it is a relational matrix, a social network”
+(Somers 1994, p. 626).</p>
+<p>Elements of narrative do not have equal weight—some elements may be
+more causally consequential than others. Bearman et al. </p>
+<ol start="1999" type="1">
+<li>examine life stories from Chinese villagers involved in the
+Communist revolution, coding narrative clauses as arcs connecting
+elements of a story. By analyzing the temporal dependency of elements
+within villagers’ narratives, the authors provide a compelling account
+of how certain elements in a narrative have more potential to break the
+causal flow leading to the observed outcome. Narratives also organize
+social meanings and, in particular, meanings surrounding social
+identity. Using life-historical narratives, Bearman &amp; Stovel (2000)
+explore the process through which individuals adopted a Nazi identity.
+By examining relationships within and between texts using network
+methods, they analytically distinguish becoming and being a Nazi,
+highlighting the implications of this distinction for narrative
+structure in a way that avoids researcher imputation of motive.</li>
+</ol>
+<p>In a comparative analysis of how story fragments vary across Croatian
+and Italian narrative networks, Smith (2007) illustrates how boundary
+elements in a common Istrian heritage can reconfigure relationships
+because of multivocality of meaning. As she writes, “When we communicate
+personal, organizational or national histories to others, we often
+employ narratives through which we interpret certain events and cultural
+dispositions” (p. 24). This type of network analysis demonstrates that
+an Italian narrative of victimization is both structurally and
+meaningfully distinct from the Croatian narrative of interethnic harmony
+and tolerance; nonetheless, as Smith shows, overlapping elements in the
+two narratives allow them to be bridged.</p>
+<p>Cultural cues help us make decisions about how to initiate, or
+accept, social ties, whose meanings are multiple and change over time;
+these cues are often observable in discursive patterns. McLean (2007)
+examines cues surrounding kinship, status, trust, respect, and loyalty
+in renaissance Italian patronage letters. In McLean’s view, individuals
+do a great deal of active cultural work to mediate relationships and, in
+turn, their networks. Using these interactive narratives as a site for
+investigating cultural frames and practices, he actively seeks to locate
+culture as it unfolds over time in a highly networked setting. McLean
+advocates for a more balanced analysis with the claim that “network
+analysis has often fallen prey to an oversocialized and static
+conception of networks, treating network ties as simply constitutive of
+identities, without examining how they become constituted and how they
+are negotiated over time” (p. 16).</p>
+<p>Studies concerned with implications of live conversation, discussion,
+and interaction also animate the study of discourse (e.g., Bearman &amp;
+Parigi 2004). Further, actors’ awareness of their own positions within
+discussion networks—and consequences of this awareness—is also timely.
+By conducting life-history interviews with individuals who make a
+conversion to evangelical Christianity, Smilde (2005) qualitatively
+examines how individuals make sense of the roles their network
+affiliates have in the conversion process. In doing so, he documents how
+a lucid intersubjective meaning frame and lack of ambiguity in
+Venezuelan evangelicalism help adherents sync their meaning structures
+and discourse, providing suggestive evidence that challenges explicitly
+structural explanations of networks that minimize actor agency.</p>
+<p>The analysis of discussion networks over time presents its own set of
+challenges. In a study of conversation among business executives, Gibson
+(2005) tackles the problem of relating microinteraction dynamics to
+network structure by analyzing participation shifts in conversation
+patterns statistically. In describing how social influence operates at
+the level of the encounter, he unpacks how discourse can change a
+relationship, concluding that “the translation of networks into
+interaction may, and perhaps must, entail some simplification or
+distortion of network relations” (Gibson 2005, p. 1563).</p>
+<p>Understanding how interaction and discourse unfold in space further
+complicates matters. Crossley (2009) uses social network methods to
+describe the emergence of the punk music scene in 1970s Manchester by
+enumerating a network of relationships between musicians, nonmusicians,
+and corporate actors. Doing so allows him to explore several interacting
+mechanisms of network formation that may have been responsible for the
+emergence of the punk scene in that particular historical moment. Neff
+(2005) analyzes reportage of social events in the spatial context of the
+Silicon Alley technology sector in New York City between 1996 and 2002.
+Asserting that “the relational richness of social ties must be studied
+simultaneously with the structures that organize industries” (p. 150),
+Neff’s relational analysis of geographic shifts in social events
+demonstrates that the locus of informal action had changed.</p>
+<p>Although these authors point to the challenges of relational analysis
+of different aspects of narrative, it is also worth remembering that
+narratives themselves are imperfect sites of a dynamic process
+connecting reader, writer, history, and text. McLean makes this point in
+the context of Florentine patronage when he says, “Letters, or sets of
+letters, like relationships, are not static objects: they flow, they
+narrate a story, they pose contrasts. In short, they dynamically
+construct a relationship and an image of the letter-writer” (McLean
+2007, p. 121). Ewick &amp; Silbey (2003) echo this sentiment when they
+explain that, “[c]onstructed through transactions between speaker and
+audience, text and reader, narratives are always collaborative
+productions offered within overlapping relational contexts”
+(p. 1343).</p>
+<h2 id="civic-society">Civic Society</h2>
+<p>Research on civic life has been an area where sociologists have
+increasingly gained analytic traction from the use of social network
+approaches. Like scholarship on narrative, a sizeable amount of work on
+civic organization is concerned with communication patterns across
+dynamic relationships, while more strongly emphasizing distinctions
+between multiple identities, interaction between public and private
+modes of social life, and emergent publics. One concise way of
+theorizing this civic concept is to imagine a public as a communicative
+site that emerges at the points of connection among social and cognitive
+networks (Ikegami 2000). In a careful and far-reaching historical study
+of ancient Japan, Ikegami (2005) illustrates how aesthetic practices
+surrounding the arts enabled and encouraged the connections made between
+individuals across social boundaries. These connections also provided
+opportunities for cross-fertilization of publics and different cultural
+styles. By tracing shifts in different forms of private and public
+voluntary associations in and around the period of the rise of the
+Tokugawa state, Ikegami suggests that the interaction of individuals’
+cognitive maps and the stories that collect network relationships
+contribute to emergent culture. For Ikegami, a tight connection inheres
+in the coevolution of publics and identities and the coevolution of
+network complexity and cultural practices: Norms of civility,
+respectability, and voluntary participation in cultural activities
+emerged from transformations of associational life.</p>
+<p>Situating the creation and demise of publics as issues related to
+network dynamics and cultural emergence is a key issue for Mische (2007)
+as well (see Mische &amp; Pattison 2000 for an analysis using an
+innovative tripartite Galois lattice method to examine relationships
+between organizations, events, and projects among youth activists).
+Mische is centrally focused on questions of how individuals and social
+movement factions make sense of their networks while seeking to
+transform society. In research that explores tensions between communal
+civic identity and partisan forms of organization in
+late-twentieth-century Brazil, she examines the evolution of network
+affiliations within and between youth activist organizations that often
+overlap in terms of their membership and ideologies. Mische’s publics
+are “interstitial spaces in which actors temporarily suspend some
+aspects of their identities and involvements in order to generate the
+possibility of provisionally equalized and synchronized relationships”
+(p. 21), and “clusters of relations linked by their associated histories
+and projects” (p. 47). These publics are no less agentic than Ikegami’s,
+but Mische’s contemporaneous setting allows for closer scrutiny of
+interaction dynamics and encourages us to consider the cultural
+conditions that may facilitate bridging attempts between diverse
+structural positions in networks.</p>
+<p>Another example of relational analysis of cultural practices in civic
+life concerns networks of New Year celebration in urban China (Bian et
+al. 2005). To test hypotheses about macrosocietal structure, the authors
+examine household visitation patterns within and between occupational
+strata. The underlying methods (Breiger &amp; Mohr 2004) used to examine
+the dual dynamics of political and economic stratification are relevant
+more generally to network models of the public sphere (see also Walters
+2004 on symbolic events and religious networks).</p>
+<p>An emphasis on the interplay between social structure and cultural
+conditions enriches the study of civic networks in the recent work of
+Baldassarri and colleagues. In a study of civic associations in two UK
+cities, Baldassarri &amp; Diani (2007) examine both the structure and
+content of civic association ties to adjudicate between hierarchical and
+polycentric forms of political organization. They explain that “[w]hile
+network formal properties are important, they cannot be fully understood
+without referring to the content of ties…it is by referring to the
+interplay between form and content of network ties that the peculiar
+structure of civic networks can be explained” (p. 742). By comparing
+observed networks with randomly rewired network simulations, they
+differentiate structural effects of social ties from chance to find that
+“strong identity ties (‘social bonds’) embed associations into dense
+clusters of interaction, while more instrumental, ad hoc alliances
+(‘transactions’) operate across clusters, integrating them into broader
+civic networks” (p. 771). Spurred by a paradox in assumed polarization
+of political attitudes versus absence of actual polarization,
+Baldassarri &amp; Bearman (2007) model the evolution of preferences as
+an interaction of both cultural and political dynamics and explore how
+social influence is mediated by multiple issues (see also Fowler &amp;
+Smirnov 2005 for an agent-based model of election participation and
+political party change).</p>
+<p>Research on collective action (e.g., Diani &amp; McAdam 2003) further
+animates the intersection of culture and social network perspectives. A
+pioneering force in this area has been the sociological oeuvre of
+Charles Tilly, one consistently concerned with relational methods in the
+study of civic life (see Diani 2007 for a review). Tilly (1997) uses
+formal network modeling to study “networks of contention” and the rise
+of a Parliament-oriented society in eighteenth- and nineteenth-century
+Britain. Tilly (2005) uses networks as a heuristic in order to highlight
+a more general need to pay attention to meaning-making when studying how
+social ties affect action.</p>
+<p>Activist networks are also a key site of investigation. In a study of
+Palestinian suicide bombers, Pedahzur &amp; Perliger (2006) draw upon
+published secondary accounts of organizational affiliations in order to
+identify networks of activists. Although they acknowledge limitations of
+reliance solely on the observed network, their perspective helps to
+identify potential causal connections between changes in strategies of
+activist organizations and local organizational and kinship structure.
+Drawing upon life histories of guerrilla activist women in El Salvador,
+Viterna (2006) points to the complexities of the paths that lead
+individuals toward social mobilization. Suggesting a more strategic
+examination of how networks and barriers to participation interact, the
+author reminds us that “networks, biographies, and contexts all shift
+over the course of a movement. Studies seeking one, generalized path to
+mobilization cannot capture these processes” (p. 40). In this rich
+framing, we note affinities with the analysis strategies of publics
+undertaken by Mische and Ikegami.</p>
+<p>Research concerning global civic society illustrates connections
+between culture and macroscopic structure. Relational methods of network
+analysis are employed to look at international trade patterns (Erikson
+&amp; Bearman 2006, Mahutga 2006). Similarly, global interconnectedness
+in a world system framework is engaged by Alderson &amp; Beckfield
+(2004), who draw upon economic data to establish structural similarities
+between local civic and macrostructural positions in the world economy
+(see also Polillo &amp; Guillen 2005).</p>
+<h2 id="relational-organization-fields-and-actor-networks">Relational
+Organization: Fields and Actor-Networks</h2>
+<p>Like those who give the heuristic of publics a central role in
+analyses of civic structures, others have used the organizing principles
+of fields and actor-networks to ground relational analysis of culture.
+Recent theoretical critiques of field (Martin 2003, Eyal 2005) give
+insight into how to synthesize meaning-making processes with social
+structural explanation. By separating out topological, organizational,
+and relational meanings of field structure in Bourdieu’s (1993)
+influential conception, Martin (2003) explains that a differentiated
+conception of fields gives us a way to incorporate maximal cultural
+context and generalizability in scientific explanation. In helping to
+explicate how field position induces action, Martin reminds us that
+field theories are conceptually aligned with social network perspectives
+that formally study positional equivalence (White et al. 1976, Lin
+1999). Second, in suggesting an integration of the field level with the
+level of the situation, Martin brings field theory closer to realizing
+the benefits of microinteractional frameworks (e.g., Collins 2004). In
+contrast, Eyal (2005) focuses on “thick boundaries” both within and
+between fields and discusses how the space between fields can be an
+important context for understanding action. By neglecting these spaces,
+we run the risk of missing important aspects of interaction.</p>
+<p>A recent wave of attention to boundary processes outside of a
+field-theoretic context (for reviews, see Lamont &amp; Molnar 2002,
+Pachucki et al. 2007) focuses attention on social and symbolic aspects
+of boundaries and their relationship with varieties of inequality. In
+his comparative study of ethno-racial boundaries in Swiss neighborhoods,
+Wimmer (2004) demonstrates the value in analysis of boundary work by
+examining structural features of networks such as relationship type,
+relationship context, and distance (social versus topological) in order
+to theorize group formation and identity processes.</p>
+<p>Relational sociologies of knowledge production have also recognized a
+deep interdependence between cultural and network modes of explanation.
+Research on the culture of scientific disciplines owes a great deal to
+relational modes of analysis, as early work on academic affiliations
+demonstrates (Mullins 1973, Collins &amp; Restivo 1983). Abbott (2001,
+chapter 1) explains how changes in disciplinary structure might
+reasonably follow an endogenous fractal pattern of differentiation. In
+Abbott’s model, academic disciplines increasingly converge as scholars
+in different subfields begin to engage each other’s questions with new
+methods. He points out that sociology might subdivide into a
+culture-versus-structure dualism, while each of those elements would
+further subdivide into a culture and structure mode of analysis,
+yielding cultural methods of studying culture, structural methods of
+studying culture, and such permutations ad infinitum. Eventually, there
+is some degree of overlap as branches of inquiry both intentionally and
+independently happen upon similar arguments. In a study of coauthorship
+networks in the social sciences, Moody (2004) describes how the
+formation of network ties across such subdisciplines can lead to changes
+in the structure of the social sciences.</p>
+<p>The development of actor-network theory (ANT) has been especially
+prominent in studies of the sciences (Latour &amp; Woolgar 1979; Latour
+1987, 2005; Star &amp; Griesemer 1989; Law &amp; Hassard 1999). In
+Latour’s vision, ANT is best thought of as a sociology of associations
+(or translation) and is most useful in the early development of a field
+or social realm. For Latour, the duty of sociologists of associations
+(versus “sociologists of the social”) is not necessarily to bound or
+stabilize groupings neatly, but rather to point up controversies
+inherent to the world being studied. Latour’s outlook gives actors
+agency in defining their social world, rather than giving researchers
+power to impose order. ANT actively recognizes the instabilities in
+social life—the uncertainties in social connectivity—and it incorporates
+this tenuousness into its theory of action. This microinteractive
+perspective is based upon tracing ties between both human actors and
+objects; for Latour, the act of hiding behind larger-than-life social
+forces encourages passivity in questioning the role that actors’
+ingenuity plays in explaining the social world. Building upon both
+Latour and White’s theories of how actors and actions intersect, Muetzel
+(2002, Mützel 2007) uses narrative analysis of newspapers in Berlin to
+analyze shifts in meaning-making and knowledge production. In seeking to
+recast actions themselves as network actors, and more generally by
+disrupting the usual assumption that actors and ties are clearly
+distinct, research in this tradition is a radical effort to rework
+cultural boundaries and the social networks that both define and span
+them. Mützel (2009) clarifies similarities and differences between ANT
+and the cultural turn in social network analysis.</p>
+<h2 id="taste-preferences">Taste Preferences</h2>
+<p>An emergent body of literature on taste preferences seeks to
+understand the causal associations between patterns of cultural
+affiliations (conceived both as consumption choices and interpersonal
+ties) and social network properties. The foundations of this research
+have often involved the specification of mechanisms related to cultural
+capital transmission and reproduction. For instance, Anheier et
+al. (1995) see a gap in Bourdieu’s theory of how relationships influence
+social position and use the network method of blockmodeling to show how
+variance in capital attainment (social, cultural, and symbolic) within
+social networks of writers influences their social positions. Research
+has demonstrated how employment networks influence individual experience
+by illustrating that network ties to people in diverse positions lead to
+a broader range of cultural tastes (Erickson 1996); that shared tastes
+and knowledge among elite philanthropists strengthen ties, form a basis
+for exclusion, and thus serve to strengthen class cohesion (Ostrower
+1998); and that it is not simply the types of musical tastes people
+exhibit, but how they make choices, that distinguishes them (Han 2003).
+In his analysis of musical preference boundaries, Sonnett (2004)
+explains that most individuals’ propensities to make ambiguous
+declarations of taste are not adequately captured by formal models.</p>
+<p>Analysis of cultural forms in the General Social Survey has shown
+that competing mechanisms of taste homophily (“like attracts like”) and
+aesthetic distancing (“I seek to differentiate myself by my choices”)
+can account for observed distributions of cultural forms in a population
+(Mark 2003). Taste preferences are also fungible and can be transformed
+into social ties. Lizardo (2006) finds that highbrow tastes in music
+lead to networks of denser ties, whereas popular tastes lead to an
+increase in weak ties. For Lizardo, “individual tastes for different
+types of culture help to create and sustain different types of network
+relations” (p. 800). This proposition explicitly challenges network
+analysts’ commonplace assumption that networks cause culture, rather
+than the other way around.</p>
+<p>A small but growing literature examines culture and networks
+longitudinally. An early example is Giuffre’s (1999) research on career
+patterns of visual artists and gallery affiliations. Using network
+methods of blockmodeling and optimal matching, the author follows
+artists’ career structures and reputations over a decade, adjudicating
+between “structural hole” and “weak tie” hypotheses to account for an
+observed pattern of affiliations. Bearman and colleagues (2004)
+indirectly examine taste in romantic partner selection in the course of
+examining social structure to anticipate disease spread. In doing so,
+they uncover taken-for-granted behavioral norms structuring the observed
+network (see also South &amp; Haynie 2004 on tastes in friendship using
+the same data). Centola et al. (2005) use formal modeling to illustrate
+a mechanism to account for the maintenance of unpopular norms.</p>
+<p>Network simulation methods involving the spread of tastes in a
+longitudinal framework have borne fruit as well. Salganik et al. (2006)
+examine dynamic patterns in how status inequalities interact with the
+emergence of taste preferences by simulating an online music-downloading
+program and inviting participants to rate the music they hear. The
+authors find a substantial social influence effect depending on what
+users know of how other individuals rate a song. Using an agent-based
+modeling framework, Centola et al. (2007) simulate the formation and
+dissolution of social ties alongside taste-matching processes to show
+how social diversity in affiliation structure can be maintained despite
+high degrees of homogeneity in choice of cultural forms. Together this
+work highlights the need to look beyond the structure at both the
+content of what is being transmitted—such as social norms and the
+credibility of information—and mechanisms of transmission, and more
+importantly how culturally meaningful individual action can result in
+drastic changes in the dynamics of social networks in which individuals
+are embedded.</p>
+<h2 id="cultural-holes">CULTURAL HOLES</h2>
+<p>The aforementioned thematic areas of convergence offer some sense of
+the challenges to analysis across disciplinary divides, but they also
+suggest the rich rewards yielded when perspectives deeply engage. Within
+the tradition of productive exchanges between culture and network
+scholarship, we suggest one last area we feel is ripe for theoretical
+development and related to the other themes organized herein. As may be
+anticipated, the heuristic of cultural holes is in dialogue with the
+immensely influential concept of “structural holes” (Burt 1992, 2005).
+Burt’s idea refers to strategic bridging ties that may connect otherwise
+disjoint clumps of social actors; these ties are hypothesized to lead to
+enhanced information benefits and social capital for those who bridge
+holes.</p>
+<p>Yet although the concept of structural holes has led to advances in
+explaining network topology and information flow, it has done so largely
+without attention to cultural meanings, practices, and discourse. And so
+we ask the following question: Is it possible that structural holes may
+be more culturally contingent than social network analysis has
+recognized? By the term cultural hole we mean contingencies of meaning,
+practice, and discourse that enable social structure. We identify four
+aspects in the following discussion.</p>
+<p>As we have reviewed, an emergent literature gives empirical support
+for the cultural contingency of social ties and network structure.
+Various instances within the literature support the notion that the
+structural presence—or absence—of ties may have cultural explanations as
+well. Theorizing cultural holes in this manner, in the context of
+relational networks, may further help us to situate the range of
+affinities between social network methods and themes advanced by
+cultural sociologists and allow us to flesh out substantive points of
+articulation. We propose four starting points for understanding the
+shapes that cultural holes might take.</p>
+<ol type="1">
+<li>Bridging social ties exist because they connect people who both
+share and reject tastes, as well as those with complementary tastes.
+Burt (1992, p. 12) recognized that strong (potentially bridging) ties
+often connect those individuals with shared interests and, more
+generally, that we “find people with similar tastes attractive.” Burt
+lost sight of culture, however, as he worked out his more restrictive
+vision of a calculus for the maximization of interest. Nonetheless,
+findings on the importance of banal, chatty topics in bonding people who
+converse with one another about “important matters” (Bearman &amp;
+Parigi 2004) and on the importance of people’s orientations (including
+ambivalence; Sonnett 2004) toward tastes in popular and high culture in
+affecting and structuring their social networks (Erickson 1996, Lizardo
+2006) lead us to suggest that it is often forms of popular culture that
+flow through and evoke those bridging ties emphasized in Burt’s work.
+The greater implication is that bridging ties are better imagined as
+spanning cultural holes. An unexpected precursor to these contemporary
+findings is Homans (1961, pp. 320–23), who</li>
+</ol>
+<p>Bridging tie: a social connection between two actors who are
+otherwise disconnected or tied only through a path of indirect ties
+emphasized the importance of tastes (or what he termed “idiosyncrasies”
+such as “a taste for, say, bird watching”) in supplying the basis for
+interpersonal network choices of partners for leisure activities.
+Furthermore, Homans argued that tastes had to be sufficiently wide in
+scope in order to provide substantial linkages of an individual to the
+larger network (“the more idiosyncratic were a girl’s values, the fewer
+people, naturally, she could find to share them,” p. 323).</p>
+<ol start="2" type="1">
+<li><p>Cultural holes give us a way to explain linkages between diverse
+cultural forms (DiMaggio 1987, White 1992, Moody 2004, Mische 2007). The
+notion of cultural holes points to the structuring of boundaries and the
+lack of complete connections among cultural forms such as musical genres
+(Mark 1998, Han 2003, Sonnett 2004). In this perspective, the way to
+empirically identify genres, disciplines, communities of practice, and
+dimensions of cultural classification is to search for patterned
+absences of relations, to see these sociocultural forms as patterned
+around holes. DiMaggio (1987, p. 441) saw this point clearly when he
+insisted that an important set of methods for identifying artistic
+classification systems empirically is to locate ritual boundaries and
+barriers that “make it difficult for artists and entrepreneurs to move
+among genres.” Because such boundaries between cultural forms are
+generative of classification systems, we believe that the concept of
+cultural holes will prove productive of endogenous explanation in the
+sociology of culture (that is, explanation of culture that is based on
+cultural processes; Kaufman 2004).</p></li>
+<li><p>If and when structural holes work is fundamentally culturally
+contingent. Structural holes do not always provide the benefits that
+Burt hypothesized. There is evidence (Xiao &amp; Tsui 2007) that what
+makes structural holes work or fail strategically is the culturally
+contingent behavior of actors, at levels ranging from interpersonal, to
+cross-national, to intraorganizational (see also Padgett &amp; Ansell
+1993, Gould 2003, Podolny 2005).</p></li>
+<li><p>Holes may refer to incommensurabilities in institutional logics
+(Friedland 2009). For Friedland (pp. 22–23), institutions have a logic
+because practices, on the one hand, and purpose and value, on the other,
+are internally in alignment. However, individuals “live across
+institutional fields,” and situations and organizations involve more
+than one logic of practice; some of these logics are coimplicated. A
+research agenda would be to understand how these partially
+interdependent, partially divergent logics can be either differentiated,
+bridged, contested, or mediated. An excellent example reviewed earlier
+is Smith’s (2007) study of narratives of ethnic conflict, showing how
+strikingly different narrative deployments of conflicting groups, each
+with their own understanding of self and others, create a hole in the
+discursive space that nonetheless manifests some common elements around
+its edges, creating possibilities for bridging in the stories told by
+individuals. In what we see as a related theoretical move to
+Friedland’s, White &amp; Godart (2007) posit that it is precisely when
+identities do bridging work across network domains that “identities
+generate some specific meanings, together with forms of discourse”
+(p. 2).</p></li>
+</ol>
+<p>We see these four possibilities as being at the cutting edge of our
+discipline and richly deserving of empirical attention in the field. Yet
+the idea of cultural holes helps bolster emerging areas of research and
+might also help address longstanding controversies as well.</p>
+<p>It may be useful to return to earlier examples in order to further
+outline some of the contours of cultural holes. The first sense suggests
+that a broker can bridge structure by sharing culture. Mische (2007)
+gives a more thickly cultural nuance to this idea than network forebears
+(Burt 1992, Marsden 1982, Gould &amp; Fernandez 1989). Mische frames the
+idea of brokerage in thickly cultural overtones, of entrepreneurial
+social skill and “performative enactment of selective sets of relations”
+(p. 48). Mische also advances our instantiation of cultural holes in
+suggesting that “mediation consists of communicative practices at the
+intersection of two or more (partially) disconnected groups, involving
+the (provisional) conciliation of the identities, projects, or practices
+associated with those different groups. There is a decidedly cultural
+and performative component to such mediation; it involves negotiating
+between multiple possible public representations of who one is acting
+‘as,’ as well as what one is acting ‘for’” (p. 50).</p>
+<p>A corollary of this point is that the cultural bridging of holes may
+entail reinforcement of the existence of other holes. An important
+example is Erickson’s (1996) explication of how talk of sports in the
+workplace unites men across social class boundaries. At the same time,
+foreign-born people and women who work in the industry Erickson studied
+know (on average) much less about sports in comparison to their male
+colleagues; therefore, sports talk provides a distinctive occasion for
+the marginalization of women and the foreign-born from the central
+networks of the workplace, even as it connects men across disparate
+social classes. This duality of coupling and decoupling has been a
+prominent concept within White’s (1992, 2008) evolving theory of
+networks, and it offers a sharp lens for viewing network connections
+that bridge cultural holes as creators of boundaries.</p>
+<p>The bridging of cultural holes is not always a realization of
+homophily (shared tastes, values, or social resemblance), and it may
+often imply the opposite. Durkheim began his masterwork, The Division of
+Labor in Society, by posing the question of whether friendship is based
+on resemblance or dissimilarity among friends. He concluded that “we
+seek in our friends the qualities we lack, since in joining with them we
+participate in some measure in their nature and thus feel less
+incomplete” (Durkheim 1933 [1893], pp. 55–56); moreover, it is this
+“division of labor, which determines the relation of friendship.” This
+line of thinking illustrates the second phrase in our Point 1, above,
+namely that culturally constituted ties bridging across structural holes
+may be based on complementarity as well as on the resemblance of tastes
+and orientations. More general notions of ambiguity and
+incommensurability in interaction are also important for analysis of
+cultural holes. Ambiguity helps to enable relationality, as when an
+empirically observed structuring of marriage choices simultaneously
+endorses otherwise incompatible normative systems (Bearman 1997,
+p. 1395). Leifer (1988) demonstrates that actors’ abilities to sustain
+uncertainty about when and whether to assume a given role make possible
+more general relational norms of reciprocity and exchange.</p>
+<p>Our second proposition regarding cultural holes follows from the idea
+that genres and other cultural forms do not fit together seamlessly.
+Just as Lorrain &amp; White 1971 (and others) said about social
+networks, so with genre networks, the holes define the structure.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mn>3</mn></msup><annotation encoding="application/x-tex">^{3}</annotation></semantics></math>
+Ikegami (2000) uses the metaphor of “publics as negative space” much as
+we intend our second meaning of cultural holes to connote the switching
+of individuals between publics and cultural forms, “by connecting to and
+decoupling from their network intersections” (p. 995). For Ikegami
+(2005), the ritualized space of “mu’en” (a term signifying an absence of
+relations, a suppression of extranetwork identity) in Japanese aesthetic
+networks points to the ways cultural holes bridge places, spaces, and
+people.</p>
+<p>The third sense in which we describe cultural holes is to think of
+Burt’s structural holes as varying by local context. These holes might
+work one way in China and differently in America; just as networks
+create culture and are created by culture, networks embody local culture
+of their own. As McLean puts it, “Networks are, ironically, more about
+flux than stasis. To keep them going takes cajolery, reassurances, and
+other sorts of artful symbolic effort” (p. 226). Other productive
+extensions of cultural holes, implicated in part by the fourth sense put
+forward above, are suggested by attention to boundaries. For instance,
+Lamont &amp; Molnar (2002) and Pachucki et al. (2007) direct us toward
+various properties of boundaries and mechanisms related to individuals’
+boundary work. This perspective could be usefully informed by a vision
+of cultural holes grounded in well-developed network methods of
+analyzing social cohesion (proximity, tie strength, frequency, duration,
+multiplexity), as well as social position (structural and regular
+equivalence methods). In other words, if we accept that the dynamic
+configuration of symbolic and social boundaries actively orders social
+structure and, further, that social structure is constituted by
+relationships that can be operationalized by ties and measured by social
+positions, then it stands to reason that attention to these formalized
+relationships and boundaries may enrich our understanding of their
+interplay. Looking toward the interaction of boundaries and cultural
+holes can tell us of social cohesion and equivalence and may also
+explain how configurations of ties can contain measurable traces of
+boundary processes.</p>
+<h2 id="continuing-controversies-and-future-directions">CONTINUING
+CONTROVERSIES AND FUTURE DIRECTIONS</h2>
+<p>Advances in longitudinal network analysis and greater attention to
+solving statistical conundrums have shed more light on questions of
+causality in recent years owing to analysts’ ability to better
+understand temporal dependencies (e.g., Stark &amp; Vedres 2006; Moody
+et al. 2005; Christakis &amp; Fowler 2007, 2008). The promise of
+computational modeling of social networks suggests a bright future
+(Breiger et al. 2003, Cederman 2005, Snijders 2005, Handcock et
+al. 2008, Lazer et al. 2009), especially as large data sets concerned
+with cultural meaning (e.g., Lewis et al. 2008) are beginning to emerge.
+These developments hold promise, but fresh thinking will be required to
+advance the analysis of huge longitudinal networks beyond purely social
+structural explanation. Addressing the multiple and dynamic meanings of
+ties, nodes, and groups also invites continued refinement. Although this
+has been a persistent issue, we would do well to keep this challenge in
+the foreground, especially given a growing recognition of ways to manage
+the fluid and overlapping nature of meaning (Bearman &amp; Parigi 2004,
+Yeung 2005, Ryan 2006).</p>
+<p>The choice to innovate wholly new analysis strategies versus a tried
+and true method is also a perennial concern. Perrin (2004) challenges
+the esoteric formal models that network analysts of culture often apply,
+arguing that by inventing new methods or by adopting obscure ones,
+analysts marginalize cultural analyses from the rest of sociology. Our
+colleagues know how to interpret regression coefficients, Perrin writes,
+but not Galois lattices. His own research (e.g., Perrin 2005)
+demonstrates the wisdom of his position, in that he makes consequential
+contributions using standard methods in his study of political
+microcultures. Sonnett &amp; Breiger (2004) take a very different path,
+arguing that we need to understand quantitative methods themselves as
+sets of cultural practices. Breiger (2000) analyzes similarities in the
+mathematics of Coleman’s rational choice theory and the quantitative
+technique (correspondence analysis) that bolsters Bourdieu’s field
+theory as an aid to understanding them as social theories. Sonnett &amp;
+Breiger (2004) see the boundaries between standard methods and
+relational or funky techniques (referring, e.g., to the low repute in
+which correspondence analysis is often held on this side of the
+Atlantic) as very slippery boundaries and worthy of analysis in their
+own right.</p>
+<p>A continuing controversy is that of a rational choice perspective
+against relational thinking in culturally and historically embedded
+action. Like the other controversies, this one does not admit of easy
+answers. Network analysis has made important contributions within a
+rational-actor theoretical frame (Gould 2003). In contrast, Somers
+(1998) formulates a “relational realism” that takes the basic units of
+social analysis to be neither individual entities nor whole societies,
+but rather the relational process of interaction between and among
+identities. Somers and in a parallel manner Emirbayer (1997) are, in
+effect, trying to bridge a cultural hole around which are found
+contemporary network theory, narrative and sequence analysis, historical
+institutionalism, the sociology of culture, and what Emirbayer declared
+to be a burgeoning relational sociology that shows little sign of
+abating.</p>
+<h2 id="conclusions">CONCLUSIONS</h2>
+<p>We have argued for multiple reasons why contextually examining
+networks and culture increasingly makes a great deal of sense. In sum,
+we have argued that the time is overdue for a conscientious shift beyond
+cultural explanations for social structure, and structural explanations
+for cultural outcomes, toward a more integrated vision of social
+scientific explanation. Social relations are culturally constituted, and
+shared cultural meanings also shape social structure. We have discussed
+progress in key challenges for relational analysis posed by Emirbayer
+(1997) more than a decade ago (boundaries, network dynamics, causality)
+and suggested productive advances (narrative, civic life, fields, actor
+networks, longitudinal and computational modeling, and cultural holes).
+Future work needs to take more seriously the multivocality of identity
+and social ties (Yeung 2005, White 2008). Rather than assuming that we
+have actors first and that their ties result from individuals’ agency,
+we should recognize that social ties may in fact precede actors [see
+Latour (2005); also, see recent work in biology and genetics (e.g.,
+Freese 2008) and the operations research model of Pearson (2008)].
+Networks can be incisively analyzed as projective in nature (see
+discussion in Mische 2007). Culture prods and evokes the very existence
+and constitution of networks in myriad other ways, as well (see in
+particular Lizardo 2006). If these themes are elaborated with care, the
+analysis of social networks will look very different than it does today
+and will gain increased analytical power and theoretical vision.</p>
+<h2 id="summary-points">SUMMARY POINTS</h2>
+<ol type="1">
+<li><p>Culture and social networks can be usefully seen as mutually
+constitutive and coevolving, having grown from common sociological roots
+in relational thinking.</p></li>
+<li><p>Much empirical analysis over the past several decades has tended
+to treat social networks and culture as discrete realms rather than
+together. Notable attempts at synthetic engagement are
+reviewed.</p></li>
+<li><p>A body of recent work shows how culture prods, evokes, and
+constitutes social networks in ways that may be envisioned and modeled
+by new analytic methods. Prominent emerging research areas include
+narrative and textual analysis, the civic sphere, studies of organizing
+principles such as fields and actor networks, boundaries, and cultural
+tastes.</p></li>
+<li><p>In dialogue with the influential concept of structural holes, we
+suggest that cultural holes captures contingencies of meaning, practice,
+and discourse that enable social structure and structural
+holes.</p></li>
+<li><p>Four aspects of cultural holes are identified: (1) Bridging
+social ties often exist because they connect people who both share and
+reject tastes, as well as those with complementary tastes. (2)
+Boundaries as well as affinities among genres are productively
+understood as patterned around absences of ties among cultural forms.
+(3) The use of structural holes as distinct from other organizing
+principles may depend on culture at levels ranging from interpersonal,
+to intraorganizational, to transnational. (4) Incommensurability in
+institutional logics prods actors to generate new meanings and forms of
+discourse.</p></li>
+</ol>
+<h2 id="disclosure-statement">DISCLOSURE STATEMENT</h2>
+<p>The authors are not aware of any affiliations, memberships, funding,
+or financial holdings that might be perceived as affecting the
+objectivity of this review.</p>
+<h2 id="acknowledgments">ACKNOWLEDGMENTS</h2>
+<p>Ideas in this review were independently developed by both authors (R.
+Breiger in a presentation at an invited panel on cultural sociology and
+disciplinary change at the 2007 American Sociological Association
+meeting; M. Pachucki in a 2007 research paper). The similarity in
+approaches motivated collaboration on this review. Earlier versions were
+presented at the Harvard University Culture Workshop and to the Social
+Networks Group at the University of California, Santa Barbara. We are
+grateful to colleagues at our presentations for incisive comments, and
+especially to Lyn Spillman for suggesting that we propose an Annual
+Review article. We are grateful for detailed comments and criticism to
+Damon Centola, Nicholas Christakis, Jan Fuhse, Frédéric Godart, Eugene
+Johnsen, Michèle Lamont, Erin Leahey, Peter Marsden, Sophie Mützel, and
+Harrison White. We especially thank Roger Friedland for suggesting that
+cultural holes may plausibly refer to incommensurabilities in
+institutional logics, which we had not previously considered prior to
+his thoughtful read.</p>
+<h2 id="literature-cited">LITERATURE CITED</h2>
+<p>Abbott A. 2001. Chaos of Disciplines. Chicago: Univ. Chicago
+Press</p>
+<p>Alderson AS, Beckfield J. 2004. Power and position in the world city
+system. Am. J. Sociol. 109:811–51</p>
+<p>Anheier HK, Gerhards J, Romo FP. 1995. Forms of capital and social
+structure in cultural fields: examining Bourdieu’s social topography.
+Am. J. Sociol. 100(4):859–903</p>
+<p>Baldassarri D, Bearman P. 2007. Dynamics of political polarization.
+Am. Sociol. Rev. 72:784–811</p>
+<p>Baldassarri D, Diani M. 2007. The integrative power of civic
+networks. Am. J. Sociol. 113(3):735–80</p>
+<p>Bearman PS. 1997. Generalized exchange. Am. J. Sociol.
+102(5):1383–415</p>
+<p>Bearman PS, Faris R, Moody J. 1999. Blocking the future: new
+solutions for old problems in historical social science. Soc. Sci. Hist.
+23(4):501–33</p>
+<p>Bearman PS, Moody J, Stovel K. 2004. Chains of affection: the
+structure of adolescent romantic and sexual networks. Am. J. Sociol.
+110(1):44–91</p>
+<p>Bearman PS, Parigi P. 2004. Cloning headless frogs and other
+important matters: conversation topics and network structure. Soc.
+Forces 83(2):535–57</p>
+<p>Bearman PS, Stovel K. 2000. Becoming a Nazi: a model for narrative
+networks. Poetics 27(2–3):69–90</p>
+<p>Bian Y, Breiger RL, Davis D, Galaskiewicz J. 2005. Occupation, class,
+and social networks in urban China. Soc. Forces 83:1443–68</p>
+<p>Blau PM. 1977a. Inequality and Heterogeneity: A Primitive Theory of
+Social Structure. New York: Free Press</p>
+<p>Blau PM. 1977b. A macrosociological theory of social structure. Am.
+J. Sociol. 83(1):26–54</p>
+<p>Boorman SA, White HC. 1976. Social structure from multiple networks.
+II. Role structures. Am. J. Sociol. 81(6):1384–446</p>
+<p>Borgatti SP, Mehra A, Brass DJ, Labianca G. 2009. Network analysis in
+the social sciences. Science 323:892–95 Bourdieu P. 1993. The Field of
+Cultural Production: Essays on Art and Literature. Transl. R Johnson.
+New York: Columbia Univ. Press</p>
+<p>Breiger RL. 2000. A tool kit for practice theory. Poetics
+27:91–115</p>
+<p>Breiger RL, Carley KM, Pattison PE, eds. 2003. Dynamic Social Network
+Modeling and Analysis: Workshop Summary and Papers. Washington, DC:
+Natl. Acad. Press</p>
+<p>Breiger RL, Mohr JW. 2004. Institutional logics from the aggregation
+of organizational networks: operational procedures for the analysis of
+counted data. Comp. Math. Organ. Theory 10:17–43</p>
+<p>Brint S. 1992. Hidden meanings: cultural content and context in
+Harrison White’s structural sociology. <em>Sociol. Theory</em>
+10:194–208</p>
+<p>Burt R. 1992. Structural Holes. Cambridge, MA: Harvard Univ.
+Press</p>
+<p>Burt R. 2005. Brokerage and Closure. Oxford: Oxford Univ. Press</p>
+<p>Carley K. 1986. An approach for relating social structure to
+cognitive structure. J. Math. Sociol. 12:137–89</p>
+<p>Cederman LE. 2005. Computational models of social forms: advancing
+generative process theory. Am. J. Sociol. 110(4):864–93</p>
+<p>Centola D, González-Avella JC, Eguíluz VM, San Miguel M. 2007.
+Homophily, cultural drift and the coevolution of cultural groups. J.
+Confl. Resolut. 51(6):905–29</p>
+<p>Centola D, Willer R, Macy M. 2005. The emperor’s dilemma: a
+computational model of self-enforcing norms. Am. J. Sociol.
+110(4):1009–40</p>
+<p>Christakis NA, Fowler JH. 2007. The spread of obesity in a large
+social network over 32 years. N. Engl. J. Med. 357:370–79</p>
+<p>Christakis NA, Fowler JH. 2008. The collective dynamics of smoking in
+a large social network. N. Engl. J. Med. 358(21):2249–58</p>
+<p>Collins R. 2003. A network-location theory of culture. Sociol. Theory
+21:69–73</p>
+<p>Collins R. 2004. Interaction Ritual Chains. Princeton, NJ: Princeton
+Univ. Press</p>
+<p>Collins R, Restivo S. 1983. Development, diversity, and conflict in
+the sociology of science. Sociol. Q. 24(2):185–200</p>
+<p>Crossley N. 2009. The man whose web expanded: network dynamics in
+Manchester’s post/punk music scene 1976–1980. Poetics 37(1):24–49</p>
+<p>Demerath L. 2002. Epistemological culture theory: a micro theory of
+the origin and maintenance of culture. Sociol. Theory 20:208–26</p>
+<p>Diani M. 2007. The relational element in Charles Tilly’s recent (and
+not so recent) work. Soc. Netw. 29:316–23</p>
+<p>Diani M, McAdam D, eds. 2003. Social Movements and Networks. Oxford:
+Oxford Univ. Press</p>
+<p>DiMaggio P. 1987. Classification in art. Am. Sociol.
+Rev. 52(4):440–55</p>
+<p>DiMaggio P. 1994. Meaning and measurement in the sociology of
+culture. Poetics 2(4):263–371</p>
+<p>Durkheim E. 1933 (1893). The Division of Labor in Society. Transl. G
+Simpson. Glencoe: Free Press</p>
+<p>Elias N. 1978. What Is Sociology? New York: Columbia Univ. Press</p>
+<p>Eliasoph N, Lichterman P. 2002. Culture in interaction. Am. J.
+Sociol. 108(4):735–94</p>
+<p>Emirbayer M. 1997. Manifesto for a relational sociology. Am. J.
+Sociol. 103(2):281–317</p>
+<p>Emirbayer M. 2004. The Alexander school of cultural sociology. Thesis
+Eleven 79:5–15</p>
+<p>Emirbayer M, Goodwin J. 1994. Network analysis, culture, and the
+problem of agency. Am. J. Sociol. 99(6):1411–54</p>
+<p>Entwisle B, Rindfuss RR, Faust K, Kaneda T. 2007. Networks and
+contexts: variation in the structure of social ties. Am. J. Sociol.
+112(5):1495–533</p>
+<p>Erickson BH. 1996. Culture, class, and connections. Am. J. Sociol.
+102(1):217–51</p>
+<p>Erikson E, Bearman P. 2006. Malfeasance and the foundations for
+global trade: the structure of English trade in the East Indies,
+1601–1833. Am. J. Sociol. 112(1):195–230</p>
+<p>Ewick P, Silbey S. 2003. Narrating social structure: stories of
+resistance to legal authority. Am. J. Sociol. 108(6):1328–72</p>
+<p>Eyal G. 2005. Spaces between fields. Presented at Bourdieuian Theory
+and Historical Analysis Conf., Cent. Comp. Res., Yale Univ., New Haven,
+CT, April 28</p>
+<p>Fine GA, Kleinman S. 1979. Rethinking subculture: an interactionist
+analysis. Am. J. Sociol. 85(1):1–20</p>
+<p>Fine GA, Kleinman S. 1983. Network and meaning: an interactionist
+approach to structure. Symb. Interact. 6:97–110</p>
+<p>Fowler JH, Smirnov O. 2005. Dynamic parties and social turnout: an
+agent-based model. Am. J. Sociol. 110(4):1070–94</p>
+<p>Franzosi R. 1998. Narrative analysis—or why (and how) sociologists
+should be interested in narrative. Annu. Rev. Sociol. 24:517–54</p>
+<p>Franzosi R. 2004. From Words to Numbers: Narrative, Data, and Social
+Science. Cambridge, UK: Cambridge Univ. Press</p>
+<p>Freese J. 2008. Genetics and the social science explanation of
+individual outcomes. Am. J. Sociol. 114(Suppl.):S1–35</p>
+<p>Friedland R. 2009. The endless fields of Pierre Bourdieu.
+Organization 16(6):1–31</p>
+<p>Fuchs S. 2001. Against Essentialism: A Theory of Culture and Society.
+Cambridge, MA: Harvard Univ. Press</p>
+<p>Fuhse JA. 2009. The meaning structure of social networks. Sociol.
+Theory 27(1):51–73</p>
+<p>Gartrell CD. 1987. Network approaches to social evaluation. Annu.
+Rev. Sociol. 13:49–66</p>
+<p>Gibson D. 2005. Taking turns and talking ties: network structure and
+conversational sequences. Am. J. Sociol. 110:1561–97</p>
+<p>Giuffre K. 1999. Sandpiles of opportunity: success in the art world.
+Soc. Forces 77(3):815–32</p>
+<p>Gould RV. 2003. Uses of network tools in comparative-historical
+research. In Comparative Historical Analysis in the Social Sciences,
+ed. J Mahoney, D Rueschemeyer, pp. 241–69. Cambridge, UK: Cambridge
+Univ. Press</p>
+<p>Gould RV, Fernandez J. 1989. Structures of mediation: a formal
+approach to brokerage in transaction networks. Sociol. Method.
+1:89–126</p>
+<p>Han SK. 2003. Unraveling the brow: What and How of choice in musical
+preference. Sociol. Perspect. 46:435–59</p>
+<p>Handcock MS, Hunter DR, Butts CT, Goodreau SM, Morris M. 2008.
+statnet: software tools for the representation, visualization, analysis
+and simulation of network data. J. Stat. Soft. 24(1).
+http://www.jstatsoft.org/v24/i01/</p>
+<p>Homans GC. 1961. Social Behavior: Its Elementary Forms. New York:
+Harcourt, Brace &amp; World</p>
+<p>Ikegami E. 2000. A sociological theory of publics: identity and
+culture as emergent properties in networks. Soc. Res. 67:989–1029</p>
+<p>Ikegami E. 2005. Bonds of Civility: Aesthetic Networks and the
+Political Origins of Japanese Culture. Cambridge, UK: Cambridge Univ.
+Press</p>
+<p>Kaufman J. 2004. Endogenous explanation in the sociology of culture.
+Annu. Rev. Sociol. 30:335–57</p>
+<p>Lamont M, Molnar V. 2002. The study of boundaries in the social
+sciences. Annu. Rev. Sociol. 28:167–95</p>
+<p>Latour B. 1987. Science in Action: How to Follow Scientists and
+Engineers through Society. Cambridge, MA: Harvard Univ. Press</p>
+<p>Latour B. 2005. Reassembling the Social: An Introduction to
+Actor-Network-Theory. Oxford: Univ. Oxford Press</p>
+<p>Latour B, Woolgar S. 1979. Laboratory Life: The Construction of
+Scientific Facts. Princeton, NJ: Princeton Univ. Press</p>
+<p>Law J, Hassard J. 1999. Actor Network Theory and After. Oxford:
+Blackwell</p>
+<p>Lazer D, Pentland A, Adamic L, Aral S, Barabási AL, et al. 2009.
+Computational social science. Science 323(5915):721–23</p>
+<p>Leifer E. 1988. Interaction preludes to role setting: exploratory
+local action. Am. Sociol. Rev. 53:865–78</p>
+<p>Lewis K, Kaufman J, Gonzalez M, Wimmer A, Christakis N. 2008. Tastes,
+ties, and time: a new cultural, multiplex, and longitudinal social
+network dataset using Facebook.com. Soc. Netw. 30(4):330–42</p>
+<p>Lin N. 1999. Social networks and status attainment. Annu.
+Rev. Sociol. 25:467–87</p>
+<p>Lizardo O. 2006. How cultural tastes shape personal networks. Am.
+Sociol. Rev. 71:778–807</p>
+<p>Lorrain F, White HC. 1971. Structural equivalence of individuals in
+social networks. J. Math. Sociol. 1:49–80</p>
+<p>Mahutga MC. 2006. The persistence of structural inequality? A network
+analysis of international trade, 1965–2000. Soc. Forces 84:1863–89</p>
+<p>Mark N. 1998. Beyond individual differences: social differentiation
+from first principles. Am. Sociol. Rev. 63:309–30</p>
+<p>Mark N. 2003. Culture and competition: homophily and distancing
+explanations for cultural niches. Am. Sociol. Rev. 68:319–45</p>
+<p>Marsden PV. 1982. Brokerage behavior in restricted exchange networks.
+In Social Structure and Network Analysis, ed. PV Marsden, N Lin,
+pp. 201–18. Beverly Hills: Sage</p>
+<p>Martin JL. 2003. What is field theory? Am. J. Sociol. 109(1):1–49</p>
+<p>McFarland D, Pals H. 2005. Motives and contexts of identity change: a
+case for network effects. Soc. Psychol. Q. 68:289–315</p>
+<p>McLean P. 2007. The Art of the Network: Strategic Interaction and
+Patronage in Renaissance Florence. Durham, NC: Duke Univ. Press</p>
+<p>McPherson JM, Ranger-Moore JR. 1991. Evolution on a dancing
+landscape: organizations and networks in dynamic Blau space. Soc. Forces
+70(1):19–42</p>
+<p>McPherson JM, Smith-Lovin L, Cook JM. 2001. Birds of a feather:
+homophily in social networks. Annu. Rev. Sociol. 27:415–44</p>
+<p>Mische A. 2003. Cross-talk in movements: rethinking the
+culture-network link. In Social Movements and Networks: Relational
+Approaches to Collective Action, ed. M Diani, D McAdam, pp. 258–80. New
+York: Oxford Univ. Press</p>
+<p>Mische A. 2007. Partisan Publics: Communication and Contention Across
+Brazilian Youth Activist Networks. Princeton, NJ: Princeton Univ.
+Press</p>
+<p>Mische A, Pattison P. 2000. Composing a civic arena: publics,
+projects, and social settings. Poetics 27(2–3):163–94</p>
+<p>Mohr JW. 1998. Measuring meaning structures. Annu. Rev. Sociol.
+24:345–70</p>
+<p>Mohr JW, Duquenne V. 1997. The duality of culture and practice:
+poverty relief in New York City, 1888–1917. Theory Soc.
+26(2–3):305–56</p>
+<p>Mohr JW, White H. 2008. How to model an institution. Theory Soc.
+37:485–512</p>
+<p>Moody J. 2004. The structure of a social science collaboration
+network. Am. Sociol. Rev. 69:213–38</p>
+<p>Moody J, McFarland DA, Bender-deMoll S. 2005. Dynamic network
+visualization. Am. J. Sociol. 110(4):1206–41</p>
+<p>Muetzel S. 2002. Making meaning of the move of the German
+capital—networks, logics, and the emergence of capital city journalism.
+PhD thesis, Columbia Univ.</p>
+<p>Mützel S. 2007. Von Bonn nach Berlin: Der gewachsene
+Hauptstadtjournalismus. In Die Alpha-Journalisten. Deutschlands
+Wortführer im Portrait, ed. SA Weichert, C Zabel, pp. 55–73. Köln:
+Herbert von Halem Verlag</p>
+<p>Mützel S. 2009. Networks as culturally constituted processes: a
+comparison of relational sociology and actor-network theory. Curr.
+Sociol. 57:871–87</p>
+<p>Mullins N. 1973. Theories and Theory Groups in Contemporary American
+Sociology. New York: Harper &amp; Row</p>
+<p>Neff G. 2005. The changing place of cultural production: the location
+of social networks in a digital media industry. Ann. Am. Acad. Polit.
+Soc. Sci. 597:134–52</p>
+<p>Ostrower F. 1998. The arts as cultural capital among elites:
+Bourdieu’s theory reconsidered. Poetics 26:43–53</p>
+<p>Pachucki M, Pendergrass S, Lamont M. 2007. Boundary processes: recent
+theoretical developments and new contributions. Poetics 35:331–51</p>
+<p>Padgett J, Ansell C. 1993. Robust action and the rise of the Medici,
+1400–1434. Am. J. Sociol. 98(6):1259–319</p>
+<p>Pearson M. 2008. Prioritizing edge over node: process control in
+supply chain networks and push-pull strategies. J. Oper. Res. Soc.
+59:494–502</p>
+<p>Pedahzur A, Perliger A. 2006. The changing nature of suicide attacks:
+a social network perspective. Soc. Forces 84:1987–2008</p>
+<p>Perrin AJ. 2004. Who’s afraid of general linear regression? Culture
+18(3):1-4</p>
+<p>Perrin AJ. 2005. Political microcultures: Linking civic life and
+democratic discourse. Soc. Forces 84(2):1049–82</p>
+<p>Podolny JM. 2005. Status Signals: A Sociological Study of Market
+Competition. Princeton, NJ: Princeton Univ. Press</p>
+<p>Podolny JM, Page KL. 1998. Network forms of organization. Annu.
+Rev. Sociol. 24:57–76</p>
+<p>Polillo S, Guillen MF. 2005. Globalization pressures and the state:
+the worldwide spread of central bank independence. Am. J. Sociol.
+110(6):1764–802</p>
+<p>Ryan D. 2006. Getting the word out: notes on the social organization
+of notification. Sociol. Theory 24:228–54</p>
+<p>Salganik M, Dodds P, Watts D. 2006. An experimental study of
+inequality and unpredictability in an artificial cultural market.
+Science 311(5762):854–56</p>
+<p>Scott J. 1991. Networks of corporate power: a comparative assessment.
+Annu. Rev. Sociol. 17:181–203</p>
+<p>Scott J. 2000. Social Network Analysis: A Handbook. London: Sage</p>
+<p>Simmel G. 1971. On Individuality and Social Forms, ed. DN Levine.
+Chicago: Univ. Chicago Press</p>
+<p>Smilde D. 2005. A qualitative comparative analysis of conversion to
+Venezuelan evangelicalism: how networks matter. Am. J. Sociol.
+111(3):757–96</p>
+<p>Smith KP, Christakis NA. 2008. Social networks and health. Annu.
+Rev. Sociol. 34:405–29</p>
+<p>Smith T. 2007. Narrative boundaries and the dynamics of ethnic
+conflict and conciliation. Poetics 25:32–46</p>
+<p>Snijders TAB. 2005. Models for longitudinal network data. In Models
+and Methods in Social Network Analysis, ed. PJ Carrington, J Scott, S
+Wasserman, pp. 215–47. Oxford: Oxford Univ. Press</p>
+<p>Somers MR. 1993. Citizenship and the place of the public sphere: law,
+community and political culture in the transition to democracy. Am.
+Sociol. Rev. 58:587–620</p>
+<p>Somers MR. 1994. The narrative constitution of identity: a relational
+and network approach. Theory Soc. 23:605–49</p>
+<p>Somers MR. 1998. ‘We’re no angels’: Realism, rational choice, and
+relationality in social science. Am. J. Sociol. 104(3):722–84</p>
+<p>Sonnett J. 2004. Musical boundaries: intersections of form and
+content. Poetics 32:247–64</p>
+<p>Sonnett J, Breiger R. 2004. How relational methods matter. Culture
+19(1):8–10</p>
+<p>South SJ, Haynie DL. 2004. Friendship networks of mobile adolescents.
+Soc. Forces 83:315–50</p>
+<p>Spillman L. 2005. Is the ‘strong program’ strong enough? Culture
+19(2):1, 4–6</p>
+<p>Star SL, Griesemer JR. 1989. Institutional ecology, ‘translations’
+and boundary objects: amateurs and professionals in Berkeley’s Museum of
+Vertebrate Zoology, 1907–39. Soc. Stud. Sci. 19:387–420</p>
+<p>Stark D, Vedres B. 2006. Social times of network spaces: network
+sequences and foreign investment in Hungary. Am. J. Sociol.
+111(5):1367–411</p>
+<p>Tarde G. 1899. Social Laws: An Outline of Sociology. New York:
+Macmillan</p>
+<p>Tilly C. 1997. Parliamentarization of popular contention in Great
+Britain, 1758–1834. Theory Soc. 26:245–73</p>
+<p>Tilly C. 2005. Identities, Boundaries, and Social Ties. Boulder, CO:
+Paradigm</p>
+<p>Viterna JS. 2006. Pulled, pushed, and persuaded: explaining women’s
+mobilization into the Salvadoran Guerrilla Army. Am. J. Sociol.
+112(1):1–45</p>
+<p>Von Wiese L, Becker H. 1932. Systematic Sociology. Camden: Haddon
+Craftsmen</p>
+<p>Walters BR. 2004. Church-sect dynamics and the feast of Corpus
+Christi. Sociol. Relig. 65:285–301</p>
+<p>Watts D. 2004. The ‘new’ science of networks. Annu. Rev. Sociol.
+30:243–70</p>
+<p>Wellman B. 2000. Networking network analysts: how INSNA (the
+International Network for Social Network Analysis) came to be.
+Connections 23(1):20–31</p>
+<p>White HC. 1970. Chains of Opportunity: System Models of Mobility in
+Organizations. Cambridge, MA: Harvard Univ. Press</p>
+<p>White HC. 1992. Identity and Control: A Structural Theory of Social
+Action. Princeton, NJ: Princeton Univ. Press</p>
+<p>White HC. 2007. Instituting society, our mirage. Eur. J. Soc. Theory
+10:194–99</p>
+<p>White HC. 2008. Identity and Control: How Social Formations Emerge.
+Princeton, NJ: Princeton Univ. Press. 2nd ed. </p>
+<p>White HC, Boorman SA, Breiger RL. 1976. Social structure from
+multiple networks. I. Blockmodels of roles and positions. Am. J. Sociol.
+81(4):730–80</p>
+<p>White HC, Fushe JA, Thiemann M, Buchholz L. 2007. Networks and
+meanings, styles and switchings. Soziale Syst. 13:514–26</p>
+<p>White HC, Godart FC. 2007. Stories from identity and control.
+Sociologica 3:1–17</p>
+<p>White HC, Godart FC, Corona VP. 2008. Producing in an unsure context:
+building identity and social links in markets. Sci. Soc. 73:17–39</p>
+<p>Wimmer A. 2004. Does ethnicity matter? Everyday group formation in
+three Swiss immigrant neighbourhoods. Ethn. Racial Stud. 27(1):1–36</p>
+<p>Xiao ZX, Tsui AS. 2007. Where brokers may not work: the cultural
+contingency of social capital. Admin. Sci. Q. 52:1–31</p>
+<p>Yeung K-T. 2005. What does love mean? Exploring network culture in
+two network settings. Soc. Forces 84(1):391–420</p>
+</body>
+</html>
