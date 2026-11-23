@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>full</title>
+  <style>
+
+html {
+color: #1a1a1a;
+background-color: #fdfdfd;
+}
+body {
+margin: 0 auto;
+max-width: 36em;
+padding-left: 50px;
+padding-right: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+hyphens: auto;
+overflow-wrap: break-word;
+text-rendering: optimizeLegibility;
+font-kerning: normal;
+}
+@media (max-width: 600px) {
+body {
+font-size: 0.9em;
+padding: 12px;
+}
+h1 {
+font-size: 1.8em;
+}
+}
+@media print {
+html {
+background-color: white;
+}
+body {
+background-color: transparent;
+color: black;
+font-size: 12pt;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+}
+p {
+margin: 1em 0;
+}
+a {
+color: #1a1a1a;
+}
+a:visited {
+color: #1a1a1a;
+}
+img {
+max-width: 100%;
+}
+svg {
+height: auto;
+max-width: 100%;
+}
+h1, h2, h3, h4, h5, h6 {
+margin-top: 1.4em;
+}
+h5, h6 {
+font-size: 1em;
+font-style: italic;
+}
+h6 {
+font-weight: normal;
+}
+ol, ul {
+padding-left: 1.7em;
+margin-top: 1em;
+}
+li > ol, li > ul {
+margin-top: 0;
+}
+blockquote {
+margin: 1em 0 1em 1.7em;
+padding-left: 1em;
+border-left: 2px solid #e6e6e6;
+color: #606060;
+}
+code {
+font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+font-size: 85%;
+margin: 0;
+hyphens: manual;
+}
+pre {
+margin: 1em 0;
+overflow: auto;
+}
+pre code {
+padding: 0;
+overflow: visible;
+overflow-wrap: normal;
+}
+.sourceCode {
+background-color: transparent;
+overflow: visible;
+}
+hr {
+border: none;
+border-top: 1px solid #1a1a1a;
+height: 1px;
+margin: 1em 0;
+}
+table {
+margin: 1em 0;
+border-collapse: collapse;
+width: 100%;
+overflow-x: auto;
+display: block;
+font-variant-numeric: lining-nums tabular-nums;
+}
+table caption {
+margin-bottom: 0.75em;
+}
+tbody {
+margin-top: 0.5em;
+border-top: 1px solid #1a1a1a;
+border-bottom: 1px solid #1a1a1a;
+}
+th {
+border-top: 1px solid #1a1a1a;
+padding: 0.25em 0.5em 0.25em 0.5em;
+}
+td {
+padding: 0.125em 0.5em 0.25em 0.5em;
+}
+header {
+margin-bottom: 4em;
+text-align: center;
+}
+#TOC li {
+list-style: none;
+}
+#TOC ul {
+padding-left: 1.3em;
+}
+#TOC > ul {
+padding-left: 0;
+}
+#TOC a:not(:hover) {
+text-decoration: none;
+}
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+table {
+display: table; overflow: auto;
+max-width: 100%;
+border-collapse: collapse;
+page-break-inside: avoid;
+}
+table th {
+text-align: center;
+font-weight: bold;
+}
+table td,table th {
+border: 1px solid #dfe2e5;
+padding: 6px 13px;
+}
+table tr {
+background-color: #fff;
+border-top: 1px solid #c6cbd1;
+}
+table tr:nth-child(2n) {
+background-color: #f6f8fa;
+}
+</style>
+</head>
+<body>
+<h1 id="chapter-5-unpredictability-and-churning-is-there-a-fixed-schedule">Chapter
+5 Unpredictability and Churning: Is There a Fixed Schedule?</h1>
+<p>“Normal unpredictability” means that the schedules people actually
+work often do not match the schedules that are set in advance. Employers
+adjust stafing depending on the number and condition of the people
+seeking their services. Employees cannot work at some of the times
+specified by their schedules. Moreover, many workers put in extra hours,
+choosing from among the additional shifts that employers make available.
+For both employers and workers, the resulting unpredictability of
+schedules is both a matter of “objective necessity” dictated by external
+events and a struggle for control. The need to vary a schedule and the
+willingness to do so are both a source of vulnerability and a source of
+power.</p>
+<p>To be sure, workers have some ability to vary their schedules within
+a framework established by management. Workers can and do use their
+willingness (or reluctance) to change their schedule as leverage.
+Workers both welcome the limited degree of schedule control they have
+been able to win, sometimes crediting management for its flexibility,
+and also resent the restrictions and penalties the system imposes.
+Employers might find it easier if they could just require workers to
+stay on the job (or to come in anytime the employer calls), but worker
+resistance to such demands is high.</p>
+<p>“Churning,” which we define as any variation from the oficial basic
+schedule set out in advance, thus poses an issue.1 Who has the power to
+create variation—employers or employees? Does the schedule become what
+the employer wants or what the workers want? These questions are too
+simple, and almost all the evidence is open to multiple interpretations.
+Our basic answer is that schedules are shaped by a struggle, but in this
+struggle many managers at least sometimes side with workers, almost all
+workers sometimes agree with management, and many workers usually
+do.</p>
+<p>Here as everywhere, class and gender are central. Strategies used to
+address unpredictable variation from the oficial basic schedule are less
+available but more important to the two working-class occupations, EMTs
+and nursing assistants, than they are to doctors and nurses. Even though
+doctors and nurses make changes in their schedules, they are better able
+to shape their initial schedules as well as make changes to them. In the
+two female-dominated occupations, churning is important (especially
+taking time of) but more dificult (especially adding time), in large
+part because of the more pressing family responsibilities that
+they—compared to most men, especially professional men—still assume. The
+varying needs and relative strength of employers and employees, and the
+history of past contestation, shape the rules and expectations about
+unpredictability that prevail in diferent organizations and among
+diferent groups of employees.</p>
+<p>This chapter documents the extent and importance of unpredictability
+and churning, questioning the extent to which there is a fixed schedule.
+The chapter then asks how churning in these occupations can be explained
+and explores the question of who controls it. We use a number of
+diferent data sets to address these issues: the survey, observations,
+and, of special importance, a data set from the Berkman nursing home
+that includes both the oficial schedule that management hands out in
+advance and the schedule that employees actually work.</p>
+<p>To start with the chapter’s punch line: although the Berkman nursing
+home’s oficial schedule was rigid and determined a year or more in
+advance, specifying exactly when each employee had to work, and although
+the nursing home had fairly draconian policies to enforce it, this
+oficial schedule was often misleading.2 Both employer demand and worker
+resistance—which workers probably did not think of as resistance—led to
+all sorts of changes in that schedule. Even the most rigid and firmly
+set schedule cannot hold, it seems, in the face of even the most
+unorganized of struggles from the most vulnerable of workers. Things
+fall apart. Workers and their families have babies and surgery or get
+the flu. Teachers call in parents. The census of patients suddenly
+climbs or falls. Hurricanes wreak havoc or sunny days beckon. Life gets
+in the way. Schedules cannot hold.</p>
+<p>Although our focus in this book is on direct care medical workers in
+four specific occupations, the issues raised here are much broader:
+similar concerns and processes operate in many other occupations. Take
+the one with which we are most familiar: university faculty may have
+predictable teaching schedules, but meetings, bad weather, and sickness
+can turn the best-planned schedule into chaos. People who work in
+construction and the trades have schedules that vary not only by the
+season and the weather, but also according to their employer’s ability
+to keep getting jobs. Retail workers, the hospitality industry, hedge
+funds, food preparation, hairdressers, cosmetologists, waiters and
+waitresses, lawyers, social workers, truck drivers, tax preparers—all
+are likely to face churning in their schedules. Perhaps there is no
+better illustration of this than the iconic employer of our time,
+Walmart:</p>
+<p>When workers voted in a union in Quebec and they were actually forced
+to negotiate with a union, the union did not ask for wage or benefits
+increases. They simply wanted to give workers predictable shifts—to make
+it possible for workers to have lives. Instead of doing this, Walmart
+shut the store down. Walmart was saying, “We cannot operate when workers
+are sure of a regular shift.”3</p>
+<h2 id="posing-the-problem">POSING THE PROBLEM</h2>
+<p>If this unpredictability and struggles over the control of schedules
+are so pervasive, why has so little research focused on this issue? When
+people think about work hours, they typically think about “usual weekly
+hours worked on the main job,” and then they design large-scale surveys
+that use this approach and this question. The OECD, which reports the
+definitive data for some thirty-five relatively afluent countries,
+explains (in a footnote), “This table contains data on average usual
+weekly hours worked in the main job. . . . Actual hours of work instead
+of usual hours of work are only available in some countries (Mexico and
+Korea).”4</p>
+<p>Many people assume that a Monday-to-Friday, nine-to-five schedule is
+the standard work schedule and that all other schedules are variations
+on it. Harriet Presser and others have made a significant intervention,
+pointing out that a large proportion of the workforce (including many
+people in our four occupations) work “nonstandard” hours—that is,
+routinely and as part of their standard workweek, they put in hours on
+weekends and outside of any nine-to-five framework.5 These hours are not
+spillover from their regular schedule, but instead are their standard
+schedule. As Presser noted in 1999, schedules based on nonstandard days
+and hours are “disproportionately concentrated in jobs low in the
+occupational hierarchy.”6 That is precisely what we showed in chapter 4:
+nonstandard hours were most common among the EMTs and CNAs, the
+nonprofessionals among our occupations. Going beyond the first step of
+assuming a standard workweek schedule is Monday to Friday, nine to five,
+and beyond the second step of recognizing the pervasiveness of
+nonstandard hours, we introduce a third step that takes us into a
+dimension that has gone largely unremarked but is central to
+understanding the problems both people and organizations face in
+managing work schedules. Both the literature on standard hours and the
+literature on nonstandard hours assume, implicitly or explicitly, that
+there are fixed schedules, that people work at predictable hours on
+regular days scheduled in advance. Our data and analysis question that
+(usually unstated) assumption; we provide a case study for issues that
+need to receive much more attention.</p>
+<p>In a series of important studies, a few other scholars have analyzed
+the absence of any standard schedule, most notably Susan Lambert, Julia
+Henly, and their collaborators. In her examination of four nonproduction
+industries—hospitality, retail, transportation, and financial services—
+Lambert finds that “last-minute adjustments to work schedules—adding or
+subtracting hours to the posted schedule a day or two in advance— were
+rampant in the jobs studied.”7 Julia Henly and her colleagues, working
+on the same large project as Lambert, report that in their interviews of
+low-income mothers, “almost 30 percent of workers report having
+schedules with variable start and end times. Ten percent report that
+their schedules fluctuate so much that they cannot provide a typical
+weekly schedule.”8 Lambert and Elaine Waxman argue that many low-level
+jobs involve not flexibility, but instability.9</p>
+<p>Many of the jobs that these researchers have examined, however, are
+already known to be among the most unstable. Since hospitality and
+retail, for example, fluctuate in response to large, often seasonal,
+variations in the number of customers, it is not such a surprise that
+these workforces would have unstable schedules. When workers receive
+their schedules only days in advance of when they are told to work—as
+often happens in these industries—this is schedule instability, but not
+exactly churning as we use the term. That is, the problem for these
+workers—and the advantage, arguably, for their employers—is that workers
+do not have a set schedule known well in advance. In the occupations we
+studied, however, people had a fixed oficial schedule, but there were
+many departures from what appeared to be fixed. It is more surprising
+that we found unpredictable schedules in stable, full-time medical
+occupations than it is to find such schedules in retail sales; it is
+particularly surprising to get such results in a high-end nursing home
+like Berkman. Our findings, moreover, seem to depend at least as much on
+workers’ decisions as on management’s decisions; for example, the issue
+was not that workers were told to go home for the day because of a low
+census.</p>
+<p>Those who are critical of the errors in survey data often urge that
+time diaries be used instead. Time diaries have their own problems,
+however, including the fact that they typically are kept for only one
+day; thus, the analyst is using one-day reports to project what a usual
+week would look like.10 Even time diaries rely on self-reports, which
+are in some ways problematic. For example, D. Chase and Geofrey Godbey,
+after asking the members of a swim and tennis club how often they had
+used the club in the last year, obtained the actual sign-in records.
+Almost half of their respondents overestimated their use of the club by
+more than 100 percent.11 If the issue is the unpredictability of
+schedules—the variations from the “normal” schedule sought or imposed by
+workers or management—then it becomes particularly important to use a
+range of data that do not depend only on self-recall.</p>
+<p>Observations and interviews provide both evidence and explanations
+for churning and unpredictability at a number of sites. The survey data
+help answer questions about frequency, the significance of diferences
+among groups, and the generalizability of the patterns we uncover. For
+one of the two nursing homes where we observed, we had an additional
+unique data source that allowed us to specify the amount of churning,
+when it occurred, who did it, and why. For the Berkman nursing home, in
+addition to interview and observation data, we obtained the oficial
+schedules planned and handed out well in advance, as well as information
+showing who actually worked for a six-month period. Importantly, these
+data did not rely on self-recall. After we obtained these two sets of
+schedules, we sat down with the knowledgeable scheduler and asked her to
+give us information about each worker listed on the schedule—whether the
+worker was a nurse or nursing assistant, a mother, still working at the
+nursing home, and her race.12</p>
+<p>Our survey asked, “In the last week, how many hours did you work at
+your main job?” and immediately followed that by asking, “Is this the
+number of hours that you usually work at your main job?” The fascinating
+finding was that many people reported that the last week was not usual,
+with a significant (p &lt; .05) diference between the two professional
+occupations, on the one hand, and the two working-class occupations, on
+the other. Fifteen percent of doctors and 17 percent of nurses—that is,
+about one in six professionals—reported that they had not worked the
+“usual” hours the previous week, while 26 percent of EMTs and 28 percent
+of nursing assistants—one in four in the working-class
+occupations—reported not working the usual hours in the previous week.
+The class diference was substantial, but within class, gender diferences
+(between nurses and doctors or between EMTs and CNAs) were rather
+small.</p>
+<p>Even these results are likely to seriously understate total
+unpredictability, considering that our questions were open to some
+interpretation. If, for instance, an employee could not work Friday of
+the previous week (as scheduled) and had to work Saturday instead, that
+person would have worked the usual hours but not the usual schedule and
+might have had to cancel Saturday plans or scramble to make child care
+arrangements.</p>
+<p>Showing not only the days and times people were originally scheduled
+to work but also when they actually worked, the Berkman data cover only
+work time, but they do so for both low-wage and professional employees
+for a full six months (187 days, 26.7 weeks), seven days a week,
+enabling us to determine the extent to which individuals varied their
+routines over this period.13 Locating and obtaining these data so that
+we could combine them with our survey results was a stroke of
+particularly good luck. Recall that, using the survey data, we found a
+significant amount of churning across all four occupations, but also
+that the class diferences were large while, within class, gender
+diferences were small. The Berkman data allow us to further explore and
+specify those significant class diferences because they contain detailed
+information on schedules and churning for both nurses and nursing
+assistants.</p>
+<h2 id="churning-the-basic-story">CHURNING: THE BASIC STORY</h2>
+<p>It is worth repeating how stable Berkman was. Most of the patients in
+this high-end, stand-alone, nonprofit nursing home were private pay, and
+many had private rooms. Workers received full benefits if they worked
+twenty-four hours a week; there was a 95 percent bed occupancy rate, so
+the demand for workers was constant; and there was low turnover among
+the staf, especially the nursing assistants, whose turnover rates were
+about one-fifth of the national average. If churning varies from
+employer to employer, we would expect Berkman to have a much lower level
+than many other places.</p>
+<p>We use the word “churning” to cover any variation from a regular
+schedule that has been set out in advance. That is, we include not just
+the last-minute call-out when someone is sick, but also vacations and
+any other reason a worker takes time of. This definition may seem too
+expansive, but since we hope that by the end of the chapter it will be
+evident that even vacations are a problematic concept, we believe that
+the broadest possible definition of churning is the best starting
+point.</p>
+<p>Each day at Berkman copies of the schedule for the day were made
+available. Consider a sample schedule, shown in figure 5.1. The typed-in
+names are those on the oficial schedule, set long in advance. A name
+crossed out—what we call a “cross-out”—indicates that someone did not
+work as originally scheduled. Where an employee’s name is crossed out, a
+reason is usually recorded—such as “SK,” for “sick.” A name written in
+is that of a person who was not originally scheduled to work that day
+but did work; the nursing home called this a “pickup,” and we use the
+same term. All the changes from the oficial schedule—all the cross-outs
+and pickups—are what we call “churning.”</p>
+<p>Figure 5.1 Sample Daily Schedule at Berkman Nursing Home</p>
+<table>
+<tbody>
+<tr>
+<td colspan="5">Monday April 1</td>
+</tr>
+<tr>
+<td>Unit 1</td>
+<td>Unit 2</td>
+<td>Unit 3</td>
+<td>Unit 4</td>
+<td>Unit 5</td>
+</tr>
+<tr>
+<td>Supervisor: Karen</td>
+<td>Supervisor: Imani</td>
+<td>Supervisor: Jen</td>
+<td>Supervisor: Michelle</td>
+<td>Supervisor: Heather</td>
+</tr>
+<tr>
+<td>Nurses:DianeDeborahCNAs:Shakina CBeyonceEveZori-
+offSofiaEmmaYasmine</td>
+<td>Nurses:EricaBabbeer
+VACLillyCNAs:MelvinBeatriceAliceLaquetaCarmenJayla</td>
+<td>Nurses:LigayaCherylCNAs:Shasta SKLouiseKayla SKBrianna SKAishaKimani
+KeishaLonai</td>
+<td>Nurses:JoanneAisha HolTiffany MCNAs:Sherita
+SWAPCrystalTiffanyWandaLatoyaEdmarisAnna SwAP</td>
+<td>Nurses:OliviaSusanCNAs:RuthTammyChloeShamaraTamikaAnaNaomi</td>
+</tr>
+<tr>
+<td colspan="5">EVENING SHIFT (Supervisor Donna)</td>
+</tr>
+<tr>
+<td>Nurses:MarianneLauraCNAs:GerthaCrystalAngelaVeronica
+HOLLegworthBeyonce</td>
+<td>Nurses:JuliaStephanieCNAs:Sofia
+VACNahirJaynetteBethYazminThelia</td>
+<td>Nurses:TheresaLinda SKJehCNAs:SheilaYvonneNancyShalamarAnnmarie</td>
+<td>Nurses:LynnEmilyCNAs:MelissaWendyDawn SKSuheyrieBetsyCrystal</td>
+<td>Nurses:JaylaRebeccaCNAs:Gina-LaquetaKanitaAshleyColeeshaShakima
+T</td>
+</tr>
+<tr>
+<td colspan="5">NIGHT SHIFT (Supervisor Jessica)</td>
+</tr>
+<tr>
+<td>Nurses:Darlene Mary Ann(UF)CNAs:MusurAyanaRachel</td>
+<td>Nurses:LindaCNAs:MaraNicole</td>
+<td>Nurses:JulieCNAs:Valerie SKNaderraShalamar</td>
+<td>Nurses:ShaniquaCNAs:MelissaCecile</td>
+<td>Nurses:JeanCNAs:Beth SyleenaMarisolBenisa VAC</td>
+</tr>
+</tbody>
+</table>
+<p>Source: Berkman daily schedule (names changed to protect
+confidentiality).</p>
+<p>The key outcome (or dependent variable) is what we call the
+personshift, by which we mean one person working one eight-hour shift.
+The simplest case is a single person working a single shift as
+scheduled; that would generate one person-shift entry. If someone “works
+a double”— that is, works two shifts in a row, or sixteen hours
+straight—that would be two person-shifts. If someone calls in sick, that
+generates a cross-out entry for the person who is sick and a pickup
+entry for the person who takes the shift instead—that is, two
+person-shifts are generated to fill one eighthour time slot.14</p>
+<p>At Berkman, when someone called in sick (in figure 5.1, see Valerie,
+on the night shift of unit 3), someone already at work (Shalamar,
+evening shift of unit 3) would often agree to work a double; when people
+did pick up extra shifts, about 40 percent of the time they did so by
+working a double (that is, by working sixteen hours straight). Covering
+the full work schedules for more than 150 workers for a six-month
+period, our data set for Berkman contains 19,902 person-shifts.15</p>
+<p>Note that when one person calls out and another replaces them in the
+schedule, we count that as two person-shifts. When we first presented
+these data, an economist in the audience, thinking from the employer’s
+perspective, wanted to count this as just one person-shift, since the
+issue, to the economist-employer, is the need to fill the shift. In this
+employeroriented view, it is arguable that we are in efect doubling the
+level of churning. We are at least as interested, however, in the worker
+perspective as in the employer perspective, and in this case two people
+had their normal routines disrupted—one by not working when she normally
+would, and the other by working on a day she had not been scheduled to
+work.</p>
+<p>Given this operationalization, we ask the following questions: How
+many of the person-shifts are worked according to the oficial schedule
+planned long in advance, and how many are not worked according to the
+oficial schedule? As figure 5.2 indicates, 34 percent of the shifts were
+not worked according to schedule, and 66 percent were.16 That is, for
+every two person-shifts that were worked as planned well in advance,
+there was one person-shift that did not go according to schedule.</p>
+<p>These are stunning results. Here we have a high-end employer in a
+highly stable industry, using benefited regular employees with a low
+rate of turnover, maintaining a steady 95 percent occupancy rate, and
+there is still a lot of churning. This instability is invisible in most
+studies of the workforce, which assume that the standard oficial
+schedule is the actual schedule. Some of this instability is even
+invisible in our own survey. For instance, asked whether the hours they
+worked “last week” were similar to the usual schedule, a worker might
+well answer on the basis of thinking: Yeah, last week was about the
+usual. I worked four days I was scheduled to work, didn’t work one of my
+regularly scheduled days, and had to make special child care
+arrangements when I picked up a shift I don’t usually work. That’s about
+the usual. Analyzing this worker’s response, we would easily miss that
+her “usual” schedule involved unpredictability—unexpected days added and
+scheduled days not worked.</p>
+<p>Almost two out of three person-shifts were filled by regular
+employees working their regular schedules. Another substantial block of
+personshifts were worked by per diem workers, who covered slightly more
+than one out of every twenty person-shifts; a much smaller number of
+personshifts, about one out of two hundred, were covered by temp agency
+nurses.17 About one out of nine shifts were cross-outs, which included
+vacations and holidays as well as call-outs for being sick. (Later in
+this chapter we break down some of the specific categories within
+cross-outs.) A little more than one in eight shifts were pickups.18</p>
+<p>Figure 5.2 Person-Shifts Worked According to the Fixed Schedule</p>
+<p><img role="img" aria-label="image" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAJWA3cDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA4GL4miaMSRaDdsjfdJnjGR+dP/wCFkP8A9C/df9/4/wDGuH0v/kGQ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vMCyf98Nhv0rnlCUfiVjeMoy+F3NqiiipKCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopCQoJJAA5JNAC0Vxur/EjSbOR7bSkfWLxTgrakeUh/2pT8o/DJ9q43UdY8Q66T/aGpNaWx/wCXPT2Ma49Gk++34YHtVRg5bGtOhOpsj0jWfGGg6C/lX2oR/ae1tCDJMf8AgC5P58VyF98RNZvSV0fSorKLtPqJ3OfpGh4/FvwrmrWxtbFCttbxxA9So5b6nqfxqxWypLqdsMFFfE7kd5Lq2q5/tbXL65Q9YYn8iIj02pjP4k1Ha2FpYrttbaKEd9igE/U96sUVoopbHVGnCHwoKKKKZYUUUUAFFFFABXO6r/yM9r/16Sf+hLXRVzuq/wDIz2v/AF6Sf+hLWlL44+pwZn/usyWiiivWPigooooAKKKKACoZ7S2uhieCOQf7ag1NRSaT0YJtaol0/UNY0bH9k6zeWyDpC7+dF/3w+cfhiuq074patakLrGkw3kY6zWDbHH/bNzg/g1chRXNUwdKfS3odMMZVh1v6nsei+OPDuuusNpqKJdH/AJdrgGKXPptbGfwzXRV86z20F1HsniSRfRhmtPSvEXiHQNq6dqTTWy/8ul9mVMeitncv549q4amAnHWDud1PHwlpNWPd6K4LRvinpdy6Qa3A+kXDcCSRt8DH2kHT/gQFd3HIksayRurowyrKcgj1BrhlFxdpI7YyUldMdRRRSGFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFZOveJdL8N2qzajcbWfiKBBullPoijk/yHfFea6v4i1vxMWSZ5NL0w9LSCT97KP8AppIOn+6v4k1UYuWxpTpSqO0Ts9e+IGmaVM9lYo2qakvBt7dhtjP/AE0fov05PtXBandar4jctrl5ugPSwtiUgX/e7yH/AHuPYUy3toLSFYbeJIo16KgwKlreNJLc9GlhYQ1lqxscUcMaxxIqIowFUYA/CnUUVodQUUUUAFFFFABRRRQAUUUUAFFFFABXO6r/AMjPa/8AXpJ/6EtdFXO6r/yM9r/16Sf+hLWlL44+pwZn/usyWiiivWPigooooAKKKKACiiigAooooAKKKKAEZQylWAIPBB71LpV/qnh2TzNDvmtkzlrWT57d/qn8P1XBqOioqUoVFaSuXCpOm7xdj0nQfifp166Wmtxf2VeMdqu7ZgkP+zJ2+jY/Gu7BBAIIIPQivnl0SRCjqGU8FWGQa0dB8R6z4VKpp8v2vTx10+4c4Uf9M36p9OR7V5dbASjrT1PSo46MtKmh7tRXP+GvGOleJ42W0kaK8jGZbOcbZY/fHce4yK6CvPatoz0E76oKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKgvb2102zlvL2eOC2iXdJJI2FUUAT1wfiP4gBJpdN8NrHdXanbNeNzBbnuOPvv7Dgdz2rn9e8VX/iwtb2hmsNDPB6pNdj37oh9OpHXHSs+GGK3hWGGNY40GFVRgAVrCnfVnZQwrl709iOO1P2qS9up5by/l/wBZdTnLn2HZV9hgVYooroSS2PSjFRVkFFFFAwooooAKKKKACiiigAooooAKKKKACiiigArndV/5Ge1/69JP/Qlroq53Vf8AkZ7X/r0k/wDQlrSl8cfU4Mz/AN1mS0UUV6x8UFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAEUkIaWOeOSSG5iO6KeFtrxn1BFd54a+Jclu8dj4oKKCQsepou1GPYSr/Af9ofL9K4ikZQylWAKkYII4Nc1fDQqq70fc6KGJnSdt12PoVWV1DKwZWGQQcgilrw7w34q1Lwi6xRB73R8/NZk5eEdzET/AOgHj0xXsek6vYa7p0d/ptyk9vJ0ZeoPcEdQR3BrxqtGdKVpHsUqsaqvEvUUUVkahRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRWR4i8RWPhrTDeXhZmY7IYI+ZJn7Ko9f5daAJdc12w8Paa99qE2yMHaiqMvIx6Kq92PpXlGp39/wCKL1b3Vh5VtG26108NlIvRn/vP+g7etRzzX2s6l/a2sOGusEQQKcx2qH+FfU+rdT9KlrohTtqz0sPhuX3p7hRRRWp2hRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFc7qv/Iz2v/XpJ/6EtdFXO6r/AMjPa/8AXpJ/6EtaUvjj6nBmf+6zJaKKK9Y+KCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKl0zUdR8PaidR0eQLI2PPtnP7q5How7N6MOR7ioqKipTjUjyyRdOpKnLmie1+GfFFh4o077TZsUljO24tpOJIW9GH8j0NbVfPVvPeaZqMep6XP8AZ76IYDEZSVe6OO6n8x1FeyeEvFtp4q09nRfIvoMLdWjHLRN6j1U9j3+teHiMPKi/I9rD4iNZeZ0NFFFc50BRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUVS1bVbPRNLn1G/lEVtAu5m7n0AHck8AdyaAK/iHX7Lw3pT316xPOyKJOXmc9EUdyf/AK9eTyy3urak2r6uwa8YFYolOUtkP8Ce/q3c+1Our298Q6r/AGxqalGAK2lrnItoz/Nz/Efw6Cn10U4W1Z6eGw/L78twooorU7AooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigArndV/5Ge1/wCvST/0Ja6Kud1X/kZ7X/r0k/8AQlrSl8cfU4Mz/wB1mS0UUV6x8UFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFJDNd6fqEOp6ZP5F/B9xzyrr3Rx3U/p1HNLRUzhGceWWxUJuD5o7ns3hPxVa+KtMM8a+TdwkJdWrHLRP8A1U9Qe4/Gt+vny0vL3RtUi1bS3C3cQ2sjHCTp3jb29D2PNe3eHfEFn4l0eLUbIkBvlkib78Tj7yMPUf4HvXhYjDujK3Q9zD11WjfqatFFFc5uFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUANkkSKNpJHVEQFmZjgADqSa8d1vXJPGGqpd/Muj2rk2UR485unnMP/QR2HPetjx7r51e9fw1ZSH7JEQdSlU/ePUQA/q3tgdzWEAFUKoAAGAB2ralC+rO7CUL+/IWiiitz0QooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK53Vf+Rntf+vST/0Ja6Kud1X/AJGe1/69JP8A0Ja0pfHH1ODM/wDdZktFFFesfFBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAVa0TXLnwprH9p2ytLay4W+tl/wCWiDo6/wC2v6jIqrRWdWnGpHlkXSqSpy5onv1le22o2UF5aTLNbzoJI5F6Mp6Gp68c8BeJv+Ec1RdIu3xpN7J+4Yni2mP8PsrH8m+tex14FWnKnJxke/TqKpFSiFFFFZlhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAVzPjbxK3h/SVjtNrarekxWaHkA4+aQ/7Kjk/gO9dFcXENpbS3NxIscMSF5HY4CqBkk/hXi8uoTeIdYuNeuFZRMPLs4m6xW4Py8di33j9QO1VCPM7G1Cl7SduhHZ2q2dssQZnbJZ5HOWkcnLMT3JPNWKKK6z2EklZBRRRQMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACud1X/kZ7X/r0k/9CWuirndV/wCRntf+vST/ANCWtKXxx9TgzP8A3WZLRRRXrHxQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAEc8MdzA8Mq7kcYIr1L4c+KZNX099I1CXdqlgoBdus8XRZPr2b3+teY0RXd1pWoW2r2Azd2jbgmcCVD96M+xH64NcmMoe1hdbo68JX9nOz2Z9C0VT0nVLXWtKttSsn329zGHQ9x7H0IOQR6irleGe0FFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFUdZ1W20PR7vU7skQW0ZkYDq3oB7k4A9zQBw/xH1c3t1B4Yt3/dsouNQI/555+SP/gRGT7L71zvSq1p9pmae/v8G/vZDPP/ALJPRB7KMKPpVmuqnHlR7GHpezhruwoooqzcKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigArndV/5Ge1/wCvST/0Ja6Kud1X/kZ7X/r0k/8AQlrSl8cfU4Mz/wB1mS0UUV6x8UFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAdT8N9dOk66+hTviz1AtLa56RzgZZPowG4e4PrXrlfOtxHJJGGhkMVxGwkhlHVJFOVYfQivcPCevp4l8O22ohQkxBjuIh/yzlXhl/PkexFeJjaPs58y2Z7ODre0hyvdG1RRRXGdgUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABXmvxE1P+0NYs/D8TZhttt5eY6E/8skP45Yj2WvQ728g0+xuL25cJBbxtLIx7KoyT+QrxSylnvTcapdri61CU3MgP8IP3U/4CoUfhWlON2dGFp889dkWqKKK6T1wooooAoahZz30kUS3MsFsATIYW2sx4wM9QOtZulw3Nj4hubJLqe5shCHPnPvMbk8DP05xW1MYLhns3Y7igYqrFTtz2I+nauelgl0rxNbRaWXMdxE7zQNISuQOG5zjJwM1L3uYzVmpEniy+uE02dLOVojEFMsiHBGSAFB/X/wDXVrVp5ooNNjV3SKadI5pFOCFx0z2yeM1ha4dWh8N3EVzYQorMGlmFxuJYsOcY/D2FdVYG4ubAC+tY4yRjYH3grjr0pLVslPmk15Iz4btrPVdTTe72UESOAzFtrn+EE+vHFaenwSQ22ZjmeUmST/ePb8On4VVljie8S2iiVbe2/fSqi4Bb+Ef1/Ks0avejQ4dX87JkmA+z7Rt2ltuAcZz+NO9ik1Hc6aiiiqNgooooAKKKKACiiigAooooAKKKKACiiigAooooAK53Vf8AkZ7X/r0k/wDQlroq53Vf+Rntf+vST/0Ja0pfHH1ODM/91mS0UUV6x8UFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFdH8PNY/sfxW+nSti01YZTPRbhR/7Mox9VFc5UN1HK8O63cx3ETCWFx1SRTlT+YFYYml7Wm49TbD1fZ1E+h9F0Vl+HNZi8QeHrHVYgFFxEGZP7jjhl/BgR+FalfPnvhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAcF8TtQLWNjoMbfNqMu+fH/PCPDMPxbYv4muUqXWb7+2fGWqX4OYbYiwt/ohy5/FyR/wEVFXTSVonq4SHLTv3CiiitDqCiiigCneaZBezRTu0sc0QIWSKQoQD1HHWpLayhtWZ0DGR/vSOxZm+pP8AKrFFFhcqvcpX+lWmppsu1kkj4ygmdVP4AgVYt7eO1iEUZkKjpvkZyPxJJqWiiwcqvciht44PMKZzI5diTkkmoF0uyR1ZYfuv5iruO0N6hc4z+FXKKLBZBRRRQMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACud1X/kZ7X/r0k/8AQlroq53Vf+Rntf8Ar0k/9CWtKXxx9TgzP/dZktFFFesfFBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQB2nwr1Q22paloMjfJIPt1sD2yQsi/ntP8AwI16jXz5aakdD1vTdZBIW0nHne8L/K/5A5/4DX0ECCAQQQehFeDi6fJVfZ6nuYSpz0l5aC0UUVzHSFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFZniLVl0Lw5qGqNgm2gZ1B/ibHyj8TgfjWnXBfFC73Wek6Qp/4/LvzZB6xxDef/AB7y6aV3YqMeaSRxOmWzWem28DktIqZkY93PLH8STVuiiuxaHuJWVkFFFFAwooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigArndV/wCRntf+vST/ANCWuirndV/5Ge1/69JP/QlrSl8cfU4Mz/3WZLRRRXrHxQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAMljWaF4nGVdSpHsa9g+HmqNqvgnT3lbdcWym1m9d8Z25P1AB/GvIq7L4VX3kazrGksfkmRL2Jff7kn8o68/MIXgp9jvy+dpuPc9ToooryD1gooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigArybxfdfb/AIgXCA/u9OtI4AP9uT943/jvl16zXh8Nx9vv9V1LOReX80iH/YDbE/8AHUFaUleR04SN6noWKKKK6T1gooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK53Vf8AkZ7X/r0k/wDQlroq53Vf+Rntf+vST/0Ja0pfHH1ODM/91mS0UUV6x8UFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABV/w1e/2Z440W6JwksrWcnuJBhf/AB8JVCquovJDZPcRf623Kzp/vIQw/lWOIhz0pI1w8uWrFn0fRUVvPHdWsVxEcxyoHU+oIyKlr54+gCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAM/Xb7+zPD2pX+cG2tZZgfdVJ/pXjekQfZdHs4MYKQoD9cc/rXo/xLmMfgO/iU/NctFbD33yKp/QmuEreit2d+BW7Ciiitj0AooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK53Vf+Rntf+vST/wBCWuirndV/5Ge1/wCvST/0Ja0pfHH1ODM/91mS0UUV6x8UFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABTXQSIyMMqwINOooA9e+Hd2178P9Gdzlo4PIJ94yY//AGWunrgfhNcb/Dd/aE82uoSqB6KwWQfq5rvq+anHlk0fRxfNFMKKKKkoKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigDhfijL/wASnSLYdZtTjyPZEd/5qK5Guk+Jj51Xw3D/ANNLiT8kA/8AZ65uuijsengl7jfmFFFFanYFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABXO6r/yM9r/16Sf+hLXRVzuq/wDIz2v/AF6Sf+hLWlL44+pwZn/usyWiiivWPigooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAO3+E0uNQ8RW/vbzD8VZf/ZBXp1eSfDCTZ4z1GIdJdPRj/wGQj/2evW6+fxKtWl6nv4d3pR9AooorA2CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA80+Izb/FmhR9o7S5f82iH9Kwq2viAc+NtMHpp0x/OSP/CsWuml8J6uD/hBRRRWh1BRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAVzuq/wDIz2v/AF6Sf+hLXRVzmqMp8U2ygjcLRyRnkfMtaUv4kfU4Mz/3WZNRRRXrHxQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAHRfDltnxCI/56aXKPxEsZ/xr2OvF/AJx8RLT3sbgf8Aj0de0V4OM/jy/roe5hP4Mf66hRRRXMdIUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAHmPxAGPG2mH+9p0w/KRP8AGsWt34jLt8V6C/Z7W6T8miNYVdNL4T1cH/CCiiitDqCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACmySRwxtJK6oijLMxwAPc1nalrdvYOIEVri8YZW3i+99WP8I9zWO9tcajKJtVkWQA5S1T/AFSfX+8fc1dOnKo7ROHF5hSwy1d32LFxrd1qRMekjyoO95IvX/cU9fqeKZaWMNpuZNzyvzJNIdzufc1ZAwMDpRXoUqEaeu7PlcXjquJfvPTsFFFFbnGFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQBveARn4iWntY3B/8ejr2evHPhwu74hOeyaXL+Zlj/wNex14OM/jy/roe5hP4Mf66hRRRXMdIUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAHnfxNTGp+G5v+mtxF/wB9R7v/AGSubrrvijF/xKNJuR1g1OPJ9nV0/mwrka6KOx6eCfuNeYUUUVqdgUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFZOo67DaSm1tozd3v/PGM8J7u3RR+tBE6kaceabsjSnuIbWBpp5VjiQZZ3OAK56fVr3Vcpp4a1tDwbl1/eOP9hT0HufyqH7HNeTLc6pKLiVeUiUYii+g7n3PNXq66WFb1n9x87jc5crwoaLuV7Wygs0Kwryxy7scs59Se9WKKK7kklZHguTk7sKKKKYgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigDq/hfHv8AGOpzDpFYRofq0jH/ANkr1qvMvhLFm98RXHq9vDn/AHUZv/Z69Nr5/Eu9WXqe/h1alH0CiiisDYKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigDk/iXCZfAOoyKPmtzFcA+myRWP6A1wY5GRXrWtWI1PQtQsCMi5tpIf8AvpSP614xo85udGspj95oV3fXGD+tbUXujvwL3Rdooorc9AKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKgu7y3sbdp7qZYol6sx/T3PtWbf68kUzWmnx/a7wcMAcJF/vt/Qc1nJZPNcC71Cb7Vcj7uRhI/ZV7fXrWlOlKp8J52MzKlhtN5diSfUL/V8rb+ZY2R/wCWh4mkHt/cHv1p9raQWcXlQRhF6nHUn1J7mpqK9ClRjT23PlsTjKuJleb07BRRRWxyhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFVJL0m4a3to/OlX753YVPqfX2FTTTpbwGadgiqMsc1PMh8rJaKr2080/ztB5URHy72+Y/Udvzqm2rkWsl4sINrG+wtu+YgHBYDFJ1IpXZSpybsjUoqvJcHz4YogGL/MxPZR3/lViqTuS1YKKKKYgooooAKKKKACiiigAooooAKKKbJIIonkb7qKWP0FAHpfwmt9nha7usf8AH3qEzg+oXEY/9ArvK5v4f2TWHgLRYXGHa2EzD0MhLn9WrpK+ak+aTZ9HFcqSCiiipKCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK8Qjtv7P1PVtMxgWl9KqD0Rj5if+OuK9vryjxla/YfH8kmMR6jZpKD6yRko3/jpjrSk7SOnCStVXmZ1FFFdJ6wUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFYd54g3Sta6VGt1Opw8pP7qP6nufYU1q7Izq1YUo803ZGne39rp1v511MsaZwM9WPoB1JrAnutQ1jIPmWFif4AcTSD3P8ACPYc0kNhif7VdytdXeP9a44X2UdFFXK7KWF61PuPmsbnE6nuUdF36kVvbw2sIigjWOMdAoqWiiu1JLRHiNt6sKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKiupfItJph1RC35CpabJGssTxsMqwKn6Gk720BWvqc7pn9px6KtzbC3y26VhJktIc+o6UyfUJNVuNJWKMYfdKyMeNy8c+wNaNrbX1nYGxRI3CgrHMXxgH1GOopp0drZLF7Qq0tpkYc4EgPXnsa4+SfKkr20v96/4J2+0hzNu19bfcxVvr611SG0vRC8dwD5ckQIwR2IJqRtKRbaS3MxW0ZzIyY565Iz6Z9qf9klutQgurhFjWAHy0DbiWPc1Yu4nnjWFeEdgJDn+HuPx6VsoXTvr2MXKzVtO5UguUjkWVkZprr/AFUagZEY6denr+NXLa6julcpkMjFHVhypHY1DcWbm/gvISu6JShRjgFT74OKWws2tjPJIwMs8hkbb0HoBVR507dP6/UmXK1fr/X6FyiiitTIKKKKACiiigAooooAKKKKACq1/E91bCziOJLuRLZMersF/rVmtPwpZf2n480i3IzHbF72QegQYX/x9l/KscRPkpSZth4c1WKPb4okghSKNdqIoVR6AcCn0UV88e+FFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFcJ8ULTGmabq6jmwvFWQ+kUv7tv8Ax4ofwru6zte0qPXNAv8AS5DhbqBow390kcH8Dg/hTTs7lRlytNHlFFVNMuJLnToXmUrOoKTKeqyKdrD8wat12J3PcTTV0FFFFAwooooAKKKKACiiigAooooAKKKCQASTgCgAqpqGp2umQiS5kwW4RFGXc+ijvWXda+9y7W+joszA4e6f/VJ9P7x+nFVrewSKZriaR7i7b708nJ+g/uj2Fa0qMqm23c8vGZpSoe7HWQk8l9rORclrSyPS3RvnkH+2w6D2FWYoY4IljiRUReAqjAFPor0adKNNaHy2IxVXES5qjCiiitDAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACu2+FFiZr/WdXYfKpSyiP8Auje/6so/4DXC3Ey29vJM/wB2NSx/AV7N4E0ltG8F6bbSri4ePz589fMkO9gfoWx+FedmE7RUO56GXwvJz7HR0UUV5J6oUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAePa/Y/2P431K1AxBfYv4Pq3yyD/AL6Gf+B1BXX/ABO08tottrca5l0ube+Opgf5ZB+Hyt/wGuQBBGQcg100ndWPVwk+aFuwUUUVodQUUUUAFFFFABRRRQAUUjusaM7sFVRksTgAVz9zrs98zQ6OoEecNeSL8g/3B/Effp9aaTbsjGtXp0Y81R2Rp6jq1rpir5zFpX/1cMY3O/0H9elYcy3usHOoHybXqLONuv8Avt3+g4p9rYRWztKS0tw/+snkO52/H09qtV20sKlrP7j5nG5vUre7S0j+I1EWNAiKFVRgKowBTqKK7DxwooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigCbTNM/t3xJpekFd0U03m3A7eTH8zA/U7V/wCBV7/XmXwp0syy6l4gkXiQ/Y7U/wCwhy7D2L8f8Ar02vBxdT2lVvotD3cLT9nSS7hRRRXMdAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUARXNvFd2sttOgkhmQxyIejKRgj8q8Tt7WXSrq70W4YtNp0vlBm6vEeY2/FSPxBr3GvOfiTphs7yy8SRL+7UC0vsdkY/u3P+6xx9H9qunKzOjDVOSeuzOdooorqPXCiiigAoopksscETSyyLHGoyzMcAD60APrO1LWbbTiIjumunHyW8XLt7+w9zWbPrN1qeY9LBgtj1vJF5b/cU/zNMtLGGzDGMM0jnLyudzufUnvW1KhKprsjx8bm1Oj7lPWX4EUsF1qriTVHAiBylnGfkH+8f4j+lXQAqhVAAHAA7UtFejTpxpq0T5itXqV5c1R3YUUUVZkFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFQ3HnuqW9ou67uXWCBfV2OB+XX6Cpq6n4a6P/AGn4juNZlXNtpoMEGejTsPnP/AVIH/Aj6Vz4mr7Km31N8NS9pUS6HpuiaVBoeiWel2/+qtYljB7sR1Y+5OT+NX6KK8A94KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAqtqFjb6np1xY3cYkt7iNopFPdSMGrNFAHh1vDcafcXWkXrFruwk8pmP/AC0Tqkn/AAJcH65qzXU/EjRmSKHxNaoTLZL5d4qjmS3JyT9UPzfTdXKqyuoZSGVhkEdCK6qcro9fDVfaQ13QtFRXFzDaQNPcSpFEgyzMcAVz8+qXurZSx32dmeDcMMSSD/YH8I9zzWsYuTtFDxGJpYePNUZo6jrkFjJ9njRrm8I+W3jPI92PRR7mshrW41CVZ9VkWUqcpbp/qo/w/iPuantbOCzjKQpjccsxOWY+pPc1PXdSwqjrPVny2MzWrX92GkQooorqPLCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAim89zHb2ieZd3Eiw26f3nbgfgOp9ga918OaHB4c0C00uA7hCnzyHrI55Zj9SSa8/wDhjoRv9Rk8S3C/6PBut7AEfebpJIP/AEEf8Cr1WvDxlb2k7LZHtYSj7OF3uwooorkOsKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAa6LJGyOoZGBDKwyCD2NeFeIoJ/BOrvo0VrJcwzZk005wvl90Zj/AHDx3OCte71z/jHw0nijQntVZY7yI+daTH/lnIOmfY9D7GrhLlldlRqTp3cNzw0Wct1Ot1qcouJlOUjAxFF/ur6+55q7UUMkjb454mhuYXMc8LdY3HUGpa+gpRgo+5sfO16lSc26juwooorQyCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKfZ6bc6/q9tolmzLJcfNNKv/ACxhH33+vYe5FV7idLaBpXBIHRVGSx7ADuSeK9c8AeFm8P6S1zeqP7VvsSXJ6+WP4Yh7KD+JJrjxlf2ceVbs7MHQ9pLmeyOmsbK302wgsrSIRW8EYjjQdAoGBViiivEPZCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA81+JXhdlJ8T6dEWliQLfwoOZYh0kA/vL+q/QVwSOsiK6MGVhkEdCK+hyARgjINeJ+MPDDeEtT8+2T/iSXkn7sjpayH/lmf8AZJ+6e3T0r0MFieV+zlscGMw/MvaR3MaiiivXPJCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoJwMmitDw14cl8Yas1t8yaTbMPtsynG89fJU+p/iPYe5rKtVjSjzSNKVKVWXKjc+HXhn+171PEd9H/oVux/s+Nh/rHHBmI9B0X8T6V6zTIYYraCOCGNY4o1CIijAVQMAAelPrwKlR1JOUj3qcFCKjEKKKKgsKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAqtqFha6pp89jewrNbToUkjboQf89as0UAeB6zot14V1j+y7t2lgky1ldN/wAtkH8J/wBte/rwarV7lr+g2PiTSZNPv0Jjb5kdeHicdHU9iP8APFeI6hp19oGqtpOqAGYAtBOowlzH/eX0Pqvb6V6+DxXMvZz3PJxeF5f3kNiOiiivQOAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoop9jY32uaomlaUga5YbpJWHyW6f32/oO9ROcaceaWxUISnLliP0vSr3xHqw0nTTsYANc3OMrbRnv7sew/HoK9w0bR7LQdKg02wi8u3hXAzyWPdie5J5Jqv4b8O2XhjSUsLMFjnfNM/wB+Zz1Zj6/yHFa9eFXryrSu9j3aFCNKNluFFFFYGwUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFY/iXw3Y+KNKNleBkZTvgnT78L9mU/wAx3FbFFAHz9qFhf6Dqh0vVkC3GC0Myj93coP4l9/Veo+lR17h4g8P6f4l0t7HUIyVzujkQ4eJ+zKexH/6+K8W1fSdR8MagtjqwDJIcW16oxHcD0/2X9V/LIr18LjOf3J7nk4rCcvvw2IKKKK9A4AooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooq3oWh6j4svGt9NPk2cbbbi/ZcqnqqD+J/wBB3rOrVjSjzSNKdKVSXLEg07T9Q1/U/wCzNJQNMMGedx+7tlP8Tep9F6n6V7T4b8N2PhjSxZ2alnY7553+/M/dmP8ATtU2haDp/hzTEsNOh8uJTuZmOXkY9WY9yfWtKvDr4iVaV3se1QoRoxstwooorA3CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACqmp6ZZaxp8thqFslxbSjDxuP1HofQjkVbooA8P8AE3hS+8ISGbdJeaKT8t0Rl7f2lx1H+3+eKyVZXUMpBUjIIPBr6FZVdSrKGUjBBGQRXmXif4avbtJqHhdVUElpdMZsI3qYj/Af9n7v0r0cNjXH3am3c8/EYJS96nv2OIoqKKdZHkiKvFPEdssMq7Xjb0ZTyKlr1VJSV0eW4uLswooopiCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACmSyxwRNLK6oijJZjgChDNc3qWFhbSXl9JykEQ5x6seir7mvSPC/w2is5otS8QPHe3yHdFbqMwQH1AP32/2j+A71y18XClpuzqoYWdXV6I5nwz4Gv/ABPsu9REthox5CHKzXQ/miH16kdMZzXr9lZW2nWcVnZwRwW8S7Y441wqip6K8apVlUlzSZ69OlGnHligooorM0CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAOe8S+DNJ8ToJLmNoL5BiK8g+WVPYn+IexyK8n13QNX8Kuf7UiE9jnCahAp2f8AbReqH9PeveaRlV0KOoZWGCCMgitqNedJ+6zGrQhVXvI+elZXUMrBlPIIOQaWvRtd+F1jcs91oEw0u6J3GELut5D7p/B9Vx9DXnep2uoaBOINcsns2Jwk/wB6CT/dk6fgcH2r1qOMp1NHozy62DqU9VqhtFICCAQcg9xS11nIFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFMmmit4zJNIsaDqzHArR0bw5r3iQq2nWRtrNv8Al+vFKIR6on3n/Qe9Z1K0KavJmlOjOo7RRmz3ENtEZJ5FjQd2Nb+geCda8SbZphJpOmNz5sifv5R/sIfuj3b8q73w78PdH0GVLuUNqGpLz9quQDsP+wvRPw59662vLrY6U9IaL8T06OCjDWer/AytB8OaX4bszbaZaiIMcySMd0kp9WY8k/5FatFFcB3BRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABTJoYrmF4Z4klicYZHUMrD0IPWn0UAcBrHwr06YtPoVw+lTnnyQPMt2P+4T8v/ASPpXC6noPiDQtx1LSpHgXrdWWZo8epAG5R9RXvNFb0sTUp7PQwq4anU+JanzrBcwXUe+CVJF9VOalr2PW/A3h7XpGmurBYrs/8vVsfKlz6ll6/jmuM1D4WarbZbSNZiukHSG/j2t/38QfzWvQp5hF/GrHDUwEl8DucfRU9/pWuaOT/AGnol5Cg/wCW0C+fHj13Jkj8QKoQX1pcnENxG7f3QwyPw612QrU5/CzjnRqQ+JFiiiitDMKKKKACiiigAooooAKKKKACiiigAooooAKKKrHULUTCFJRLMekUIMjn/gK5NKUlFXbsOMXLRK5ZorR0/wALeKNWwbXRntYj/wAttQfyQP8AgHL/AKCuq074ThyH1vWZpx1NvZL5KfQtyxH0IrkqY2lHbU6oYKrLfQ89lvIIpVhL7pn4WJAWdj7KOTXQ6V4I8Ta1tdrdNItT/wAtbwbpSPaIHj/gRH0r1jSPDuj6BEY9K063tcjDMifO3+8x5P4mtOuGpjqktI6HbTwNOOstTkdC+HOhaNKl1NG+pXy8i4vMNtP+wn3V/AZ9666iiuNtt3Z2JJKyCiiikMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACsvU/Dmi60D/aWlWd039+WFSw+jdRWpRQBwl38J9BkJNhc6jpx7LDcb0/75kDfpisW5+FWsRZNlr9tOOyXVqUP/fSN/7LXqtFaxrVI7SZnKjTlvFHilx4H8Y2px/Zdpd4/itbwDP4SBazptH8Q22fP8NaoCOvlRrL/wCgMa98orZY6supg8FRfQ+dZJngOLiyv7dh1E1nKp/VarNrGnocPcqh9HBX+dfSdIQCMEZHvWizCp1SIeX0+jZ83jVtOI4v7b8ZVH9aX+1NP/5/rb/v8v8AjX0O+nWUhy9nbsfVolP9KZ/ZOm/9A+0/78r/AIVX9oy/lJ/s+P8AMfPR1bTl639t+Eqn+tNGs6cxwl0jn0TLfyr6KTTrKI5js7dD/sxKP6VYACjAAA9BSeYz7IFl8O7PneKSa5/49dO1K5z/AM8bKVv/AGWr0OieI7rAt/DWpknp5yrCP/H2Fe90VDx9V7WLWApLueL2/gHxhdYzaadZjv8AaLosfyRSP1rXtfhRfyYbUfEIjB6x2VqB/wCPOT/KvUaKyliq0t5G0cNRjtE4qz+FnhiAhrqK61Fh3vLhmH/fK4X9K6qx0yw0uHydPsba0j/uQRKg/QVborBtvVmySWiCiiikMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD/9k=" alt="image" /></p>
+<p>Source: Authors’ calculations based on Berkman daily schedules.</p>
+<h2 id="unpredictability-pervasive-or-concentrated">Unpredictability:
+Pervasive or Concentrated?</h2>
+<p>An alternative way of understanding churning is to determine whether
+cross-out and pickup shifts are concentrated among a limited subset of
+workers, or whether a substantial proportion of workers are significant
+participants in this process. For example, the literature suggests that
+less than 3 percent of the population is responsible for 75 percent of
+violent crime.19 If 3 percent of the workforce are responsible for 75
+percent of the churning, that changes how we think about the issue: It
+would mean unpredictability is not pervasive or difuse but instead is
+concentrated.</p>
+<p>Figure 5.3 Distribution of Disruptions to the Fixed Schedule</p>
+<p><img role="img" aria-label="image" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAJ9A30DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK5/xD4y0nw3DO10000sEfmSQ20RkZVPQtjhQfViK6CuS+Jv8AyTfXP+uH/swoA6W2vI7jTob3/VxSRCX5zjaCM81z0/jm1t9PXVX02/8A7GZgP7QCpsAJwH27t+zPfb+FUfFFxJa/By6liJD/ANlouR6FVB/Q1Z1G2ib4TTwbR5Y0fAHbiKgDa1DXrWxa0ijSS7ubzJtoLfaWkAGS2SQAoHcmodJ8S2+p6ndaXLbXFlqVqoeS2uNuSh6OpUkMv41594BuZbvxfowuCWMHhqLZntlxk/kBW9qYMXxr0R4+PO0yZJMdwCSM/jQB3tFNkkWKJ5HJCopY4BPA9hXNf8LB8Of8/N5/4Lbn/wCN0AdPRWbo+vabr8M0um3DSrDJ5cgeJ42RsA4KuAehB6VpUAFFFFABRRRQAUUUUAFFFFABRWHqXjHw/o981lqGqQwXKqGaNgxIB6dBVT/hYnhP/oNwf98t/hQB09Fcx/wsTwn/ANBuD/vlv8KP+FieE/8AoNwf98t/hQB09Fcx/wALE8J/9BuD/vlv8KP+FieE/wDoNwf98t/hQB09Fcx/wsTwn/0G4P8Avlv8KP8AhYnhP/oNwf8AfLf4UAdPRXMf8LE8J/8AQbg/75b/AAo/4WJ4T/6DcH/fLf4UAdPRWFp3jLw9q9+ljYapDPcyAlY1DAkAZPUVu0AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRXNzeP/AArb3EtvLrdsssTmORecqwOCDxTP+FieEf8AoO23/j3+FAHT0VzH/CxPCP8A0Hbb/wAe/wAKP+FieEf+g7bf+Pf4UAdPRXMf8LE8I/8AQdtv/Hv8KP8AhYnhH/oO23/j3+FAHT0VzH/CxPCP/Qdtv/Hv8KP+FieEf+g7bf8Aj3+FAHT0VzH/AAsTwj/0Hbb/AMe/wo/4WJ4R/wCg7bf+Pf4UAdPRWVo/iTRtfaddK1CK7MG3zRHn5N2cZz64P5Vq0AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFRXNzDZ2s11cOI4YUaSRz/CoGSfyFAEtFcuvxF8KuoZdV3KRkEW8pBH/AHzS/wDCwvC3/QTP/gNL/wDE0AdPRXMf8LC8Lf8AQTP/AIDS/wDxNH/CwvC3/QTP/gNL/wDE0AdPRXMf8LC8Lf8AQTP/AIDS/wDxNH/CwvC3/QTP/gNL/wDE0AdPRXMf8LC8Lf8AQTP/AIDS/wDxNH/CwvC3/QTP/gNL/wDE0AdPRXMf8LC8Lf8AQTP/AIDS/wDxNH/CwvC3/QTP/gNL/wDE0AdPRVHStXsNbsvtmnXAnt97JvClfmBwRggGr1ABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABXKfEG21LVPCl/pGmaXcXlxdxbVdJIkRTuH3i7g9uwNdXRQBzCaZPrvgWXRL+xnsJXsxbMJmjb5tmNwKM2QCPashV1+58DjwxJpFxFqRtxZPckqYAmNpkDZ5G3nGM57V31FAHC3Ph258O+JNG1nSrSS7tbax/s66hiI8zyxyrqCRnB6jrWjp+nXOp+M38R3VrJawwWn2S0imwJGy253IBOOwAPPWupooAKKKKAOY8N/8AI1eLv+v6H/0mirp65jw3/wAjV4u/6/of/SaKunoAKKKKACiiigAooooAKKKKAOY0b/kfvFH/AFysv/QZK6euY0b/AJH7xR/1ysv/AEGSunoAKKKKACiiigAooooAKKKKAOY1z/kefCn/AG9/+ihXT1zGuf8AI8+FP+3v/wBFCunoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAOY8B/8gC5/7Cd7/wClEldPXMeA/wDkAXP/AGE73/0okrp6ACiiigAooooAKKKKACiiigDmNM/5KN4h/wCvGy/nPXT1zGmf8lG8Q/8AXjZfznrp6ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACsjxX/AMidrf8A2D5//RbVr1keK/8AkTtb/wCwfP8A+i2oAn0L/kXtM/69Iv8A0AVoVn6F/wAi9pn/AF6Rf+gCtCgAooooAKKKKACiiigAooooA5jwR/x5ax/2Gr3/ANHNXT1zHgj/AI8tY/7DV7/6OaunoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAOY8N/8jV4u/6/of8A0mirp65jw3/yNXi7/r+h/wDSaKunoAKKKKACiiigAooooAKKKKAOY0b/AJH7xR/1ysv/AEGSunrmNG/5H7xR/wBcrL/0GSunoAKKKKACiiigAooooAKKKKAOY1z/AJHnwp/29/8AooV09cxrn/I8+FP+3v8A9FCunoAKKKKACiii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MRz1xWrd6LqWqeGDqM/iHULe/ktDKVtyogXK52+WRyvbkk+9aN5peo+J/D+oabrkFrZRXcXlpHbymZkPXczEKDzjgDt1rI0zSvG0WhHw/ey6Z5CQGBdRjkcyMmMAbCuA2OM5OPQ0AWfhX/yTXRv+ubf+htXY1zXgTRtS8O+F7XR9SW1L2qlVkt5mcPlieQVXHX3rpaACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigDlLbwtqUHjafxI2rWrmeBbd7cWLACMHIw3m/e98Y9q6uiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKK5G++I+iWGoXNlJFfPLbyGKQx2+V3Drg55pqLk7JCclHVs66iuK/4WjoX/PvqX/gN/wDXre8P+I7HxLaz3FiJlWGXynE0ewhtobp9GFOUJR1aEpxloma9FFcx4q8YDwobZrjSrm4guJVgjkhdOXboCCQR9ako6eiobWWWa3SSe3NvIesbMGK/iOKmoAKKKKACiiigAork7rxld28F/dJ4bv5rKyeVZLhJ4QCIyQxClw3Y9qgtfHlxeaNBrEXhnUP7Om2lZzPBwC23O3fu6+1AHZ0VzWi+KZtU8Uapoc+mG0ksI43LmYPv39OAOOPeuloAKKKKACiiigAorE1LxLBZ6mmlWltNqGpsnmfZoMDy0/vOzEBR9eT2BqhqHi2/0OH7XrPh64hsF/1lzazrOIh6svBx7gGgDqqKgsr221GyhvLOZJreZQ8ciHIYGp6ACiiigAooooAKKKKACiig9PWgAorkrXx5ayeNP+EWvLG4s78x70aR0ZH4yACD1xn8q62gAorktI8eWuu+J77RdNsbib7C+2a53oIwM4JHOTznt2rraACiiigAoqve31pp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MlEvIzNj/d6E+warnh7xLpviaxa606Rj5bGOaGRdskTjqrL2NAGvRRRQAUUUUAFFVrTULO/acWl1FOYJPLl8pw2x+6nHf2qzQAUUVzXizxcPCVvHdXOmXNxaySLEJIXTh2zgYJB7daAOlorl73xVqen24ubrwrfpb7lVnFxA2zJABID56ntXUUAFFFFABRRRQAUUUUAFFFFAGB4y0vUdc8MXulactr5l3GYme4lZAgPcbVbP04q54etr2x0Kzs7+O3Sa3iSHMErSKwVQM5KqRnHTH41p0UAFFclcePLWw8Y2vhvULC4tbi7GYZmdGjbOQvQ5GSMV1tABRXJR+PLW78Z3Hhmwsbi6ubZd00quixqOM9Tk4ziutoAKKKKACio554bWB57iVIoY1LPJIwVVHqSelYfiHxONH8MPr1laDUbVI/NzHMEBTsQSDnr2FAHQUVV027/tDS7S92bPtEKS7M527gDjPfrVqgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK8au/wDkOaz/ANhCb/0KvZa8f1Gx1OLXdWI0fUZEkvZJEeO2ZlZScggitKTSlqdWEkozu2V67H4bf8emt/8AYQH/AKIirkPs2p/9APVv/AN67T4d2t3bWGqtd2dxama+3xrPGUZl8mNc4PbKkfhV1ZJrQ3xdSMoJRfU7KvNrq4N38fLO1uTmO00xnt1PTe3Uj3x/KvSa4rxn4Tv77V9O8S6A8S6zpxwI5ThLiPuhPY8n86wPOO1rye1W8074yeJ4dIkhh87T1uX82IvGJPlOSoZeTk9+9drb+JNRmhCv4W1WK8xgxMYvLDf9dN+CPfr7VU03QLnSYdY1i6gN9rWpnMqWxUBFxhY0LlRgDqTjNAGHoWqeNfFHgmLWrbVLCynAkYR/ZPM88qx4JJ+QcY4BPfNWE+I7L4A0nWpYIEv9RmFqqO22JZNxUsT2UYJ/r3q98PtM1TSfA6aPqWnS2t1Csg+aSNlfczEYKsfUdcVykHgnX5vh1plh/Z5ttY0e8+1wxzyRtHcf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9x60AeYX2/Vvgzpl5qSCa9ttRS2hu2H73yxJjhuvt+FdV8SvD2laP4fsdV06xhtdQtr+ApcxLiRstzubq2ffNdRrHgbT9X0W00dbq7sdOtSpjgtPLAypyCSyMf1571a13wvB4i0BNJ1C+u2VZEkNwmxZCynI/h2/pQByfxF0qyvfFfg83MAl+0XxilDMSGTb0xnj8KZ4v0awg8U+B9LggENl9pnXyo2KjBUEjI557/Wup17whFr9np6T6lex3dhL50F7EUWQN7gLt/QdKhvfBKX99pl7Nrmq+fppLW7ZhOGIwzHMZzn8vTFAHO6/o+naB8R/B9zpFnBYvcyywTC2QRrIgToQODXpdYWt+F4NcvdLvZb67t7nTXaSCSDZyxAB3BlIPT0rcUEKAWLEDqe9AC0UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQBj6x4X0nX5oJdShnlaBg8QW7ljVGHRgFYDPv1rVhiWCFIkLlUGAXcu34kkk/U0+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAP/Z" alt="image" /></p>
+<p>Source: Authors’ calculations based on Berkman daily schedules.</p>
+<p>How many of the people we observed did not participate at all in this
+churning? How many people showed up, worked their job, never took a day
+of, and never picked up a day? The answer is: zero. Not one employee did
+that over the course of six months. Churning is a significant part of
+the experience of just about every worker.</p>
+<p>Just about everyone “crossed out” now and then, missing days they had
+been scheduled to work, and almost no one did a lot of it; about four
+out of five workers crossed out an average of one to four times a month—
+that is, somewhere between once a week and once a month (see figure
+5.3). Remember, however, that cross-outs include vacation days as well
+as sick days, a point discussed later in this chapter and explored in
+more detail in chapter 7. There was much more of a spread when it came
+to picking up extra shifts.20 A little over one-quarter of the employees
+we observed did so less than once a month, and a little over one-quarter
+did so more than four times a month—that is, on average they picked up
+at least one extra shift a week. And if we combine pickups and
+cross-outs, and ask how many people had less than once a month when they
+varied from the set schedule, the answer is less than 3 percent of the
+workforce (2.7 percent);</p>
+<p>almost six out of ten people (58.9 percent) did so more than four
+times a month. Most people varied from the fixed schedule at least once
+a week.</p>
+<p>We do not have equally detailed analyses of long-term data for any of
+the other employers, but an analysis of data for the Outercity hospital
+for a two-week period in September 2007 shows that in the emergency
+department 39 percent of the nurses picked up one or more shifts for
+which they had not been scheduled and on the medical floor 48 percent
+did so.21 These data, combined with the survey results we presented
+earlier showing that one out of five times the previous week’s hours
+were not “usual,” suggest that Berkman’s high levels of churning were by
+no means an anomaly.</p>
+<h2 id="who-is-most-and-least-likely-to-not-work-as-scheduled">Who Is
+Most (and Least) Likely to Not Work as Scheduled?</h2>
+<p>In most academic analyses, the primary focus is on variation—who is
+most and least likely to engage in the behavior. By far the most
+interesting and important point about churning is what we just
+discussed: the overall extent of it, and the extent to which such
+behavior is widespread. Nonetheless, we still want to know: Who is most
+and least likely to churn?</p>
+<p>For the overall level of crossing out—not working when scheduled to
+do so, the surprising finding is that at least at the Berkman nursing
+home, none of the demographic variables available to us had a
+significant impact on the frequency with which people crossed out.22
+There is a tendency to think that null results are not interesting, but
+these are actually important results: for cross-outs overall, at least
+at the Berkman nursing home, it did not matter whether you were a
+well-paid nurse or a lowpaid nursing assistant, whether or not you were
+the mother of a young child, or whether you were white or black or
+Latina. Members of every group had numerous days when they crossed out,
+and no category of worker was more (or less) likely to take of a day on
+which they had been scheduled to work.</p>
+<p>This lack of a relationship between cross-outs and demographic group
+holds true only if we look at cross-outs as a whole. Explanations for
+why employees missed a shift were noted on the schedule sheets. The
+codes used were devised by the employer, of course, for the employer’s
+own purposes; if employees could devise the reason codes, they might
+develop a diferent set (a day of taken for a child, taken for self, and
+so on). Although the codes enable us to begin to get at the reasons for
+variations from the schedule, we should note that, since these are
+employer codes, we have information only on why employees crossed out
+and failed to work as scheduled in advance. We do not have information
+on why employees chose to pick up extra shifts when they did (perhaps to
+pay a bill, to save for a car or vacation, or because child care was
+available that day).</p>
+<p>The clearest contrast among these codes is between those times when
+an employee took the shift of with very little advance notice and those
+times when an employee took an extended vacation, which had to be
+requested at least a month in advance and during the summer had to be
+requested several months in advance. It is presumably easier for an
+employer to deal with a request submitted months in advance than it is
+to find a last-minute replacement.23</p>
+<p>We can look at this same issue from an employee’s point of view. The
+employee will be sanctioned if she takes the day of with only a day or
+two of advance notice, which usually happens because she or her child is
+sick or because of some other quasi-emergency. The employee can avoid
+this sanction by arranging for another employee to take her place
+through a schedule swap (“I’ll work Friday for you if you’ll work
+Tuesday for me”— see chapter 10). Swaps and call-outs (calling in to
+report being unable to work owing to their own illness, that of a child
+or family member, or other emergency) are all ways of dealing with the
+need for a day of that arises at the last minute, and together they
+constituted a little more than one out of four of the reasons listed why
+workers did not work as scheduled at Berkman.24</p>
+<p>Although the overall number of cross-outs does not vary by the
+workers’ demographic characteristics, there is variation when we look
+separately at call-outs and swaps. At the bivariate level, mothers are
+twice as likely as nonmothers to call out and swap, and nursing
+assistants are twice as likely as nurses to call out (even though, as we
+show later, they are more likely to face penalties when they do so).
+Motherhood is the driving factor here. It makes sense that, in our
+society, mothers of young children would be the ones who stay home with
+a sick child and who are more likely to get sick themselves from
+exposure to a sick child; mothers thus call in sick for both their own
+illnesses and their children’s illnesses. Motherhood and occupation are
+correlated: the nursing assistants at Berkman were more likely to be
+mothers (r = 0.40).</p>
+<p>At the other end of the spectrum of cross-outs, consider extended
+vacations planned well in advance. Vacation as a listed reason accounts
+for almost one-quarter of the shifts crossed out from the advance
+schedule.25 Employers have trouble even with those, and we learned in
+our interviews about people being pressured not to take vacations, or
+not to take them when they wanted to. But we also need to deconstruct
+the category of vacations. For doctors, a typical vacation is a week or
+two of, at a destination resort, getting a real break from work. That is
+not the reality for nursing assistants, many of whom do not take
+vacations; one of their “benefits”</p>
+<p>is being able to skip a week or two of vacation and be paid extra for
+it.26 Workers do this because they need the money. As one nursing
+assistant who was better of and owned and lived in a trailer told us,
+“When I buy my vacation time, I save it so I know I have the oil for the
+coming winter.” Many others take their vacation a day at a time for
+family, using it, in effect, as extra sick leave. A day recorded by the
+employer as vacation may be used by the employee to take a child to a
+doctor’s appointment. As one nursing assistant noted, “For years now, I
+haven’t taken any vacation time. Not a vacation—I mean, I’ll take my
+hours so I can take a day of, but I’m usually watching my kids or doing
+something like that.” Normally Berkman administrators would impose a
+sanction if an employee took a single day of on short notice, but if the
+employee could persuade another employee who was not scheduled for that
+day to work it instead, then she would avoid any penalty. Thus, in the
+data available to us, a one-day “vacation” might actually have been a
+day spent at home with a sick child (see chapter 10).27 That would be
+quite diferent from taking a week of to get a real break, and this is
+why we include vacation days in the broad definition of churning.</p>
+<p>So how many Berkman nurses and nursing assistants took “extended
+vacations” if by that we mean that they took of at least three scheduled
+shifts in a row? If they took of three shifts in a row and carefully
+worked around their schedules, they could probably get a week of. Our
+data cover six months, not a full year, but the April-to-October period
+includes the summer, which is the most common time to take a vacation.
+During those six months, only 24 percent of the employees took of three
+or more shifts in a row, that is, took a one-week vacation. At the
+bivariate level, whites (mostly nurses) were twice as likely as
+nonwhites to take a week’s vacation, and nonmothers were twice as likely
+as mothers (mostly CNAs) to do so. At least for these U.S. workers,
+taking an extended vacation was a race, class, and family privilege. For
+them, an “extended vacation” was extended only by comparison to the
+other Berkman employees—a European would be outraged at the notion that
+a week of should be considered an extended vacation.</p>
+<p>What these results mean is that in order to keep their jobs these
+employees could not miss too many days of work. Therefore, whether a
+nurse or a nursing assistant, a mother or a nonmother, white or black or
+West Indian or Latina, one way or another the person will be at work a
+large majority of the time. Employees who missed too many days would
+have been fired and thus would not have remained in our study; the
+people still employed were able, one way or another, to operate within
+the constraints imposed by the employer.</p>
+<p>Although this employer rule imposed one important sort of uniformity
+on all employees—how many total days could be missed—the circumstances
+of people’s lives, of course, are not uniform. The mother of a young
+child misses work not only because of her own illness but sometimes
+because she has to stay home with a sick child. Thus, although all
+Berkman employees had roughly the same number of days when they did not
+work their regular shifts, how they spent their days of varied a great
+deal. A white nurse with grown children told us that she took a week or
+two of for a planned-in-advance vacation trip, while a black nursing
+assistant with young children told us that she missed days because of
+her children’s illness and her cousin’s court date. The nursing
+assistant’s days of did not provide her with the same kind of break the
+nurse had; her time away from work did not serve to rest and rejuvenate
+her. Although the nurse and the nursing assistant took the same total
+number of days of when they did not work according to the fixed
+schedule, they did so in very different ways, and with diferent
+consequences for their sense of getting a break and being ready to
+return to work.</p>
+<h2 id="who-picks-up-extra-hours">Who Picks Up Extra Hours?</h2>
+<p>Although there was relatively little variation in the total number of
+days that people crossed out, the story was very diferent when it came
+to picking up additional shifts. Berkman nursing home restricted the
+number of days a worker could miss regularly scheduled workdays, but
+there was no employer requirement that each worker had to pick up a
+certain number of additional shifts. The decision to do so was entirely
+up to the worker (unless it created overtime) and depended above all on
+financial compulsion.</p>
+<p>The Berkman quantitative data show significant diferences, based on
+employees’ characteristics, when it came to choosing to work extra
+shifts. At the bivariate level, mothers picked up 50 percent more shifts
+than nonmothers, nursing assistants picked up 50 percent more shifts
+than nurses, and people of color picked up twice as many extra shifts as
+whites. On average, mothers picked up an extra shift almost once a week;
+nonmothers did so a little less than three weeks out of five. Evidently,
+for mothers— and, we might speculate, especially for the many single
+mothers in our database—the need for extra income overcame the
+complications of arranging child care. Whites picked up an extra shift
+in two weeks out of five, African Americans and Latinas in almost four
+weeks out of five, and West Indians more than once a week.</p>
+<p>A random efects logistic regression, with controls for day of the
+week, shift worked (day, evening, or night), and whether the employee
+stayed at Berkman or left within the next two years, shows that people
+of color were more likely than whites to pick up shifts and that mothers
+were more likely than nonmothers to do so; once race and motherhood are
+in the equation, however, there is no longer a statistically significant
+relationship with occupation, that is, with whether someone is a nurse
+or nursing assistant. These findings pose serious challenges to the
+arguments of conservatives who suggest that low-wage workers are
+uncommitted, unmotivated, or even lazy and that it is flaws in their
+character that produce their low incomes.28 The quantitative data from
+the Berkman nursing home show that nursing assistants, mothers, and
+people of color are not more likely to fail to work on a regularly
+scheduled day. They are more likely to need a day of with little advance
+notice—for their own illness or that of a child or for various other
+kinds of emergencies—but they make up these days of by taking fewer
+extended vacations; as a result, they work as scheduled as often as
+nurses, whites, and nonmothers do. When it comes to voluntarily picking
+up extra shifts, it is whites who, it could be said, do not “show a work
+ethic.”</p>
+<h2 id="making-sense-of-churning">MAKING SENSE OF CHURNING</h2>
+<p>Churning is pervasive. Some qualifications and objections can be made
+to the basic Berkman statistics—it is only one nursing home, the figures
+include per diem and agency employees as well as vacations—but these
+data accurately summarize the problem that employers face in stafing and
+underscore the “weapons of the weak,” that is, the extent to which
+ordinary workers are unwilling or unable to be tied to a rigid
+schedule.29 Most of the literature on work and work hours either
+neglects churning or ghettoizes one piece of it to a study of temp
+agencies or only low-wage jobs. Although we have precise quantitative
+data only for the Berkman nursing home, we find unpredictability and
+churning to be pervasive at other employers as well. Overall, the survey
+data, limited quantitative data from two hospitals, and the interview
+data all provide reason to believe that schedule churning is widespread
+in other organizations and occupations and is likely to be so in many
+other parts of the economy. Moreover, the Berkman nursing home never
+sent employees home because of fluctuations in the census of patients;
+in many hospitals a major source of churning is employers canceling
+shifts. If we neglect the problem of schedule churning, we fail to
+provide a sense of the juggling act required to remain employed and
+still have a life outside of one’s job.</p>
+<p>It is time-consuming and dificult enough to create systematic data on
+unpredictability and churning even when an employer keeps such records,
+but sometimes no records are kept of exactly what is of most interest
+for these issues. We thought we were going to get the same kind of
+churning data on emergency room doctors; we did receive the schedule,
+but it provided no useful information. The scheduler explained that the
+schedule for July 31 and thereafter was set by June 20. We asked about
+changes made between June 20 and July 31. The answer was that no record
+was kept of such changes, which were rare, since people had the
+schedules they wanted. One doctor had forgotten his daughter’s
+graduation,30 and one’s father had died; each of them arranged a switch
+with a colleague, but why keep a record of it? Similarly, when EMTs
+switched schedules to cover an hour or two, they often did so informally
+and kept no oficial record. The silence, the absence of a record, was
+perhaps the most telling indicator that these groups were not tightly
+and aggressively supervised.31</p>
+<p>For the analysis here, since we define churning as any variation from
+the oficial basic schedule set out in advance, it could be argued that
+much of the churning at Berkman was a function of its schedule being set
+a year in advance. (The other nursing home we studied also set its
+schedule a year in advance, as did the fire station.) If the nursing
+home had announced its schedule a month ahead of time, or a week ahead
+of time, or a day ahead of time, there would have been less variation
+from the schedule set out in advance, but these shorter time frames
+might have made people’s lives even more uncertain. At workplaces where
+schedules are posted only days ahead of time (which typically happens
+only for highly vulnerable low-wage workers), people are eager to have
+schedules set further in advance. Lambert reports that for the low-wage
+workers she studied, only three of the seventeen corporations posted
+schedules more than a week in advance.32 Henly, Schaefer, and Waxman
+report that “there is a flurry of activity on the day schedules are
+posted” as workers try to learn their schedule “so that they can arrange
+or re-arrange child care and other family activities for the upcoming
+week.”33 Lambert, Haley-Lock, and Henly suggest that “one possibility
+for improving scheduling practices in lowlevel hourly jobs is to post
+schedules further in advance and to limit changes thereafter.”34 They
+report that “several public policy organizations, including The Center
+for Law and Social Policy (CLASP), Center for Work-Life Law, DEMOS,
+Workplace Flexibility 2010, and Women Employed, have recently made
+schedule predictability a core element of their policy recommendations,”
+but elsewhere Lambert also notes the limits of voluntary employer
+action.35</p>
+<p>If schedule instability is to be studied across a range of places,
+perhaps we need to refine our definition of churning to take into
+account the fact that workplaces vary dramatically in how far in advance
+they set their schedules.</p>
+<h2 id="who-has-the-power">Who Has the Power?</h2>
+<p>If unpredictability and schedule churning are so significant, what
+are we to make of them? When we have presented our findings, we are
+commonly asked, “Does churning serve managers’ interests or workers’
+interests?” The simple answer: it serves both. But both the question and
+the answer are too simple.</p>
+<p>Employers, it could reasonably be said, have the power, above all
+because of the wage system and people’s need to work to earn a living.
+Karl Marx referred to the double freedom of the wage worker: free to
+work for whatever employer they choose, but also “free” of any means of
+support other than their wage and thus constrained to work for some
+employer.36 The nursing assistants we studied felt that they had a
+choice, and almost without exception they felt an urgent need for more
+income; to a lesser extent the same was true of the EMTs and of some
+(although by no means all) nurses. Doctors too were clear that they
+worked the hours they did to earn the income they and their families had
+come to expect. Moreover, workers cannot pick and choose which
+additional shift to work; they have to take what management makes
+available, and the additional shift may be on an unfamiliar unit or at
+an inconvenient time. It may require that the worker arrange child care
+at a moment’s notice. And then everything else about the worker’s life
+must take second place to the job: any plans or social arrangements must
+be dropped if a shift becomes available. In these circumstances, to say
+that a worker has choice, power, and flexibility makes sense only
+understood as very limited choice within a system controlled by
+others.</p>
+<p>But the flip side is also true: workers have gained a significant
+degree of leverage and have fought to preserve it. Through two centuries
+of struggle, workers have won and institutionalized the right to
+vacations and sick days (although, as chapter 7 will show, the use of a
+paid sick day may be penalized).37 Some workers have won and regularized
+the right to switch schedules with other workers for a day or more.
+Workers in the 1930s won the right to time-and-a-half pay for overtime,
+even if they did not win the right to a minimum number of hours.
+Employers would find it simpler if they could require workers to stay on
+the job—and do so to a limited degree with EMTs—but many employers have
+found that if they make significant use of mandatory overtime they are
+unable to attract and retain top-quality employees. In practice,
+therefore, when a hospital or nursing home needs a shift filled, workers
+have and use leverage.</p>
+<p>Nursing assistants reported that managers often begged them to work:
+“They’ll call the unit and they’ll say, ‘Oh please, please, can somebody
+work?’” A Berkman nursing home scheduler reported that in order to fill
+holes in the schedule, she went around the floors and “begged” people to
+take the vacant shifts. “That’s what I do. I go around, beg, say,
+‘Please can you work this weekend?’” Begging led to negotiations in
+which she often gave workers control over their future schedules. Asked
+if she ever cut deals with workers, she replied:</p>
+<p>All the time! All the time. That’s part of scheduling—you cut deals.
+I may say, “If you can work for me this day, I can give you this day
+of.” Sometimes, you know, like, if they needed a day of and they weren’t
+able to get that day of, and I know that they really need that day, I
+may say, “You know what, if you work this day, I’ll give you that day
+of,” and I’ll find the replacement for them.</p>
+<p>The Lucas Estates scheduler reported doing something similar when she
+desperately needed a nurse to fill a shift on the nursing home’s most
+skilled unit:</p>
+<p>I didn’t have anybody to replace on Skylark, which is your rehab
+unit, which is . . . you need two three-to-eleven nurses. So I made a
+deal. I called one of the nurses that works down there regularly and
+asked her if she could work. She said no. I said, “Listen—I’ll give you
+whatever you want. I’ll give you a weekend of.” So she did—she picked a
+weekend of. And I put her on the schedule. It was a Friday night, I’m
+sure she had plans with her husband. She canceled those plans and came
+in for us. So, you know, she did us a favor, we did her a favor back.
+And both were happy! (laughs)</p>
+<p>These arrangements have a cascade efect; in a web of time, solving
+today’s crisis creates next week’s churning. Workers can use their
+leverage to gain (limited) control of (a small part of) their
+schedule—in this case winning a weekend of in exchange for being willing
+to work an unanticipated day.</p>
+<p>Eforts to control the schedule are very important both to employers
+and to employees. Workers fight hard to win a measure of control within
+a system designed and dominated by employers. Although workers (usually)
+think about the issue of control in limited terms focused on specific
+decisions, often family-oriented (“I want to be at my daughter’s soccer
+game,” or “I need to take care of my son”), this jockeying for at least
+some control over their schedule has many of the elements of class
+struggle that Marx identified in his chapter on “The Working Day,” what
+he called “a protracted civil war, more or less dissembled.”38 Total
+hours are important, but often the ability to control the work schedule
+is even more important, and workers will win at least skirmishes in this
+war, frequently by relying on one another, even if they sometimes do so
+at a considerable cost. Usually, however, workers pay only a modest cost
+for winning a temporary and limited instance of schedule control, since
+past struggles have institutionalized a culture that permits such
+control as well as structural mechanisms that enable it (whether in the
+law, the development of alternative occupations, or union
+contracts).</p>
+<p>In the United States today most workers do not belong to a union. But
+the struggles between employers and unionized workers often provide a
+window into the issues that concern many other workers, even those with
+no way to engage in collective action. We see that here when a small
+local hospital with unionized nurses was taken over by a much larger
+nonunion hospital. Two issues, both about unpredictability, stood out
+above all others in the contract negotiations. Management’s intransigent
+line and nurses’ unwillingness to capitulate led to a strike.</p>
+<p>One issue was overtime pay: under the preexisting contract, if a
+twentyfour- or thirty-two-hour-a-week nurse agreed to stay past the end
+of her shift, she received overtime pay for the extra hours, even if her
+total for the week was less than forty hours; management wanted to
+eliminate this.39 Second, management wanted to impose on nurses a
+variant of the Berkman “it’s always your fault” sick leave policy for
+CNAs, the policy that said that an employee incurred a penalty anytime
+she missed work, for whatever reason, even if she had many unused sick
+days. The central issue of the struggle was how to respond to common
+unpredictability in schedules and the degree to which the employer could
+either reward employees for agreeing to do extra or penalize employees
+for not doing all that the oficial basic schedule required. The hospital
+was seeking to strengthen its control and impose harsher rules.
+Employees fought back because they wanted to maintain some freedom and
+power to respond to the normal unpredictability in their lives without
+paying harsh penalties when they did so.</p>
+</body>
+</html>
