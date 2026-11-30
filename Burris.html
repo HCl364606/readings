@@ -1,0 +1,2943 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>full</title>
+  <style>
+
+html {
+color: #1a1a1a;
+background-color: #fdfdfd;
+}
+body {
+margin: 0 auto;
+max-width: 36em;
+padding-left: 50px;
+padding-right: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+hyphens: auto;
+overflow-wrap: break-word;
+text-rendering: optimizeLegibility;
+font-kerning: normal;
+}
+@media (max-width: 600px) {
+body {
+font-size: 0.9em;
+padding: 12px;
+}
+h1 {
+font-size: 1.8em;
+}
+}
+@media print {
+html {
+background-color: white;
+}
+body {
+background-color: transparent;
+color: black;
+font-size: 12pt;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+}
+p {
+margin: 1em 0;
+}
+a {
+color: #1a1a1a;
+}
+a:visited {
+color: #1a1a1a;
+}
+img {
+max-width: 100%;
+}
+svg {
+height: auto;
+max-width: 100%;
+}
+h1, h2, h3, h4, h5, h6 {
+margin-top: 1.4em;
+}
+h5, h6 {
+font-size: 1em;
+font-style: italic;
+}
+h6 {
+font-weight: normal;
+}
+ol, ul {
+padding-left: 1.7em;
+margin-top: 1em;
+}
+li > ol, li > ul {
+margin-top: 0;
+}
+blockquote {
+margin: 1em 0 1em 1.7em;
+padding-left: 1em;
+border-left: 2px solid #e6e6e6;
+color: #606060;
+}
+code {
+font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+font-size: 85%;
+margin: 0;
+hyphens: manual;
+}
+pre {
+margin: 1em 0;
+overflow: auto;
+}
+pre code {
+padding: 0;
+overflow: visible;
+overflow-wrap: normal;
+}
+.sourceCode {
+background-color: transparent;
+overflow: visible;
+}
+hr {
+border: none;
+border-top: 1px solid #1a1a1a;
+height: 1px;
+margin: 1em 0;
+}
+table {
+margin: 1em 0;
+border-collapse: collapse;
+width: 100%;
+overflow-x: auto;
+display: block;
+font-variant-numeric: lining-nums tabular-nums;
+}
+table caption {
+margin-bottom: 0.75em;
+}
+tbody {
+margin-top: 0.5em;
+border-top: 1px solid #1a1a1a;
+border-bottom: 1px solid #1a1a1a;
+}
+th {
+border-top: 1px solid #1a1a1a;
+padding: 0.25em 0.5em 0.25em 0.5em;
+}
+td {
+padding: 0.125em 0.5em 0.25em 0.5em;
+}
+header {
+margin-bottom: 4em;
+text-align: center;
+}
+#TOC li {
+list-style: none;
+}
+#TOC ul {
+padding-left: 1.3em;
+}
+#TOC > ul {
+padding-left: 0;
+}
+#TOC a:not(:hover) {
+text-decoration: none;
+}
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+table {
+display: table; overflow: auto;
+max-width: 100%;
+border-collapse: collapse;
+page-break-inside: avoid;
+}
+table th {
+text-align: center;
+font-weight: bold;
+}
+table td,table th {
+border: 1px solid #dfe2e5;
+padding: 6px 13px;
+}
+table tr {
+background-color: #fff;
+border-top: 1px solid #c6cbd1;
+}
+table tr:nth-child(2n) {
+background-color: #f6f8fa;
+}
+</style>
+</head>
+<body>
+<h1 id="the-academic-caste-system-prestige-hierarchies-in-phd-exchange-networks">The
+Academic Caste System: Prestige Hierarchies in PhD Exchange
+Networks</h1>
+<p>Val Burris</p>
+<p>University of Oregon</p>
+<p>The prestige of academic departments is commonly understood as rooted
+in the scholarly productivity of their faculty and graduates. I use the
+theories of Weber and Bourdieu to advance an alternative view of
+departmental prestige, which I show is an effect a department’s position
+within networks of association and social exchange—that is, it is a form
+of social capital. The social network created by the exchange of PhDs
+among departments is the most important network of this kind. Using data
+on the exchange of PhDs among sociology departments, I apply network
+analysis to investigate this alternative conception of departmental
+prestige and to demonstrate its superiority over the conventional view.
+Within sociology, centrality within interdepartmental hiring networks
+explains 84 percent of the variance in departmental prestige. Similar
+findings are reported for history and political science. This
+alternative understanding of academic prestige helps clarify
+anomalies—e.g., the variance in prestige unconnected to scholarly
+productivity, the strong association between department size and
+prestige, and the long-term stability of prestige rankings—encountered
+in research that is based on the more conventional view.</p>
+<p>tance of departmental prestige for the career prospects of academic
+professionals. The prestige of the department in which an academic
+received a PhD consistently ranks as the most important factor in
+determining the employment opportunities available to those entering the
+academic labor market. Across a range of academic fields, studies report
+a high correlation between the prestige of the departments in which
+academics received their degrees and the prestige of the departments
+where they obtained jobs, especially their initial jobs (Caplow and
+McGee 1958; Berelson 1960; Crane 1965; Hargens and Hagstrom 1967, 1982;
+Shichor 1970; Zuckerman 1970; Cole and Cole 1973; Long, Allison, and
+McGinnis 1979; Reskin 1979; Baldi 1995). This effect holds independently
+of differences in pre-employment productivity (Long 1978; Long, Allison,
+and McGinnis 1979; McGinnis and Long 1988; Baldi 1995). Moreover,
+through a process of cumulative advantage, academic scientists and
+scholars who secure employment in the more prestigious departments gain
+differential access to resources and rewards that enhance their
+prospects for subsequent career recognition (Merton 1968; Reskin 1977,
+1979; Long 1978; Long, Allison, and McGinnis 1979; Long and McGinnis
+1981; Allison, Long, and Krauze 1982; McGinnis and Long 1988; Keith and
+Babchuk 1994; Zuckerman 1988). This cycle results in a stratified system
+of departments and universities, ranked in terms of prestige, that is
+highly resistant to change.</p>
+<p>Although the existence of a well-institutionalized and
+self-perpetuating prestige hierarchy in academic employment has long
+been recognized, the structural properties of this stratification system
+rarely have been subjected to systematic research. More commonly,
+studies use individual scholars or departments as the unit of analysis
+when examining the relative importance of various factors that are
+hypothesized to predict department prestige and the employment outcomes
+of individual PhDs. These studies have taught us much about how the
+academic marketplace functions but still leave us with many unanswered
+questions. Most important, the concept that stands at the center of this
+research—departmental prestige— remains elusive and inadequately
+theorized.</p>
+<p>I depart from the usual practice of treating prestige as an attribute
+attached to individual faculty or departments. Instead, I elaborate an
+explicitly structural understanding of prestige, which I conceptualize
+as an effect of the position of academic departments within networks of
+association and social exchange—that is, as a form of social capital.
+Undoubtedly, there are multiple social networks through which
+departmental prestige, as a form of social capital, circulates and
+accumulates. The most important network, I argue, is that formed by the
+exchange of PhDs (or, equivalently, the exchange of jobs) among
+departments.<sup>1</sup> This manner of conceptualizing departmental
+prestige brings us full circle; not only does departmental prestige
+influence the structure of academic employment, it also is itself an
+artifact of that employment structure.</p>
+<p>In the following section I discuss the conventional view of academic
+prestige and empirical research that points to the limitations of this
+concept. The next two sections lay the theoretical foundation for an
+alternative understanding of academic prestige as a form of social
+capital. The following sections then summarize the results of an
+empirical study that employs data on hiring networks within sociology
+and two other disciplines to operationalize this alternative concept of
+academic prestige and demonstrate its superiority over conventional
+measures.</p>
+<p>In the conclusion, I consider the broader implications of these
+findings for the stratification of academic disciplines.</p>
+<h2 id="the-conventional-view">THE CONVENTIONAL VIEW</h2>
+<p>The common understanding of academic prestige (and its impact on
+academic careers) interprets the prestige ranking of departments as
+resting on the scholarly accomplishments of the faculty employed and the
+graduates trained by those departments. This is consistent with Merton’s
+(1973) classic formulation of the normative ethos of science, which
+asserts that the assessment of quality and the distribution of rewards
+in scientific fields (and, by extension, other academic disciplines) are
+governed by the meritocratic application of universalistic criteria.
+From this perspective, high-ranking departments are presumed to be those
+with highly productive faculty, and graduates from those departments are
+preferred within the academic marketplace because of the expectation
+that they, too, will be highly productive scholars (Long and Fox
+1995).</p>
+<p>However important universalistic criteria may be within the normative
+ethos of academic institutions, there are nevertheless empirical
+problems with this view of departmental prestige and its effects.
+Numerous studies have investigated the presumed association between
+faculty productivity and departmental prestige (Cartter 1966; Hagstrom
+1971; Cole and Cole 1973; Keith and Babchuk 1994, 1998; Jacobs 1999).
+Consistently, these studies do report a positive correlation between
+objective measures of faculty productivity and departmental prestige,
+but the magnitude of this association is sometimes weaker than the
+Mertonian hypothesis might imply. For example, data reported in the most
+recent National Research Council (NRC) ranking of graduate sociology
+departments reveal that objective indicators of faculty publications,
+citations, and research grants together explain approximately 30 percent
+of the variance in prestige scores among sociology departments
+(Goldberger, Maher, and Flattau 1995). Incorporating other, more
+refined, measures of faculty productivity allows me to account for
+slightly more than half the variance in prestige scores among sociology
+departments. This is a considerable improvement, but it still leaves
+much of the variation in departmental prestige unexplained. By
+comparison, something as seemingly unrelated to “quality” is the number
+of faculty in a department alone accounts for roughly 35 percent of the
+variance in prestige scores among sociology departments. Similar
+associations between faculty size and departmental prestige are reported
+in earlier studies (Cartter 1966; Jones, Lindzey, and Coggeshall 1982).
+This pattern, which is not unique to sociology, has puzzled many who
+have pondered the meaning of departmental prestige rankings.</p>
+<p>Also puzzling is the stability of departmental prestige rankings over
+long periods of time, despite the tremendous turnover of faculty, the
+intense competition for scholarly recognition, and the rise and fall of
+new theories and lines of research. In sociology, the top-ranked
+departments in the latest prestige ranking are, with but a few
+exceptions, virtually identical to those in the first such study done in
+1925 (Table 1).<sup>2</sup> Overall, Keith and Babchuk (1994, 1998)
+demonstrate that the strongest predictor of current departmental
+prestige is past departmental prestige, even after controlling for
+faculty productivity. Moreover, the modest changes in departmental
+prestige rankings from one decade to the next are not explained by
+changes in faculty productivity (Baldi 1994; Keith and Babchuk
+1998).</p>
+<p>Finally, there is little evidence of any independent effect of the
+prestige of one’s PhDgranting department upon productivity, either at
+the predoctoral stage or later in the academic career. The strongest
+predictors of postdoctoral productivity are predoctoral productivity
+(publications and/or citations) and how quickly candidates complete the
+doctorate. However, neither of these factors weighs heavily in the
+hiring decisions of academic departments compared with the importance
+given to the prestige of one’s PhD-granting department (Clemente and
+Sturgis 1974; Long 1978; Long, Allison, and McGinnis 1979; Long and
+McGinnis 1981; McGinnis and Long 1988; Baldi 1995).</p>
+<p>Various explanations have been advanced to account for these
+anomalies in the conventional view of departmental prestige. Some have
+suggested that the close association between departmental prestige and
+faculty size is because a well-rounded department needs to have a
+certain number of faculty members so that it can achieve prominence
+across the core subfields of a discipline (Hagstrom 1971). Others have
+argued that having a large faculty increases the visibility of a
+department, thereby introducing a distortion into the perceptions of
+those asked to rank the “quality” of departmental faculty, who easily
+confuse quality with quantity (Elton and Rodgers 1971; Elton and Rose
+1972; Dolan 1976; Goldberger, Maher, and Flattau 1995). A variant of
+this argument is that the perception of departmental quality is
+influenced strongly by the presence of one or a few highly visible
+“stars” whose prominence eclipses the attention given to the average or
+cumulative productivity of the remaining faculty. Generally, large
+departments can be expected to have a greater number of stars, and so a
+department with 3 stars out of 30 faculty members may receive more
+recognition than a department with 2 stars out of 20 faculty members
+(Goldberger, Maher, and Flattau 1995).</p>
+<table>
+<tbody>
+<tr>
+<td>Rank</td>
+<td>1925</td>
+<td>1934</td>
+<td>1957</td>
+<td>1964</td>
+<td>1969</td>
+<td>1981</td>
+<td>1993</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Chicago</td>
+<td>Chicago^a</td>
+<td>Harvard</td>
+<td>Berkeley</td>
+<td>Berkeley</td>
+<td>Chicago</td>
+<td>Chicago</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Columbia</td>
+<td>Columbia^a</td>
+<td>Columbia</td>
+<td>Harvard</td>
+<td>Harvard</td>
+<td>Wisconsin</td>
+<td>Wisconsin</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Wisconsin</td>
+<td>Minnesota^a</td>
+<td>Chicago</td>
+<td>Columbia</td>
+<td>Chicago</td>
+<td>Michigan</td>
+<td>Berkeley</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Minnesota</td>
+<td>N. Carolina^a</td>
+<td>Michigan</td>
+<td>Chicago</td>
+<td>Michigan</td>
+<td>Berkeley</td>
+<td>Michigan</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Michigan</td>
+<td>Wisconsin^a</td>
+<td>Cornell</td>
+<td>Michigan</td>
+<td>Columbia</td>
+<td>Harvard</td>
+<td>UCLA</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Harvard</td>
+<td>—</td>
+<td>Berkeley</td>
+<td>Wisconsin</td>
+<td>Wisconsin</td>
+<td>N. Carolina</td>
+<td>N. Carolina</td>
+</tr>
+<tr>
+<td>7</td>
+<td>—</td>
+<td>—</td>
+<td>Minnesota</td>
+<td>Cornell</td>
+<td>N. Carolina</td>
+<td>Columbia</td>
+<td>Harvard</td>
+</tr>
+<tr>
+<td>8</td>
+<td>—</td>
+<td>—</td>
+<td>N. Carolina</td>
+<td>Princeton</td>
+<td>UCLA</td>
+<td>Stanford</td>
+<td>Stanford</td>
+</tr>
+</tbody>
+</table>
+<p>Note: Sources: Hughes (1925, 1934); Kenniston (1959); Cartter (1966);
+Roose and Anderson (1970); Jones, Lindzey, and Coggeshall (1982);
+Goldberger, Maher, and Flattau (1995). UCLA = University of California
+Los Angeles.</p>
+<p>Several factors have been cited to account for the stability of
+departmental prestige rankings over long time periods. The theory of
+cumulative advantage holds that the departments with the highest
+prestige will receive disproportionate access to resources required to
+perpetuate their status within the discipline (Merton 1968; Reskin 1977,
+1979; Long 1978; Long, Allison, and McGinnis 1979; Long and McGinnis
+1981; Allison, Long, and Krauze 1982; McGinnis and Long 1988; Keith and
+Babchuk 1994). Most commonly, this theory is framed in terms of
+differential access to resources required for scholarly productivity
+(research facilities, grants, release from teaching, etc.). As I have
+already noted, however, the ability of a department to maintain its
+prestige from one decade to another does not appear to depend on its
+productivity during the intervening period (Baldi 1994; Keith and
+Babchuk 1998).</p>
+<p>Two additional factors have been proposed to explain the stability of
+departmental prestige rankings independently of variations in
+productivity. The first factor is the simple weight of tradition.
+Departments that achieved early recognition as centers of innovation and
+achievement within a discipline acquire an honorific status that
+persists despite later fluctuations in productivity (Keith and Babchuk
+1994). Second, perceptions of departmental prestige are influenced by
+the eminence of the universities within which they are located. The
+eminence of a university is relatively unaffected by variations in the
+productivity of individual departments at any point in time, but
+reflects the cumulative accomplishments of numerous departments over a
+long historical period (Keith 1994). Hence, the eminence of a university
+(or lack thereof) creates a “halo effect” that bolsters the status of
+departments of modest achievement so long as they are located within
+prestigious universities, and that inhibits the recognition of highly
+productive departments if they are not located within distinguished
+universities (Keith and Babchuk 1998). Third, some have argued that the
+application of universalistic criteria in the assessment of academic
+quality is distorted by ascriptive biases. For example, Jacobs (1999)
+shows that academic departments that are located in universities with
+“State,” “A&amp;M,” or regional designations (“North,” “Southern”) in
+their names, departments with a larger proportion of female graduate
+students, and departments in urban, public, largely commuter schools
+receive significantly lower prestige rankings net of any effects of
+productivity.</p>
+<p>Although these arguments go a long way toward accounting for the
+anomalies in the conventional view of academic prestige, none of them
+challenges the premise that departmental prestige is, at root, a
+function of differences in scholarly achievement. At most, they point to
+measurement problems or biases that affect the perception of scholarly
+“quality” and, hence, the operationalization of the concept. I advance
+an alternative view that conceptualizes departmental prestige as
+primarily rooted in patterns of association and social exchange, and
+only secondarily in scholarly productivity.</p>
+<h2 id="the-concept-of-social-capital">THE CONCEPT OF SOCIAL
+CAPITAL</h2>
+<p>It is noteworthy that when sociologists have directed their attention
+to the functioning of status hierarchies within their own institutions,
+they have largely ignored the theoretical tools that have been developed
+by the discipline for making sense of these social processes—tools that
+have been applied successfully to a variety of other institutional
+spheres. The prevailing theory of social status, laid out by Weber
+(1968:926–40) more than 80 years ago, asserts that the reproduction of
+prestige hierarchies depends on (1) the adoption of a distinctive style
+of life by the members of a privileged status group, and (2) the closure
+of social intercourse between higher and lower status groups. Of these
+two factors, the latter is clearly determinant, since, as Weber
+(1968:936) emphasizes, the mere acquisition of the resources and
+training necessary to practice the style of life appropriate to the
+privileged status group is almost never sufficient to confer social
+honor upon the outsider or parvenu who is not already accepted within
+the exclusive circles formed by the closure of social intercourse.</p>
+<p>Besides the differences in social honor that stratification by status
+entails, such stratification tends to be associated with differential
+access to, or the monopolization of, material goods and opportunities of
+various kinds, including professional opportunities. It is for this
+reason that Weber (1968:937) depicts stratification by status as
+inherently antithetical to the free operation of the market, which
+“knows no personal distinctions” but is governed by impersonal
+calculations of utility and functionality. More generally, the formation
+of prestige hierarchies through social closure is inherently
+antithetical to the distribution of rewards or recognition on the basis
+of universalistic criteria of value or merit as, for example, envisioned
+in Merton’s (1973) concept of the normative ethos of science.</p>
+<p>Social closure reaches its most extreme form in the caste system, in
+which prohibitions on social intercourse between status groups acquire
+not just conventional or legal but ritual sanction. Weber (1968:934)
+comments that caste systems are exceptional not only for their high
+degree of social closure, but for their extraordinary success in
+securing the approval by lower castes of the social honor ascribed to
+higher castes. This is achieved by the strict distribution of
+occupational positions according to caste, which associates higher
+castes with functional roles that are deemed essential to the common
+goals of the larger society.<sup>3</sup></p>
+<p>Of the various forms of social closure that reproduce status
+hierarchy, none is more important than marital endogamy. But, even in
+the case of caste systems, Weber (1946:406) notes that exceptions can be
+made when the dominant caste’s access to valued resources is at stake.
+For example, in the traditional Indian caste system, the maintenance of
+polygyny within the upper castes sanctioned the recruitment of brides
+from lower castes without any stigma being attached to the offspring of
+such unions. A strictly enforced norm of marital endogamy was also
+characteristic of the European nobility, but here, too, exceptions could
+be made for brides from newly enriched bourgeois families, especially
+during the period of the economic decline of the landed gentry in the
+late 19th and early 20th centuries (Toennies 1966; Cannadine
+1990).<sup>4</sup></p>
+<p>Weber’s insights into the essential link between the closure of
+social intercourse and the reproduction of status hierarchy have been
+applied and refined by generations of sociologists in a variety of
+social and institutional contexts. Particularly useful for the purposes
+of this study are the conceptual refinements advanced by Bourdieu
+(1986). Building on Weber’s distinction between class and status group,
+and synthesizing these concepts with Marx’s notion of capital as an
+accumulation of human labor that reproduces itself through its ability
+to appropriate additional labor, Bourdieu identifies three forms of
+“capital” that structure the distribution of power and opportunity in
+society. Economic capital corresponds most closely to Marx’s notion as
+well as to Weber’s concept of the productive assets and skills that
+govern the distribution of life chances derived from market exchange
+(i.e., class situation). Cultural capital and social capital correspond
+to the twin underpinnings that Weber cites as essential to the
+reproduction of status hierarchy. Cultural capital designates the
+cultivation of taste and the acquisition of cultural goods and skills
+needed to practice the specific style of life expected of members of a
+privileged status group. Social capital designates the “possession of a
+durable network of more or less institutionalized relationships of
+mutual acquaintance and recognition”—that is, membership in a group—that
+increases in value in proportion to the exclusiveness of the group and
+the resources collectively under its control (Bourdieu 1986:248). The
+membership and boundaries of such groups are sometimes formalized by the
+assignment of a common name or title (e.g., family names or titles of
+nobility). Fundamentally, however, it is in and through the enactment of
+material and/or symbolic exchanges (of gifts, meals, salutations,
+marriage partners, etc.)—exchanges that both presuppose and reaffirm
+mutual acknowledgment and recognition—that the boundaries of the group
+are maintained.<sup>5</sup></p>
+<p>Like economic capital, cultural and social capital take time and
+labor to accumulate. They have the potential to yield “profits” and,
+thereby, to reproduce themselves and possibly expand. The distribution
+of these three forms of capital (and the rules by which one is changed
+into another) constitute what Bourdieu (1986:242) calls “the immanent
+structure of the social world,” that is, the set of relatively durable
+constraints that enable or inhibit social action.</p>
+<h2 id="academic-prestige-as-social-capital">ACADEMIC PRESTIGE AS SOCIAL
+CAPITAL</h2>
+<p>Although it is common to speak of an academic “marketplace,” most
+observers recognize that market forces play a restricted role within
+academia as compared with other professions. According to Smelser and
+Content (1980:6), “If the allocation of academic services is to be
+characterized in market terms, then surely the principal operative
+currency is prestige.”<sup>6</sup> The implications of this observation,
+however, are seldom followed to their logical conclusion. If academic
+professionals are motivated mainly by the quest for prestige and
+academic institutions are ranked mainly in terms of prestige, then
+analogies to the market are likely to be of little use in explaining the
+structure and dynamics of academic employment. Rather, we must turn to
+theories of status hierarchy and, especially, to concepts of social
+closure and social capital, if we are to make sense of stratification
+among academic professionals.</p>
+<p>Based on the insights of Weber and Bourdieu, I propose that academic
+prestige be conceptualized as a form of status honor that is reproduced
+through the closure of social exchange between higher and lower status
+groups and that can be measured by the magnitude of social capital
+possessed by individual academics or groups of academics. In the case of
+caste systems and similar status hierarchies, the exchange of marriage
+partners serves as the most important form of social exchange by which
+members of a privileged status group acknowledge one another, establish
+ties of reciprocity, and reaffirm the boundaries of the group. In the
+academic realm, I argue that the exchange of PhDs among departments
+functions as an analogous mechanism of affirming and reproducing status
+divisions. This is consistent with the evidence on academic hiring,
+which shows that the most prestigious departments hire almost
+exclusively from the graduates of similarly prestigious departments to
+an extent that exceeds anything that can be explained by the
+meritocratic application of universalistic standards regarding past or
+potential scholarly productivity (Caplow and McGee 1958; Berelson 1960;
+McGee 1960; Crane 1970; Gross 1970; Shichor 1970; Hargens and Farr 1973;
+Clemente and Sturgis 1974; Long 1978; Long, Allison, and McGinnis 1979;
+Reskin 1979; Long and McGinnis 1981; McGinnis and Long 1988; Baldi
+1995).</p>
+<p>One of the distinctive aspects of Bourdieu’s concept of social
+capital is his notion of the fungibility of different forms of capital:
+Social capital, for example, can be exchanged with, transformed into, or
+used to acquire other forms of capital, including economic capital. This
+is consistent with Weber’s observation that stratification by social
+status leads to the monopolization of material goods and opportunities.
+In the case of academic status hierarchies, the exchange of PhDs between
+departments can be viewed as a symbolic act of mutual affirmation, but
+it is also a process by which social capital is used to gain privileged
+access to economic capital (jobs for one’s graduates), which, in turn,
+provides the foundation for further accumulation of social capital (in
+the form of an expanded network of institutionalized ties to persons
+employed within the discipline).</p>
+<p>Although the most prestigious academic departments rarely hire PhDs
+from lesser ranked departments, the converse is not true. To hire the
+graduate of a middle-ranked department would undermine the principle of
+social exclusiveness that guarantees the status honor of the most
+prestigious departments. There is no such stigma, however, associated
+with placing one’s PhDs in lesser-ranked departments. Indeed, top-ranked
+departments compete for this honor, even while they cooperate in filling
+their own vacancies with PhDs recruited from other top-ranked
+departments. This situation is analogous to that of the Indian caste
+system described by Weber (1946:406). In that caste system, the rules of
+marital endogamy sanctioned the recruitment of brides from lower castes
+(a practice that facilitated polygyny and male reproductive success) but
+not bridegrooms (which jeopardized the purity of the caste).</p>
+<p>Because the economic capital on which academic employment depends is
+distributed widely among institutions, the elite departments can expand
+their social capital only by colonizing faculty positions in less
+prestigious departments.<sup>7</sup> Lesser-ranked departments are
+generally eager to exchange their economic capital (faculty positions
+and salaries) for the increment in prestige they hope to gain by hiring
+the graduate of a highly ranked department (or, what is the same thing,
+by establishing an institutional link with a department that already
+commands extensive social capital). From the standpoint of the entire
+system, however, the cumulative result of these unequal exchanges is
+merely to reproduce the status differential (i.e., the unequal
+distribution of social capital) between more prestigious and less
+prestigious departments, since the graduates of more prestigious
+departments will tend to monopolize employment not only in elite
+departments but across the discipline. Hence, it is possible to speak of
+a process of cumulative advantage in academic prestige hierarchies that
+operates purely through the self-reproducing capacity of social
+capital.</p>
+<p>In addition to their advantage in securing employment for their
+graduates (and thereby reproducing their social capital), departments
+that possess an extensive network of institutional connections to other
+faculty and departments, accumulated over many years of hiring and
+placing PhDs, reap additional advantages as well. Such extended networks
+are instrumental in securing the formal or informal nominations,
+endorsements, and recommendations that facilitate the acquisition of
+tokens of honor and recognition within the discipline: publication by
+the most prestigious journals and presses, office in professional
+associations, membership in learned societies, invited lectures,
+honorary degrees, and so on. Furthermore, because judgments of academic
+prestige always are to some extent self-referential, the larger a
+department’s extended “kinship” network, the greater the number of
+faculty within the discipline whose own status claims will be tied to
+affirming the prestige of that department.<sup>8</sup></p>
+<p>Does this mean that scholarly productivity is irrelevant to the
+reproduction of academic status hierarchies? Certainly not. There is
+nothing in the preceding argument that contradicts the notion that most
+academic hiring decisions are at least broadly consistent with
+meritocratic principles. The important point, however, is that even the
+most rigorous application of meritocratic principles in academic hiring
+still leaves significant room for choice and inevitably calls for
+subjective judgments of scholarly quality or potential. The number of
+reasonably qualified applicants typically exceeds the number of job
+openings in the more prestigious departments. Moreover, the criteria by
+which applicants are judged are neither fixed nor universally agreed
+upon, but necessarily entail an element of academic taste or fashion,
+where the fashions currently in vogue are almost certain to be those
+initiated or promoted by the more prestigious departments.</p>
+<p>Standards of scholarly accomplishment in elite departments perhaps
+are viewed best as an instance of Weber’s thesis that the reproduction
+of status inequality requires the display of a distinctive style of life
+by the members of a privileged status group. Faculty members in
+prestigious departments are expected to possess sufficient human and
+cultural capital to demonstrate virtuosity in those fields of
+performance that define the academic life: research, publishing, and
+lecturing, for example. Being groomed for this role, and being provided
+with extensive resources and inducements to perform to these
+expectations, most faculty members in elite departments do, in fact,
+display a level of scholarly accomplishment that is roughly commensurate
+with their social status. At the same time, many faculty in less
+prestigious departments also strive to emulate the scholarly virtuosity
+that faculty in elite departments are called upon to display; and some
+(both as individuals and as departments) are, by any objective standard,
+at least as proficient in this endeavor as the faculty of more
+prestigious departments. Like the parvenu discussed by Weber (1968:936),
+however, their mastery of the behavioral repertoire of the privileged
+status group may be insufficient to secure social honor for these
+departments if they lack the proper pedigree and social connections.</p>
+<h2 id="the-structure-of-the-phd-exchange-network">THE STRUCTURE OF THE
+PHD EXCHANGE NETWORK</h2>
+<p>The concept of social capital designates the position of individuals
+or groups within networks of association and social exchange. The
+measurement of social capital therefore requires data on the overall
+network of social connections among the persons or groups that are the
+focus of analysis. As defined in this study, the social capital of an
+academic department is a function of the number and pattern of
+institutional links created through the exchange of PhDs among
+departments. In this section and the ones that follow, I employ network
+analysis to construct such a measure of social capital and employ it to
+evaluate the empirical adequacy of my thesis regarding the relationship
+between social capital and departmental prestige. The discipline of
+sociology serves as my primary case for this analysis. Comparable data
+on two other academic disciplines (history and political science) are
+marshaled to assess the generalizability of the findings based on the
+field of sociology.</p>
+<p>To construct a model of the PhD exchange network in sociology I
+consulted the American Sociological Association’s Guide to Graduate
+Departments of Sociology (1995) for information on the institution where
+each full-time faculty member at a PhD-granting department received his
+or her own PhD. Emeritus faculty and those holding joint appointments
+with other departments were excluded from the tally. Included in the
+study were all but one of the 95 sociology departments that were ranked
+in the National Research Council’s latest survey of departmental
+prestige (Goldberger, Maher, and Flattau 1995). One PhD-granting
+institution, the Graduate Center of the City University of New York
+(CUNY), was omitted from the analysis because of its unconventional
+organizational structure and ambiguity in demarcating which faculty
+should or should not be counted within the program.<sup>9</sup> With
+these data I constructed a 94 x 94 matrix of all PhD-granting
+departments in sociology with entries showing how many PhDs each
+department hired from each of the others and, conversely, how many PhDs
+they placed with each of the others.</p>
+<p>Table 2 distills some of the basic patterns that are revealed by this
+hiring matrix. Shown here are the 94 PhD-granting sociology departments,
+ranked according to the number of their PhDs who occupy faculty
+positions within any of the departments in the matrix.<sup>10</sup> Even
+for those familiar with the hierarchical nature of academic employment,
+the results shown in Table 2 are striking. Graduates from the top 5
+departments account for roughly one-third of all faculty hired in all 94
+departments. The top 20 departments account for roughly 70 percent of
+the total. Boundaries to upward mobility are extremely rigid.
+Sociologists with degrees from non-top 20 departments are rarely hired
+at top 20 departments and almost never hired at top 5 departments.</p>
+<p>Table 2. Sociology Departments Ranked by Number of Graduates Employed
+in All 94 PhD-Granting Departments</p>
+<table>
+<tbody>
+<tr>
+<td rowspan="2">PhD-Granting Department</td>
+<td rowspan="2">Rank</td>
+<td rowspan="2">All 94</td>
+<td colspan="2">PhDs Hired in</td>
+</tr>
+<tr>
+<td>Top 20</td>
+<td>Top 5</td>
+</tr>
+<tr>
+<td>Top 5</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Wisconsin</td>
+<td>1</td>
+<td>122</td>
+<td>40</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Chicago</td>
+<td>2</td>
+<td>111</td>
+<td>41</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Michigan</td>
+<td>3</td>
+<td>105</td>
+<td>35</td>
+<td>21</td>
+</tr>
+<tr>
+<td>UC Berkeley</td>
+<td>4</td>
+<td>105</td>
+<td>34</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Harvard</td>
+<td>5</td>
+<td>102</td>
+<td>50</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Total from top 5</td>
+<td></td>
+<td>545</td>
+<td>200</td>
+<td>76</td>
+</tr>
+<tr>
+<td>Percent from top 5</td>
+<td></td>
+<td>32%</td>
+<td>48%</td>
+<td>56%</td>
+</tr>
+<tr>
+<td>Remaining Top 20</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Columbia</td>
+<td>6</td>
+<td>64</td>
+<td>18</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Stanford</td>
+<td>7</td>
+<td>58</td>
+<td>26</td>
+<td>12</td>
+</tr>
+<tr>
+<td>North Carolina</td>
+<td>8</td>
+<td>57</td>
+<td>18</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Indiana</td>
+<td>9</td>
+<td>48</td>
+<td>9</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Washington</td>
+<td>10</td>
+<td>46</td>
+<td>16</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Yale</td>
+<td>11</td>
+<td>45</td>
+<td>18</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Texas</td>
+<td>12</td>
+<td>43</td>
+<td>5</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Pennsylvania</td>
+<td>13</td>
+<td>41</td>
+<td>11</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Northwestern</td>
+<td>14</td>
+<td>39</td>
+<td>10</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Cornell</td>
+<td>15</td>
+<td>37</td>
+<td>9</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Princeton</td>
+<td>16</td>
+<td>33</td>
+<td>19</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Minnesota</td>
+<td>17</td>
+<td>32</td>
+<td>6</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Ohio State</td>
+<td>18</td>
+<td>31</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Duke</td>
+<td>19</td>
+<td>26</td>
+<td>7</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Johns Hopkins</td>
+<td>20</td>
+<td>26</td>
+<td>6</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Total from top 20</td>
+<td></td>
+<td>1171</td>
+<td>379</td>
+<td>124</td>
+</tr>
+<tr>
+<td>Percent from top 20</td>
+<td></td>
+<td>69%</td>
+<td>88%</td>
+<td>91%</td>
+</tr>
+<tr>
+<td>Non-top 20</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>UCLA</td>
+<td>21</td>
+<td>25</td>
+<td>7</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Pennsylvania State</td>
+<td>22</td>
+<td>25</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Brown</td>
+<td>23</td>
+<td>22</td>
+<td>4</td>
+<td>0</td>
+</tr>
+<tr>
+<td>SUNY Stony Brook</td>
+<td>24</td>
+<td>19</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>New York University</td>
+<td>25</td>
+<td>19</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Iowa</td>
+<td>26</td>
+<td>18</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Arizona</td>
+<td>27</td>
+<td>17</td>
+<td>6</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Massachusetts</td>
+<td>28</td>
+<td>17</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Michigan State</td>
+<td>29</td>
+<td>16</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Brandeis</td>
+<td>30</td>
+<td>15</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>UC Santa Barbara</td>
+<td>31</td>
+<td>15</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Kentucky</td>
+<td>32</td>
+<td>15</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Washington State</td>
+<td>33</td>
+<td>14</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Oregon</td>
+<td>34</td>
+<td>13</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Kansas</td>
+<td>35</td>
+<td>13</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Florida State</td>
+<td>36</td>
+<td>12</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Iowa State</td>
+<td>37</td>
+<td>12</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Illinois</td>
+<td>38</td>
+<td>11</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Purdue</td>
+<td>39</td>
+<td>11</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Colorado</td>
+<td>40</td>
+<td>11</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Vanderbilt</td>
+<td>41</td>
+<td>10</td>
+<td>4</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Nebraska</td>
+<td>42</td>
+<td>10</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Tennessee</td>
+<td>43</td>
+<td>9</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Boston University</td>
+<td>44</td>
+<td>9</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>SUNY Albany</td>
+<td>45</td>
+<td>8</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td rowspan="2">PhD-Granting Department</td>
+<td rowspan="2">Rank</td>
+<td colspan="3">PhDs Hired in</td>
+</tr>
+<tr>
+<td>All 94</td>
+<td>Top 20</td>
+<td>Top 5</td>
+</tr>
+<tr>
+<td>UC San Diego</td>
+<td>46</td>
+<td>8</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Missouri</td>
+<td>47</td>
+<td>8</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>University of Southern California</td>
+<td>48</td>
+<td>8</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>UC Santa Cruz</td>
+<td>49</td>
+<td>7</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Connecticut</td>
+<td>50</td>
+<td>7</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Florida</td>
+<td>51</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>UC Riverside</td>
+<td>52</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Utah</td>
+<td>53</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Rutgers</td>
+<td>54</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Virginia</td>
+<td>55</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Georgia</td>
+<td>56</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>SUNY Binghamton</td>
+<td>57</td>
+<td>5</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Temple</td>
+<td>58</td>
+<td>5</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Syracuse</td>
+<td>59</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>SUNY Buffalo</td>
+<td>60</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Notre Dame</td>
+<td>61</td>
+<td>4</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Maryland</td>
+<td>62</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>UC San Francisco</td>
+<td>63</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Pittsburgh</td>
+<td>64</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Tulane</td>
+<td>65</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Southern Illinois</td>
+<td>66</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Illinois Chicago</td>
+<td>67</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Texas A &amp; M</td>
+<td>68</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Louisiana State</td>
+<td>69</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Northeastern</td>
+<td>70</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Cincinnati</td>
+<td>71</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Oklahoma State</td>
+<td>72</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Boston College</td>
+<td>73</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>New Hampshire</td>
+<td>74</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Bowling Green</td>
+<td>75</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Colorado State</td>
+<td>76</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Western Michigan</td>
+<td>77</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Denver</td>
+<td>78</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Utah State</td>
+<td>79</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Hawaii</td>
+<td>80</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>North Carolina State</td>
+<td>81</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Loyola Chicago</td>
+<td>82</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Delaware</td>
+<td>83</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Arizona State</td>
+<td>84</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Howard</td>
+<td>85</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Fordham</td>
+<td>86</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Akron</td>
+<td>87</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Mississippi State</td>
+<td>88</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Oklahoma</td>
+<td>89</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>American University</td>
+<td>90</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Kent State</td>
+<td>91</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>NorthTexas</td>
+<td>92</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Catholic University</td>
+<td>93</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Georgia State</td>
+<td>94</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Total from non-top 20</td>
+<td></td>
+<td>529</td>
+<td>51</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Percent from non-top 20</td>
+<td></td>
+<td>31%</td>
+<td>12%</td>
+<td>9%</td>
+</tr>
+<tr>
+<td>All 94</td>
+<td></td>
+<td>1700</td>
+<td>430</td>
+<td>136</td>
+</tr>
+</tbody>
+</table>
+<p>With simple arithmetic, data for the three tiers of departments shown
+in Table 2 can be collapsed into the familiar format of a 3 x 3 mobility
+table indicating origin and destination categories for each sociology
+PhD (Table 3). In this mobility table only 6 percent of faculty are
+below the diagonal (upward mobility), 40 percent are along the diagonal
+(horizontal mobility), and 54 percent are above the diagonal (downward
+mobility). This information confirms the observation made by Berelson
+(1960:114) and supported by later studies (Gross 1970; Shichor 1970;
+Cole and Cole 1973; Burke 1988; Baldi 1994) that mobility in academia is
+mainly horizontal or downward and seldom upward.</p>
+<p>A closer examination of the individual cells in Table 3 allows us to
+pinpoint areas of greater or lesser social closure and/or mobility. To
+facilitate this examination I have calculated the deviations of the
+observed from the expected frequencies (assuming randomness) for each
+cell in the table. The cells designated with superscript ‘a’ are those
+in which the observed frequency departs from the expected frequency by
+±50 percent or more, while cells designated with superscript ‘b’ are
+ones in which the deviation is ±20 percent or more.<sup>11</sup> Note
+that the highest level of endogamy is found among PhDs exchanged among
+the top 5 departments (upperleft cell), whereas the strongest barrier of
+social exclusion is found in the low percentage of PhDs from non-top 20
+departments hired in top 20 departments (lower-left and lower-center
+cells). Otherwise, there are moderately high levels of endogamy along
+the remaining cells of the diagonal and moderately high levels of
+downward mobility of PhDs from top 5 departments to the remaining
+departments of the top 20 (upper-center cell). Interestingly, the
+percentage of faculty employed in top 5 departments who received their
+PhDs from the remaining 15 of the top 20 (center-left cell) does not
+depart noticeably from randomness, indicating that barriers to mobility
+between these two tiers are relatively weak compared with barriers to
+mobility into the top 20 from non-top 20 departments.<sup>12</sup>
+Further, so long as we restrict our population to PhD-granting
+departments, graduates of top 20 programs are not markedly
+overrepresented among faculty hired at non-top 20 departments
+(upper-right and center-right cells). Of course, this abstracts away
+from the large number of PhDs who are employed in non-PhD-granting
+departments— a pattern that we can assume removes a disproportionate
+number of graduates of non-top 20 departments from the population under
+study. Hence, it is possible (indeed likely) that graduates of top 20
+departments are highly advantaged with respect to their prospects for
+employment in non-top 20 departments, but that, relative to the
+subpopulation of PhDs who secure employment in PhD-granting departments,
+their numbers remain commensurate with the expected frequencies, given
+the marginal distribution of PhDs exchanged among these three tiers of
+departments.</p>
+<p>Table 3. Mobility Table Showing Origins and Destinations of Sociology
+PhDs among Three Tiers of Departments</p>
+<table>
+<tbody>
+<tr>
+<td rowspan="2">Ph.D-Granting Department</td>
+<td colspan="4">Department of Employment</td>
+</tr>
+<tr>
+<td>Top 5</td>
+<td>Next 15</td>
+<td>Other 74</td>
+<td>Total</td>
+</tr>
+<tr>
+<td colspan="5">Top 5 Departments</td>
+</tr>
+<tr>
+<td>Raw N</td>
+<td>76^a</td>
+<td>124^b</td>
+<td>345</td>
+<td>545</td>
+</tr>
+<tr>
+<td>Percent</td>
+<td>4.5</td>
+<td>7.3</td>
+<td>20.3</td>
+<td>32.1</td>
+</tr>
+<tr>
+<td>Ratio</td>
+<td>1.73</td>
+<td>1.32</td>
+<td>.85</td>
+<td>—</td>
+</tr>
+<tr>
+<td colspan="5">Next 15 Departments</td>
+</tr>
+<tr>
+<td>Raw N</td>
+<td>48</td>
+<td>131^b</td>
+<td>447</td>
+<td>626</td>
+</tr>
+<tr>
+<td>Percent</td>
+<td>2.8</td>
+<td>7.7</td>
+<td>26.3</td>
+<td>36.8</td>
+</tr>
+<tr>
+<td>Ratio</td>
+<td>.96</td>
+<td>1.22</td>
+<td>.96</td>
+<td>—</td>
+</tr>
+<tr>
+<td colspan="5">Other 74 Departments</td>
+</tr>
+<tr>
+<td>Raw N</td>
+<td>12^a</td>
+<td>39^a</td>
+<td>478^b</td>
+<td>529</td>
+</tr>
+<tr>
+<td>Percent</td>
+<td>.7</td>
+<td>2.3</td>
+<td>28.1</td>
+<td>31.1</td>
+</tr>
+<tr>
+<td>Ratio</td>
+<td>.29</td>
+<td>.43</td>
+<td>1.21</td>
+<td>—</td>
+</tr>
+<tr>
+<td colspan="5">All Departments</td>
+</tr>
+<tr>
+<td>Raw N</td>
+<td>136</td>
+<td>294</td>
+<td>1270</td>
+<td>1700</td>
+</tr>
+<tr>
+<td>Percent</td>
+<td>8.0</td>
+<td>17.3</td>
+<td>74.7</td>
+<td>100.0</td>
+</tr>
+<tr>
+<td>Ratio</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>Note: Raw N = raw number of PhDs; Percent = % of the entire
+population; Ratio = ratio of the actual number of PhDs to the expected
+number assuming randomness (i.e., row marginal times column marginal
+divided by total N). Departments are ranked according to the number of
+graduates employed in all 94 PhD-granting departments (see Table 2).</p>
+<p>Two facts about the data in tables 2 and 3 should be emphasized.
+First, the predominance of graduates from the top 5 or top 20
+departments among the faculties of all PhD-granting programs is not
+simply a reflection of the greater output of PhDs by the top
+departments. There was a time when most sociology PhDs were produced by
+a handful of elite departments (National Research Council 1963; Sibley
+1963), but this has not been true since the 1960s. Using data from
+Jones, Lindzey, and Coggeshall (1982) and Goldberger, Maher, and Flattau
+(1995), I estimate that the top 5 departments in Table 2 were
+responsible for 14 percent of sociology PhDs awarded between 1975 and
+1992, and that the top 20 departments were responsible for 35
+percent.<sup>13</sup> These estimates are smaller by several magnitudes
+than the percentages in Table 2 indicating the dominance of these
+programs over employment across the discipline.</p>
+<p>Second, it should be emphasized that these data refer to not just new
+PhDs but to faculty at all stages of their careers. Most of the research
+on the impact of departmental prestige on academic hiring has focused on
+the origins and destinations of new PhDs at the time of their first
+academic employment. This research shows clearly that the prestige of
+one’s PhD-granting department is the single most important factor in
+faculty hiring at this early stage of the career, but it also leaves
+open the possibility that hiring at more advanced levels might place
+less importance on departmental pedigree and more importance on
+demonstrated achievement (Gross 1970). If this were the case, one could
+plausibly argue that the reliance on departmental prestige in the hiring
+of new PhDs is simply a reaction to the dearth of reliable evidence on
+scholarly potential at this early stage of the career. This would be
+consistent with research on the role of organizational status in the
+functioning of more conventional economic markets, which shows that the
+attention given to the status of the producing organization is
+contingent on the degree of uncertainty surrounding the quality of the
+product being exchanged (Podolny 1993, 1994, 2001).</p>
+<p>My data show that this explanation is insufficient to account for the
+caste-like nature of hiring networks within sociology. The prestige of
+one’s PhD-granting department is no less important in circumscribing the
+jobs open to those hired at a senior level (when more objective evidence
+of scholarly ability is typically available) than it is in the hiring of
+newly minted PhDs. In this respect, the current situation appears little
+changed from that encountered over 40 years ago by Caplow and McGee
+(1958:225), who concluded that the initial choice of a graduate school
+sets an “indelible mark” on a student’s career that is unlikely to be
+overcome by the postgraduate achievements of even the most brilliant
+scholar. In fact, my data suggest that the hiring of senior faculty by
+prestigious departments is even more incestuous than the hiring of new
+PhDs. While the recent graduate of a lower ranked department may bear
+the stigma of his or her PhD-granting department, those who are employed
+in similar departments for a period of years also bear the stigma of the
+departments in which they are employed. Of the 430 full-time faculty
+employed by the top 20 sociology departments shown in Table 2, only 7
+(less than 2 percent) received their PhD from a non-top 20 department,
+worked for three or more years in a nontop 20 department, and, after
+building their scholarly reputations, advanced to a faculty position in
+one of the top 20 departments.<sup>14</sup> The more common pattern
+among the lucky few who have been able to parlay a PhD from a non-top 20
+department into a job at a top 20 department is that they achieved this
+at the time of their first job—often with the aid of a postdoctoral
+fellowship from a prestigious department or an accompanying bachelor’s
+or master’s degree from an elite university.</p>
+<h2 id="the-measurement-of-social-capital">THE MEASUREMENT OF SOCIAL
+CAPITAL</h2>
+<p>Having surveyed the general pattern of hiring among sociology
+departments, I now turn to the task of operationalizing social capital
+and investigating its relationship to departmental prestige. Bourdieu
+(1986:249) says that the volume of social capital is a function of two
+things: (1) the number of social connections possessed by a given agent;
+and (2) and the amount of social (and other) capital held by those with
+whom connections are maintained. Based on this definition, an
+appropriate measure of the social capital of department i is therefore
+one that takes into account the total number of links maintained by
+department i, where each link is then weighted by a function of the
+number and type of links maintained by the other departments
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>j</mi><mn>1</mn></msub><mi>…</mi><msub><mi>j</mi><mi mathvariant="normal">n</mi></msub></mrow><annotation encoding="application/x-tex">j _ { 1 } \ldots j _ { \mathrm { n } }</annotation></semantics></math>
+to which department i is connected. We can express the same thing by
+noting that the social capital of any one department can only be
+accurately measured when we also know the social capital possessed by
+other departments, since, according to Bourdieu’s theory, not all social
+connections are of equal value. Ties to another department that, in
+turn, commands extensive social capital are of greater value than ties
+to a department that has few important social connections. In general
+terms, we can therefore represent the social capital of department i,
+(denoted by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖼</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathsf { c } _ { i } )</annotation></semantics></math>
+by the expression</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="center" style="text-align: center"><msub><mi>𝖼</mi><mi>i</mi></msub><mo>=</mo><msub><mi>𝖺</mi><mrow><mi>i</mi><mn>1</mn></mrow></msub><msub><mi>𝖼</mi><mn>1</mn></msub><mo>+</mo><msub><mi>𝖺</mi><mrow><mi>i</mi><mn>2</mn></mrow></msub><msub><mi>𝖼</mi><mn>2</mn></msub><mo>+</mo><msub><mi>𝖺</mi><mrow><mi>i</mi><mn>3</mn></mrow></msub><msub><mi>𝖼</mi><mn>3</mn></msub><mo>+</mo></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>…</mi><mo>+</mo><msub><mi>𝖺</mi><mrow><mi>i</mi><mi>n</mi></mrow></msub><msub><mi>𝖼</mi><mi>n</mi></msub><mo>=</mo><munder><mo>∑</mo><mi mathvariant="normal">j</mi></munder><msub><mi>𝖺</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><msub><mi>𝖼</mi><mi>j</mi></msub><mo>,</mo></mtd></mtr></mtable><annotation encoding="application/x-tex">
+\begin{array}{c} \mathsf {c} _ {i} = \mathsf {a} _ {i 1} \mathsf {c} _ {1} + \mathsf {a} _ {i 2} \mathsf {c} _ {2} + \mathsf {a} _ {i 3} \mathsf {c} _ {3} + \\ \ldots + \mathsf {a} _ {i n} \mathsf {c} _ {n} = \sum_ {\mathrm{j}} \mathsf {a} _ {i j} \mathsf {c} _ {j}, \end{array}\tag{1}
+</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">a</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">\mathrm { a } _ { i j }</annotation></semantics></math>
+is the number of ties that department i has with department
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>,</mo><msub><mi mathvariant="normal">c</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">j , \mathrm { c } _ { j }</annotation></semantics></math>
+is the social capital possessed by department j, and <span class="math inline">${ \bf { a } } _ { i i }$</span> is set equal to
+zero (since ties to oneself do not constitute social capital).</p>
+<p>The problem of calculating the prominence or centrality of actors
+within a network, where each actor’s score is simultaneously a function
+of the scores of all other members of the network, is a common one in
+social network analysis, and there are a number of approaches to its
+solution. We can conceive of the problem as one of solving n
+simultaneous linear equations for n unknowns, where formula (1) provides
+us with one equation for each actor in the network. Or we can conceive
+of the problem as one of the convergence of an infinite sequence, where
+we begin by simply counting the number of ties maintained by each actor
+as a measure of his or her prominence; then calculate a more refined,
+second-order measure by weighting each of ego’s ties by the
+corresponding prominence score of each alter derived from the first
+round; then calculate a third-order measure based on the weights derived
+from the second round; and so forth ad infinitum. Or we can conceive of
+the matrix of ties between each dyad of actors as measures of
+association, analogous to a correlation matrix, and then apply factor
+analysis to derive the first principle component as an estimate of the
+overall tendency of each actor to form associations with other actors in
+the network.</p>
+<p>Fortunately, we do not have to choose between these competing
+approaches, since Bonacich (1972), in an elegant application of matrix
+algebra, demonstrates that all three approaches converge on a common
+solution, henceforth referred to as Bonacich’s eigenvector centrality
+measure. Bonacich’s measure is defined as follows. Given an adjacency
+matrix
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">\mathrm { A } _ { i j }</annotation></semantics></math>
+denoting the links or relations between al pairs of actors i and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">j ,</annotation></semantics></math>
+the centrality of actor i (again denoted
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝐜</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathbf { c } _ { i } )</annotation></semantics></math>
+is given by the expression:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝐜</mi><mi>i</mi></msub><mo>=</mo><mi>α</mi><munder><mo>∑</mo><mi mathvariant="normal">j</mi></munder><msub><mi mathvariant="normal">A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><msub><mi>𝐜</mi><mi>j</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">
+\mathbf {c} _ {i} = \alpha \sum_ {\mathrm{j}} \mathrm{A} _ {i j} \mathbf {c} _ {j},\tag{2}
+</annotation></semantics></math></p>
+<p>where  is the reciprocal of the largest positive eigenvalue and where
+the centralities
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝚌</mi><mn>1</mn></msub><mi>…</mi><msub><mi>𝚌</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">\mathtt { c } _ { 1 } \dots \mathtt { c } _ { n }</annotation></semantics></math>
+are therefore the elements of the corresponding eigenvector. Note that
+formula (2) is equivalent to formula (1) except for the addition of
+parameter , which is required to give the equation a nontrivial
+solution. Eigenvector centrality is the most widely used of a class of
+similar measures—variously referred to as status, power, prominence, or
+prestige—that have been developed for analyzing centrality within
+exchange or communication networks (Katz 1953; Hubbell 1965; Bonacich
+1972, 1987; Knoke and Burt 1983; Wasserman and Faust 1994).</p>
+<p>Implicit in the choice of Bonacich’s eigenvector centrality index to
+operationalize social capital are three measurement decisions that
+deserve comment. The first concerns the question of the relative weight
+to be given to ties formed by placing one’s PhDs in another department
+versus ties formed by hiring PhDs from another department. Bourdieu’s
+discussion of social capital eludes this question by implicitly assuming
+that all social ties are reciprocal; whereas Weber more accurately
+recognizes that exchange within and between levels of a status hierarchy
+is sometimes directional in nature. My guess would be that differential
+success in the placement of PhDs plays a somewhat greater role in
+determining the status-ranking of elite departments relative to one
+another, whereas differential success in hiring PhDs from wellconnected
+(i.e., prestigious) departments plays a greater role in determining the
+status-ranking among non-elite departments (with the placement and
+hiring of PhDs having more equal weight in the status ranking of
+second-tier or quasi-elite departments). At all levels of the status
+hierarchy, however, both placement and hiring of PhDs contribute to
+aggregate social capital and should, therefore, have consequences for
+relative prestige. Alternative measures exist that allow separate
+centralities to be calculated for either of these two types of
+interdepartmental ties—that is, separate centrality scores can be
+calculated for the rows and columns of an asymmetrical matrix (Knoke and
+Burt 1983; Wasserman and Faust 1994). Since I have no compelling
+theoretical grounds, however, for assigning different weights to these
+two types of interdepartmental ties, I shall treat them equivalently.
+This is done by summing the number of PhDs hired by department i from
+department j with the number of PhDs hired by department j from
+department i to yield a symmetrical matrix
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">\mathrm { A } _ { i j }</annotation></semantics></math>
+denoting the total number PhDs exchanged between departments i and
+j.</p>
+<p>After the attention given in the previous section to the association
+between departmental prestige and the number of PhD placements, it might
+appear more appropriate to calculate network centrality exclusively on
+the basis of placements, where the number of each department’s PhDs
+hired by other departments is conceived as a form of sociometric choice
+or preference data.<sup>15</sup> This is the more typical approach in
+network studies of prominence or prestige (Knoke and Burt 1983).
+However, the important point to emphasize is that the ties created
+through the exchange of PhDs are conceptualized in this study, not
+simply as sociometric indicators of preference, but as objective social
+relations. This can be confusing, since prestige is usually perceived as
+a product of choices, preferences, or nominations. This is how we assess
+prestige in reputational surveys like the NRC study. Moreover,
+status-conscious choices (both on the part of departments in deciding
+from whom to hire and on the part of individual PhDs in deciding from
+whom to accept faculty appointments) are instrumental in reproducing the
+prestige hierarchy. However, my thesis is that, behind these status
+conscious choices (or, better, as the self-reproducing,
+social-structural foundation of these status conscious choices), an
+objective structure of social relations exists among departments, which
+is captured by the concept of social capital. The accumulated social
+capital of each department is understood as the accretion of years of
+both hiring from certain types of departments and years of placing its
+PhDs in certain types of departments, though the distribution of social
+capital between these two sources of social ties will necessarily vary
+for departments at different levels of the prestige hierarchy.</p>
+<p>The second measurement issue concerns the relative weight to be given
+to direct versus indirect social ties. Bourdieu explicitly states that
+indirect social ties are part of the calculus of social capital. What
+matters is not simply with which and how many alters each ego has a
+direct social tie, but which and how many other actors are indirectly
+accessed through that social tie. Nevertheless, it is plausible to
+assume that the number and character of one’s proximate ties are more
+important in defining social capital than ties that are several links
+removed. There are alternative measures of network centrality that allow
+one to attenuate the weight given to more distant ties in assessing the
+value of proximate ties (Bonacich 1987). Since I have no clear
+theoretical rationale for specifying such an attenuation factor,
+however, I shall simply weight each social tie possessed by department i
+by the full measure of the centrality score of each department
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>j</mi><mn>1</mn></msub><mi>…</mi><msub><mi>j</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">j _ { 1 } \dots j _ { n }</annotation></semantics></math>
+to which department i is connected.</p>
+<p>The third measurement issue concerns the appropriate manner of
+dealing with departmental inbreeding—that is, departments that hire
+their own PhDs. Previous research suggests that departmental inbreeding
+is more prevalent among elite departments (McGee 1960; Hargens and Farr
+1973)—a hypothesis that is confirmed by the data assembled for this
+study.<sup>16</sup> Hence, including such ties in the calculation of
+centrality scores should boost the scores of the more prestigious
+departments. Nevertheless, the diagonal of the matrix will be set to
+zero, since social capital is logically a function of links to other
+departments and should not be affected by links within a department
+created by hiring one’s own PhDs.<sup>17</sup></p>
+<p>Bonacich’s eigenvector centrality measure was implemented using the
+UCINET network analysis software program (Borgatti, Everett, and Freeman
+1999). The first positive eigenvalue is three times the size of the next
+largest, which bodes well for the robustness of the measure and provides
+evidence of a single encompassing prestige hierarchy within sociology,
+rather than several relatively separate cliques or component
+hierarchies. No discernable pattern could be identified among the scores
+on the second and third largest eigenvectors—as we might expect to find,
+for example, if there were pronounced regional segmentation within the
+PhD exchange network or separate exchange networks among private and
+public universities. Eigenvector centrality scores were highly skewed
+and, therefore, a logarithmic transformation was applied to the raw
+centrality scores.</p>
+<h2 id="the-relationship-between-social-capital-and-departmental-prestige">THE
+RELATIONSHIP BETWEEN SOCIAL CAPITAL AND DEPARTMENTAL PRESTIGE</h2>
+<p>Table 4 reports the coefficients for a series of regression models
+used to estimate the prestige ratings of graduate departments of
+sociology reported in the NRC’s most recent survey of departmental
+prestige (Goldberger, Maher, and Flattau 1995). The dependent variable,
+departmental prestige, is based on ratings by disciplinary peers of the
+“scholarly quality of program faculty” on a five-point scale ranging
+from “distinguished” to “marginal.” Besides social capital, the
+independent variables are measured as follows. Three indicators of
+scholarly productivity are taken from the NRC study.</p>
+<p>•Article publications are measured by the average number of journal
+articles per faculty member in the five years preceding the NRC study,
+based on data from the Institute of Scientific Information, pro ducers
+of the Social Science Citation Index.</p>
+<p>• Citations are measured by the average number of citations per
+faculty member in the five years preceding the NRC study, also based on
+data from the Institute of Scientific Information.</p>
+<p>• Research grants are measured by the percentage of faculty receiving
+support from research grants in the seven years preceding the NRC study,
+based on data from federal agencies.</p>
+<p>Keith and Babchuk (1998) propose two more refined measures of
+scholarly productivity. I include these in the analysis to ensure that
+every effort is made to capture the effects of productivity on
+departmental prestige.</p>
+<p>• Weighted article publications is an index based on the number of
+articles per faculty member published in any of seven top sociology
+journals between 1980 and 1989, where each article is weighted by an
+“impact score” (Allen 1990) reflecting the average frequency of citation
+of the journal in which the article appears. This measure gives
+particularly heavy weight to articles published in either of the two
+“flagship” journals of the discipline, American Sociological Review and
+American Journal of Sociology, and considerably lesser weight to
+articles published in Social Forces, Social</p>
+<p>Table 4. Unstandardized Coefficients from the Regression of
+Departmental Prestige on Selected Characteristics of Graduate
+Departments of Sociology</p>
+<table>
+<tbody>
+<tr>
+<td>Independent Variable</td>
+<td>Model 1 (OLS)</td>
+<td>Model 2 (OLS)</td>
+<td>Model 3 (OLS)</td>
+<td>Model 4 (OLS)</td>
+<td>Model 5 (IV)</td>
+</tr>
+<tr>
+<td rowspan="2">Social Capital</td>
+<td>—</td>
+<td>—</td>
+<td rowspan="2">1.359*** (.061)</td>
+<td rowspan="2">1.118*** (.069)</td>
+<td rowspan="2">1.259*** (.097)</td>
+</tr>
+<tr>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td rowspan="2">Article Publications</td>
+<td rowspan="2">.040(.124)</td>
+<td rowspan="2">.026(.101)</td>
+<td>—</td>
+<td rowspan="2">.072(.051)</td>
+<td rowspan="2">.078(.052)</td>
+</tr>
+<tr>
+<td>—</td>
+</tr>
+<tr>
+<td rowspan="2">Citations</td>
+<td rowspan="2">.059*(.023)</td>
+<td rowspan="2">.026(.020)</td>
+<td>—</td>
+<td rowspan="2">.005(.010)</td>
+<td rowspan="2">.002(.011)</td>
+</tr>
+<tr>
+<td>—</td>
+</tr>
+<tr>
+<td rowspan="2">Research Grants</td>
+<td rowspan="2">.022**(.007)</td>
+<td rowspan="2">.001(.006)</td>
+<td>—</td>
+<td rowspan="2">.000(.003)</td>
+<td rowspan="2">-.001(.003)</td>
+</tr>
+<tr>
+<td>—</td>
+</tr>
+<tr>
+<td rowspan="2">Weighted Article Publications</td>
+<td>—</td>
+<td rowspan="2">.743*** (.147)</td>
+<td>—</td>
+<td rowspan="2">.180*(.082)</td>
+<td rowspan="2">.108(.090)</td>
+</tr>
+<tr>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td rowspan="2">Book Publications</td>
+<td>—</td>
+<td rowspan="2">.481** (.177)</td>
+<td>—</td>
+<td rowspan="2">.245** (.090)</td>
+<td rowspan="2">.215*(.093)</td>
+</tr>
+<tr>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Constant</td>
+<td>1.821</td>
+<td>1.532</td>
+<td>-.469</td>
+<td>-.401</td>
+<td>-.645</td>
+</tr>
+<tr>
+<td>Multiple R</td>
+<td>.555</td>
+<td>.747</td>
+<td>.918</td>
+<td>.943</td>
+<td>.940</td>
+</tr>
+<tr>
+<td>Adjusted R^2</td>
+<td>.285</td>
+<td>.532</td>
+<td>.842</td>
+<td>.882</td>
+<td>.877</td>
+</tr>
+</tbody>
+</table>
+<p>Note: Numbers in parentheses are standard errors; N = 94 academic
+departments. OLS = ordinary least squares; IV = instrumental
+variable.</p>
+<ul>
+<li>p &lt; .05 ; ** p &lt; .01; *** p &lt; .001 (two-tailed tests)</li>
+</ul>
+<p>Problems, Demography, Sociology of Education, and Sociological
+Quarterly.<sup>18</sup></p>
+<p>• Book publications are measured by the average number of books per
+faculty member that were reviewed in Contemporary Sociology between 1980
+and 1989.</p>
+<p>Finally, I include a measure of faculty size—a variable that is
+associated with social capital and assumed to be exogenous with respect
+to departmental prestige. This variable will be used as an instrument
+for constructing an alternative measure of social capital that is free
+of the potential problems of simultaneity in the relationship between
+social capital and departmental prestige.</p>
+<p>• Faculty size is measured as the total number of departmental
+faculty reported in the NRC study. A log transformation was applied to
+correct for skewness.<sup>19</sup></p>
+<p>Correlations, means, and standard deviations of all variables
+employed in the analysis are presented in Appendix A.</p>
+<p>The first model in Table 4 uses ordinary least squares (OLS)
+regression to estimate departmental prestige in terms of the three
+objective measures of scholarly productivity reported in the NRC study:
+article publications, citations, and research grants. Together these
+measures account for roughly 30 percent of the variance in departmental
+prestige. Hence, there is evidence of a positive association between
+faculty productivity and departmental prestige. More than 70 percent of
+the variation in departmental prestige, however, remains unexplained by
+these three productivity measures.</p>
+<p>The second model adds Keith and Babchuk’s (1998) more refined
+measures of scholarly productivity: weighted article publications and
+book publications. With the inclusion of these variables, scholarly
+productivity explains slightly more than half the variance in
+departmental prestige. The superiority of the weighted article
+publications measure (which emphasizes publication in ASR and AJS) over
+both the total number of articles published and the total citation rate
+is noteworthy. This can be taken as an indication that departmental
+prestige depends more on the “quality” than the quantity of
+publications. On the other hand, there is also evidence that the more
+prestigious journals, being controlled by the more prestigious
+departments, are more accepting of articles written by faculty and
+graduates of those departments (Crane 1967; Shamblin 1970; Keith and
+Babchuk 1994).<sup>20</sup> Whatever the case regarding academic
+journals, there is general agreement in the literature that article
+publication, because of the practice of blind review, is more openly
+competitive than book publication, where institutional affiliation,
+scholarly reputation, and name recognition play a larger role in
+publication decisions (Coser, Kadushin, and Powell 1982; Powell 1985;
+Clemens et al. 1996, Keith and Babchuk 1998). It is therefore possible
+that processes of cumulative advantage are partly responsible for the
+association between book publications and departmental prestige.
+Nevertheless, even using these more prestigesensitive measures of
+productivity, almost half the variation in departmental prestige remains
+unexplained in this model.<sup>21</sup></p>
+<p>The third model estimates departmental prestige in terms of social
+capital alone. This one variable accounts for 84 percent of the variance
+in departmental prestige. This provides compelling support for the
+thesis that departmental prestige is strongly influenced by the location
+of departments within disciplinary networks of association and social
+exchange.<sup>22</sup> More than this, I would submit that when two
+variables that are measured entirely independently of one another are
+correlated at a level that exceeds 0.9 (as with social capital and
+departmental prestige), this suggests the likelihood of some kind of
+feedback process through which, over time, the two variables are kept
+closely aligned. This is precisely what is implied by the notion that
+departmental prestige reproduces itself through a process of cumulative
+advantage in the maintenance and accumulation of social capital.</p>
+<p>The fourth model includes social capital together with the five
+measures of scholarly productivity from Model 2. The productivity
+measures add relatively little (roughly 4 percent) to the explained
+variance over and above what is accounted for by social capital alone.
+Moreover, the standardized regression coefficient (beta weight) for
+social capital is 5.6 times as large as the coefficient for the next
+strongest predictor of departmental prestige (book publications). This,
+again, is consistent with the thesis that departmental prestige is
+primarily rooted in networks of association and social exchange, and
+only secondarily in differences among departments in scholarly
+productivity.</p>
+<p>The fifth model is intended as a check against the possibility that
+the OLS estimators may be inconsistent or biased on account of the
+recursivity in the relation between social capital and departmental
+prestige—that is, that they suffer from simultaneity bias. Earlier I
+argued that social capital can be understood as the socialstructural
+foundation of departmental prestige, but I also argued that social
+capital is reproduced or accumulated through hiring decisions that favor
+the employment of PhDs from already prestigious departments. This
+implies some degree of feedback whereby social actions influenced by
+perceptions of departmental prestige serve to reproduce the unequal
+distribution of social capital. Within the framework of OLS regression,
+recursive relationships of this kind can lead to inconsistent parameter
+estimates because the explanatory variable that is subject to such
+feedback will not be independent of the disturbance in the equation.</p>
+<p>Instrumental variable estimation is a common method for dealing with
+bias and inconsistency induced by a correlation between an independent
+variable and the disturbance (Davidson and MacKinnon 1993; Greene
+1993).<sup>23</sup> In our case, instrumental variable estimation calls
+for another variable that is correlated with social capital but
+uncorrelated with the disturbance. More specifically, we require a
+variable that can theoretically be claimed to have no direct causal
+impact on departmental prestige (i.e., any impact must be mediated by
+other variables in the equation) and that is not itself recursively
+caused by departmental prestige. Here I propose faculty size as such a
+variable. From the standpoint of the theory advanced here, the number of
+faculty in a department should be correlated with social capital (and
+therefore indirectly associated with departmental prestige) for the
+reason that a large faculty increases the number of interdepartmental
+links that can be created and maintained by a department. Apart from
+this, no other compelling theoretical reason has been established for a
+direct association between faculty size and departmental prestige.
+Finally, it is theoretically plausible to assert that departmental
+prestige has no recursive effect on faculty size.</p>
+<p>Model 5 presents the instrumental variable estimates. The results are
+consistent with the findings of the previous model. As is typical in
+instrumental variable regression, there is a modest increase in the
+standard error associated with the social capital variable, but
+otherwise the two models are virtually identical. This adds to our
+confidence that the strong and highly significant effect associated with
+social capital in the estimation of departmental prestige cannot be
+attributed to distortions introduced by simultaneity bias.</p>
+<p>The findings reported in Table 4 remain robust across a variety of
+alternative specifications of the regression model and various
+transformations of the independent variables. Because of the correlation
+among different measures of scholarly productivity, the inclusion or
+exclusion of one such measure in the regression model often has small
+effects on the coefficients associated with other measures. For example,
+more parsimonious specifications of regression models 4 and 5, in which
+the three NRC productivity measures are omitted, yield slightly larger
+coefficients for the weighted article publications and book publications
+variables.<sup>24</sup> Similarly, experimenting with different
+transformations of the independent variables sometimes yields a modest
+increase in the coefficient associated with one productivity measure,
+but this usually comes at the expense of the variance explained by other
+such measures.<sup>25</sup> Regardless of the specification of the
+regression model, social capital alone remains a much stronger predictor
+of departmental prestige than any combination of productivity
+measures.</p>
+<p>As a further test of the robustness of the model, I also conducted a
+parallel analysis in which I substituted for the dependent variable a
+second, slightly different, measure of departmental prestige reported in
+the NRC study. This second measure asks respondents to evaluate
+departments in terms of the “effectiveness of the program in educating
+research scholars/scientists” rather than the “scholarly quality of
+program faculty.” The results of this analysis are virtually identical
+to those reported above. Social capital alone accounts for 81 percent of
+the variance in prestige rankings among sociology departments, compared
+with 53 percent for all measures of scholarly productivity combined.
+Productivity measures add little to the explanation of departmental
+prestige beyond what is accounted for by social capital. When both
+social capital and productivity measures are included in the same
+regression model, the beta weight for social capital is 5.8 times as
+large as that of the next strongest predictor of departmental
+prestige.</p>
+<h2 id="comparable-findings-for-other-disciplines">COMPARABLE FINDINGS
+FOR OTHER DISCIPLINES</h2>
+<p>The preceding analysis provides compelling evidence for the thesis
+that prestige rankings within the discipline of sociology are
+fundamentally an effect of the location of departments within
+disciplinary networks of association and social exchange. It is
+conceivable, however, that processes of social closure and the
+accumulation of social capital might play a larger role in the
+reproduction of status inequality within sociology than is true in other
+academic disciplines. To evaluate this possibility, I compiled and
+analyzed comparable data on departmental prestige and the
+interdepartmental exchange of PhDs for two other academic disciplines:
+history and political science.</p>
+<p>The choice of these two disciplines was largely dictated by the
+availability of data. Most academic professional associations do not
+publish periodic directories of departmental faculty identifying the
+institution where each faculty member received his or her PhD. The
+practice is quite rare within the natural sciences, but more common
+among the social and behavioral sciences. Among the larger and more
+established social science disciplines, neither economics nor psychology
+publishes directories of this kind, but history and political science
+do. Analyzing comparable data for these two additional disciplines
+should provide a reasonable test of whether the patterns identified for
+sociology are general to the social and behavioral sciences. Whether
+they apply with equal force to the natural sciences or the humanities
+deserves further study.<sup>26</sup></p>
+<p>Using data from the American Historical Association’s Guide to
+Departments of History (1994–1995) and the American Political Science
+Association’s Graduate Faculty and Programs in Political Science (1995),
+I constructed PhD exchange matrices for history and political science
+following the same method described earlier for sociology. The matrix
+for history includes 108 PhD-granting departments and the matrix for
+political science includes 94 PhDgranting departments.<sup>27</sup>
+Bonacich’s eigenvector centrality index was applied to these matrices to
+measure the social capital of each PhD-granting department within these
+disciplines. Departmental prestige ratings for history and political
+science were taken from the latest NRC survey (Goldberger, Maher, and
+Flattau 1995), along with three measures of faculty productivity:
+article publications, citations, and research support.</p>
+<p>Tables 5 and 6 reports the coefficients for a series of regression
+models used to estimate the prestige ratings of graduate departments of
+sociology, history, and political science that are similar to those
+reported in Table 4 for sociology alone. The main difference between the
+regression models in Table 4 and those in Tables 5 and 6 is that the
+latter omit the more refined measures of faculty productivity developed
+by Keith and Babchuk (1998) for sociology, since comparable measures are
+not available for either history or political science. This means that
+the regressions in Tables 5 and 6 likely underestimate the association
+between faculty productivity and departmental prestige for history and
+political science. Comparisons with sociology on the three basic NRC
+productivity measures should, however, suffice to tell us whether these
+disciplines are roughly comparable or dramatically different in this
+regard.</p>
+<p>There are some interesting differences in the prestige hierarchies of
+these three academic disciplines. Compared with sociology, status
+inequality in the placement of PhDs is somewhat more pronounced in
+history and political science. Five top history programs account for 39
+percent of all PhDs employed in PhD-granting departments within the
+discipline, compared with 34 percent for political science and 32
+percent for sociology. Twenty top history programs account for 77
+percent of all such PhDs, compared with 74 percent for political science
+and 69 percent for sociology. Departmental inbreeding is also more
+pronounced among elite history and political science departments.
+Internal hires account for 31 percent of the faculty in the 5 topranked
+history departments, compared with 21 percent in the 5 top-ranked
+political science departments and 10 percent in the 5 top-ranked
+sociology departments.</p>
+<p>As shown in Model 1 of Table 5, there is also a slightly stronger
+association between departmental prestige and the three NRC productivity
+measures for history and political science than there is for sociology.
+The three productivity measures account for 42 percent of the variance
+in prestige for political science, compared with 34 percent for history
+and 29 percent for sociology. This could signal the stricter application
+of meritocratic standards within history and political science compared
+with sociology, or it could simply indicate a closer match between these
+three specific measures of faculty productivity and the forms of
+academic performance that are most highly regarded within history and
+political science.</p>
+<p>Despite these differences, there is one pattern that is virtually
+identical across all three disciplines: a strong association between
+social capital and departmental prestige. As shown in regression Model
+2, social capital alone explains</p>
+<p>Table 5. Unstandardized Coefficients from the Regression of
+Departmental Prestige on Selected Characteristics of Graduate
+Departments of Sociology, History, and Political Science: Models 1 and
+2</p>
+<table>
+<tbody>
+<tr>
+<td rowspan="2">Independent Variable</td>
+<td colspan="3">Model 1</td>
+<td colspan="3">Model 2</td>
+</tr>
+<tr>
+<td>Sociology (OLS)</td>
+<td>History (OLS)</td>
+<td>Political Science (OLS)</td>
+<td>Sociology (OLS)</td>
+<td>History (OLS)</td>
+<td>Political Science (OLS)</td>
+</tr>
+<tr>
+<td>Social Capital</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>1.359*** (.061)</td>
+<td>1.373*** (.062)</td>
+<td>1.335*** (.061)</td>
+</tr>
+<tr>
+<td>Article Publications</td>
+<td>.040(.124)</td>
+<td>1.334*** (.101)</td>
+<td>.271(.161)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Citations</td>
+<td>.059*(.023)</td>
+<td>.064(.034)</td>
+<td>.116**(.040)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Research Grants</td>
+<td>.022**(.007)</td>
+<td>.031(.023)</td>
+<td>.027*(.011)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Constant</td>
+<td>1.821</td>
+<td>1.710</td>
+<td>1.786</td>
+<td>-.469</td>
+<td>-.205</td>
+<td>-.284</td>
+</tr>
+<tr>
+<td>Multiple R</td>
+<td>.555</td>
+<td>.600</td>
+<td>.663</td>
+<td>.918</td>
+<td>.907</td>
+<td>.917</td>
+</tr>
+<tr>
+<td>Adjusted R^2</td>
+<td>.285</td>
+<td>.342</td>
+<td>.421</td>
+<td>.842</td>
+<td>.821</td>
+<td>.838</td>
+</tr>
+</tbody>
+</table>
+<p>Note: Numbers in parentheses are standard errors; N = 94 for
+sociology and political science; N = 108 for history. OLS = ordinary
+least squares.</p>
+<ul>
+<li>p &lt; .05; ** p &lt; .01; *** p &lt; .001 (two-tailed tests)</li>
+</ul>
+<p>82–84 percent of the variance in departmental prestige for each of
+the three disciplines. Indeed, across the three disciplines, the near
+perfect match in the regression coefficients and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi mathvariant="normal">R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\mathrm { R } ^ { 2 }</annotation></semantics></math>
+for the social capital variable is quite striking.</p>
+<p>Model 3 reveals that measures of faculty productivity add relatively
+little (2–5 percent) to the explained variance over and above what is
+accounted for by social capital alone. Even allowing for the fact that
+more refined measures of faculty productivity for history and political
+science should perform somewhat better than the three NRC measures, it
+seems unlikely that such productivity measures would eclipse social
+capital as the strongest predictor of departmental prestige. Model 4
+shows that these results remain basically unchanged when an instrumental
+variable is substituted for the original social capital measure. The
+regression results for history and political science are thus consistent
+with those for sociology, indicating that the importance of social
+capital for departmental prestige is not unique to sociology.</p>
+<p>Table 6. Unstandardized Coefficients from the Regression of
+Departmental Prestige on Selected Characteristics of Graduate
+Departments of Sociology, History, and Political Science: Models 3 and
+4</p>
+<table>
+<tbody>
+<tr>
+<td rowspan="2">Independent Variable</td>
+<td colspan="3">Model 3</td>
+<td colspan="3">Model 4</td>
+</tr>
+<tr>
+<td>Sociology (OLS)</td>
+<td>History (OLS)</td>
+<td>Political Science (OLS)</td>
+<td>Sociology (IV)</td>
+<td>History (IV)</td>
+<td>Political Science (IV)</td>
+</tr>
+<tr>
+<td>Social Capital</td>
+<td>1.249*** (.064)</td>
+<td>1.255*** (.069)</td>
+<td>1.172*** (.062)</td>
+<td>1.272*** (.095)</td>
+<td>1.444*** (.096)</td>
+<td>1.286*** (.081)</td>
+</tr>
+<tr>
+<td>Article Publications</td>
+<td>.074 (.054)</td>
+<td>.482** (.146)</td>
+<td>.207** (.072)</td>
+<td>.075 (.055)</td>
+<td>.353* (.157)</td>
+<td>.201** (.074)</td>
+</tr>
+<tr>
+<td>Citations</td>
+<td>.014 (.010)</td>
+<td>-.016 (.017)</td>
+<td>.005 (.019)</td>
+<td>.013 (.011)</td>
+<td>-.028 (.018)</td>
+<td>-.016 (.020)</td>
+</tr>
+<tr>
+<td>Research Grants</td>
+<td>.004 (.003)</td>
+<td>.014 (.011)</td>
+<td>.017** (.005)</td>
+<td>.004 (.003)</td>
+<td>.012 (.012)</td>
+<td>.016** (.005)</td>
+</tr>
+<tr>
+<td>Constant</td>
+<td>-.525</td>
+<td>-.303</td>
+<td>-.344</td>
+<td>-.569</td>
+<td>-.606</td>
+<td>-.552</td>
+</tr>
+<tr>
+<td>Multiple R</td>
+<td>.932</td>
+<td>.921</td>
+<td>.943</td>
+<td>.932</td>
+<td>.915</td>
+<td>.940</td>
+</tr>
+<tr>
+<td>Adjusted R2</td>
+<td>.863</td>
+<td>.843</td>
+<td>.884</td>
+<td>.863</td>
+<td>.831</td>
+<td>.879</td>
+</tr>
+</tbody>
+</table>
+<p>Note: Numbers in parentheses are standard errors; N = 94 for
+sociology and political science; N = 108 for history. OLS = ordinary
+least squares; IV = instrumental variable.</p>
+<ul>
+<li>p &lt; .05; ** p &lt; .01; *** p &lt; .001 (two-tailed tests)</li>
+</ul>
+<h2 id="discussion">DISCUSSION</h2>
+<p>I have elaborated and defended a conception of academic prestige that
+views status differences among academic departments as mainly rooted in
+processes of social closure and the accumulation of social capital.
+Status inequalities among departments are correlated with and reinforced
+by differences in scholarly productivity, and it is doubtful whether
+academic status hierarchies could maintain their legitimacy if this
+condition were not satisfied. Nevertheless, departmental prestige is not
+simply or primarily a matter of scholarly productivity—at least not
+within the discipline of sociology. This thesis may be viewed as
+heretical by some; however, it is consistent with some of the most
+well-established and widely accepted principles of social
+stratification. It is also consistent with a growing body of empirical
+evidence on the importance of social capital for status inequality and
+status attainment in a variety of other institutional and occupational
+contexts (Portes 1998; Lin 1999, 2001).<sup>28</sup></p>
+<p>The conception of academic prestige proposed in this paper helps to
+clarify anomalies encountered in the research based on the more
+conventional view. The less than perfect association between scholarly
+productivity and departmental prestige makes better sense once we
+recognize that, although the display of scholarly virtuosity is a norm
+that is strongly encouraged and supported within prestigious
+departments, it is not the ultimate guarantee of their social status.
+The puzzling association between faculty size and departmental prestige
+is also more comprehensible if faculty size is understood as a resource
+that facilitates the creation and maintenance of an extended network of
+interdepartmental relations, both through the hiring of PhDs from other
+departments and through the training of PhDs for employment in other
+departments. Finally, the incredible stability of departmental prestige
+rankings over long historical periods is more intelligible once we
+appreciate the self-reproducing capacity of social capital. The
+advantage that prestigious departments enjoy in the placement of their
+PhDs translates into a cumulative advantage in the maintenance and
+expansion of interdepartmental networks. This complements and reinforces
+other forms of cumulative advantage that have been identified in the
+literature.</p>
+<p>Evidence that academic status hierarchies are reproduced through
+processes of social closure and the accumulation of social capital
+should deepen our appreciation of just how impervious to change such
+hierarchies can be. In Bourdieu’s theory, the unequal distribution and
+self-reproducing capacity of social capital is a powerful source of
+social inertia—perhaps even more so than the ownership of economic
+capital, which, at least, is subject to the vicissitudes of the market.
+This is consistent with Weber’s (1968:938) observation that
+stratification by status tends to be associated with social stasis,
+whereas the ascendance of market forces (and stratification by class) is
+more commonly associated with social change. A glance at Table 1, which
+shows the prestige ranking of sociology departments in seven different
+studies conducted between 1925 and 1993, should suffice to demonstrate
+just how effective processes of social closure and the reproduction of
+social capital can be in insulating academic status hierarchies from the
+winds of social, economic, and intellectual change.</p>
+<p>What then accounts for occasional shifts in the prestige rankings of
+sociology departments over the decades? As noted previously, research
+shows that such changes in prestige rankings cannot be explained by
+changes in scholarly productivity (Baldi 1994; Keith and Babchuk 1998).
+The theory of departmental prestige proposed in this paper implies that
+significant shifts</p>
+<p>in departmental prestige rankings must be the result of the
+forfeiture or acquisition of a substantial volume of social capital, but
+how does this occur? Although a thorough investigation of this question
+exceeds the scope of this paper, several logical possibilities present
+themselves. A department can suffer devastating internecine conflict,
+leading a substantial number of senior faculty members to depart for
+other universities, taking with them a share of the department’s social
+capital. This occurred at Minnesota in the 1950s following F. Stuart
+Chapin’s retirement after 29 years as department head (Martindale
+1976:237) and at Columbia in the wake of the 1968 student strike (Clark
+1996:200), leading both departments to drop significantly in the
+prestige rankings.<sup>29</sup> Alternatively, a department (especially
+if it is located in an already eminent university) can acquire the
+resources to recruit a substantial number of senior faculty from the
+most prestigious departments, thereby purchasing a share of those
+departments’ accumulated social capital. This is the strategy followed
+by Berkeley in the 1950s, enabling it to establish itself as a
+top-ranked department within a few years of its founding (Marx 1984:649;
+Alford 1998:6).<sup>30</sup> Other departments have attempted to emulate
+this strategy in more recent years with varying degrees of success. In
+the absence of sizable migrations of well-connected senior faculty,
+shifts in the prestige rankings of academic departments are likely to be
+small and gradual.</p>
+<p>Another characteristic of social capital that helps to insulate it
+from challenge or usurpation is the opacity of the motives implicated in
+the exchanges by which social capital is reproduced and expanded
+(Bourdieu 1986:242–3). As contrasted with economic capital, where the
+selfinterest of persons seeking to reproduce and expand their capital is
+obvious to all, the exchanges by which social capital is accumulated
+assume an appearance of disinterestedness—for example, a dedication to
+art-for-art’s sake or the advancement of science. The recourse to such
+motives is necessitated by the uncertainty that surrounds transactions
+involving social capital, which tend to be characterized by unspecified
+obligations, uncertain time horizons, and the possible violation of
+reciprocity expectations (Portes 1998:4). In the face of such
+uncertainty, egotistical calculation alone cannot be counted upon to
+motivate sufficient investment in social capital. Consequently, although
+it is appropriate to characterize the behavior by which individual
+faculty or departments seek to expand their social capital (and,
+thereby, enhance their prestige within the discipline) as strategic or
+instrumental, these strategies are typically embedded within, and
+subjectively experienced as indistinguishable from, a normative
+commitment to universalistic principles. This opacity (or duality) of
+motives has obvious advantages for the legitimacy of academic status
+hierarchies and helps to explain why such hierarchies have rarely been
+subjected to the kind of sustained critical scrutiny that sociologists
+have directed toward other forms of institutionalized inequality. This
+study, by seeking to elucidate the under lying structural basis of
+academic prestige hierarchies, is intended as a contribution to that
+kind of critical and reflexive sociological undertaking.</p>
+<h2 id="appendix">APPENDIX</h2>
+<p>Table A.—Correlations, Means, and Standard Deviations of
+Variables</p>
+<table>
+<tbody>
+<tr>
+<td>Variable</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td>Mean</td>
+<td>SD</td>
+</tr>
+<tr>
+<td>1. Departmental Prestige</td>
+<td>.92***</td>
+<td>.41***</td>
+<td>.47***</td>
+<td>.46***</td>
+<td>.68***</td>
+<td>.60***</td>
+<td>.63***</td>
+<td>2.61</td>
+<td>1.00</td>
+</tr>
+<tr>
+<td>2. Social Capital</td>
+<td>—</td>
+<td>.30**</td>
+<td>.37***</td>
+<td>.39***</td>
+<td>.61***</td>
+<td>.48***</td>
+<td>.67***</td>
+<td>2.26</td>
+<td>.67</td>
+</tr>
+<tr>
+<td>3. Article Publications</td>
+<td>—</td>
+<td>—</td>
+<td>.71***</td>
+<td>.48***</td>
+<td>.39***</td>
+<td>.38**</td>
+<td>.29**</td>
+<td>2.14</td>
+<td>1.04</td>
+</tr>
+<tr>
+<td>4. Citations</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>.39***</td>
+<td>.37***</td>
+<td>.52***</td>
+<td>.30**</td>
+<td>5.50</td>
+<td>5.32</td>
+</tr>
+<tr>
+<td>5. Research Grants</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>.56***</td>
+<td>.42***</td>
+<td>.12</td>
+<td>17.05</td>
+<td>14.16</td>
+</tr>
+<tr>
+<td>6. Weighted Article Publications</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>.54***</td>
+<td>.21*</td>
+<td>.67</td>
+<td>.64</td>
+</tr>
+<tr>
+<td>7. Book Publications</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>.14</td>
+<td>.75</td>
+<td>.52</td>
+</tr>
+<tr>
+<td>8. Faculty Size (ln)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>2.97</td>
+<td>.42</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&lt;</mo><mi>.</mi><mn>0</mn><mn>5</mn><mo>;</mo></mrow><annotation encoding="application/x-tex">p &lt; . 0 5 ;</annotation></semantics></math>
+**
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&lt;</mo><mi>.</mi><mn>0</mn><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">p &lt; . 0 1 .</annotation></semantics></math>
+; *** p &lt; .001 (two-tailed tests)</li>
+</ul>
+<h2 id="references">REFERENCES</h2>
+<p>Alford, Robert R. 1998. The Craft of Inquiry. New York: Oxford
+University Press.</p>
+<p>Allen, Michael Patrick. 1990. “The ‘Quality’ of Journals of Sociology
+Reconsidered.” ASA Footnotes 18:4–5.</p>
+<p>Allison, Paul D., J. Scott Long, and Tad K. Krauze. 1982. “Cumulative
+Advantage and Inequality in Science.” American Sociological Review
+47:615–25.</p>
+<p>American Historical Association. 1994–95. Guide to Departments of
+History. Washington, DC: American Historical Association.</p>
+<p>American Political Science Association. 1995. Graduate Faculty and
+Programs in Political Science. Washington, DC: American Political
+Science Association.</p>
+<p>American Sociological Association. 1995. Guide to Graduate
+Departments of Sociology. Washington, DC: American Sociological
+Association.</p>
+<p>Anheier, Helmut K., Jurgen Gerhards, and Frank P. Romo. 1995. “Forms
+of Social Capital and Social Structure in Cultural Fields: Examining
+Bourdieu’s Social Topography.” American Journal of Sociology
+100:859–903.</p>
+<p>Baldi, Stephane. 1994. “Changes in the Stratification Structure of
+Sociology: 1964–1992.” American Sociologist 25:28–43.</p>
+<p>. 1995. “Prestige Determinants of First Academic Job for New
+Sociology PhDs 1985–1992.” Sociological Quarterly 36: 777–89.</p>
+<p>Baltzell, E. Digby. 1964. The Protestant Establishment: Aristocracy
+and Caste in America. New York: Random House.</p>
+<p>Bearman, Peter. 1997. “Generalized Exchange.” American Journal of
+Sociology 102:1383–1415.</p>
+<p>Belsley, David A., Edwin Kuh, and Roy E. Welsch. 1980. Regression
+Diagnostics. New York: Wiley.</p>
+<p>Berelson, Bernard. 1960. Graduate Education in the United States. New
+York: McGraw-Hill.</p>
+<p>Bonacich, Phillip. 1972. “Factoring and Weighting Approaches to
+Status Scores and Clique</p>
+<p>Identification.” Journal of Mathematical Sociology 2:113–120.</p>
+<p>—. 1987. “Power and Centrality: A Family of Measures.” American
+Journal of Sociology 92:1170–82.</p>
+<p>Borgatti Stephen P. and Martin G. Everett. 1999. “Models of
+Core/Periphery Structures.” Social Networks 21:375–95.</p>
+<p>Borgatti, Stephen P., Martin G. Everett, and Linton C. Freeman. 1999.
+UCINET 5 for Windows: Software for Social Network Analysis. Natick, MA:
+Analytic Technologies.</p>
+<p>Bourdieu, Pierre. 1986. “The Forms of Capital.” Pp. 241–258 in
+Handbook of Theory and Research for the Sociology of Education, edited
+by John G. Richardson. New York: Greenwood.</p>
+<p>Bourdieu, Pierre and Loic J. D. Wacquant. 1992. An Invitation to
+Reflexive Sociology. Chicago, IL: University of Chicago Press.</p>
+<p>Bulmer, Martin. 1984. The Chicago School of Sociology:
+Institutionalization, Diversity, and the Rise of Sociological Research.
+Chicago, IL: University of Chicago Press.</p>
+<p>Burke, Delores L. 1988. The New Academic Marketplace. New York:
+Greenwood.</p>
+<p>Cannadine, David. 1990. The Decline and Fall of the British
+Aristocracy. New Haven, CT: Yale University Press.</p>
+<p>Caplow, Theodore and Reece McGee. 1958. The Academic Marketplace.
+Garden City, NY: Doubleday.</p>
+<p>Cartter, Allan Murray. 1966. An Assessment of Quality in Graduate
+Education. Washington, DC: American Council on Education.</p>
+<p>Clark, Terry Nichols. 1996. “Clientelism and Universalism: Columbia
+Sociology under Lazarsfeld and Merton.” Tocqueville Review
+17:183–205.</p>
+<p>Clemens, Elisabeth S., Walter Powell, Kris McIlwaine, and Dina
+Okamoto. 1996. “Careers in Print: Books, Journals and Scholarly
+Reputations.” American Journal of Sociology 101:433–94.</p>
+<p>Clemente, Frank and Richard B. Sturgis. 1974.</p>
+<p>“Quality of Department of Doctoral Training and Research
+Productivity.” Sociology of Education 47: 287–99.</p>
+<p>Cole, Jonathan R. and Stephen Cole. 1973. Social Stratification in
+Science. Chicago: University of Chicago Press.</p>
+<p>Coser, Lewis A., Charles Kadushin, and Walter Powell. 1982. Books:
+The Culture and Commerce of Publishing. New York: Basic Books.</p>
+<p>Crane, Diana. 1965. “Scientists at Major and Minor Universities: A
+Study in Productivity and Recognition.” American Sociological Review
+30:699–714.</p>
+<p>. 1967. “The Gatekeepers of Science: Some Factors Affecting the
+Selection of Articles for Scientific Journals.” American Sociologist
+2:195–201.</p>
+<p>. 1970. “The Academic Marketplace Revisited.” American Journal of
+Sociology 75:953–64.</p>
+<p>Davidson, Russell and James G. MacKinnon. 1993. Estimation and
+Inference in Econometrics. New York: Oxford University Press.</p>
+<p>Dolan, W. Patrick. 1976. The Ranking Game: The Power of the Academic
+Elite. Lincoln, NE: University of Nebraska Press.</p>
+<p>Elton, Charles and S. A. Rodgers. 1971. “Physics Department Ratings:
+Another Evaluation.” Science 174:568.</p>
+<p>Elton, Charles and H. A. Rose. 1972. “What Are the Ratings Rating?”
+American Psychologist 27:199.</p>
+<p>Goldberger, Marvin L., Brendan A. Maher, and Pamela Ebert Flattau.
+1995. Research-Doctorate Programs in the United States: Continuity and
+Change. Washington, DC: National Academy Press.</p>
+<p>Greene, William H. 1993. Econometric Analysis. 2d ed. New York:
+Macmillan.</p>
+<p>Gross, George R. 1970. “The Organization Set: A Study of Sociology
+Departments.” American Sociologist 5: 25–29.</p>
+<p>Hagstrom, Warren O. 1971. “Inputs, Outputs, and the Prestige of
+University Science Departments.” Sociology of Education 44:375–97.</p>
+<p>Hanneman, Robert A. 2001. “The Prestige of PhD Granting Departments
+of Sociology.” Connections 24:68–77.</p>
+<p>Hargens, Lowell L. and Grant M. Farr. 1973. “An Examination of Recent
+Hypotheses about Institutional Inbreeding.” American Journal of
+Sociology 78:1381–402.</p>
+<p>Hargens, Lowell L. and Warren Hagstrom. 1967. “Sponsored and Contest
+Mobility of American Academic Scientists.” Sociology of Education
+40:24–38.</p>
+<p>—. 1982. “Scientific Consensus and Academic Status Attainment
+Patterns.” Sociology of Education 55:183–96.</p>
+<p>Harvey, Lee. 1987. Myths of the Chicago School of Sociology.
+Brookfield, VT: Avbury/Gower.</p>
+<p>Hubbell, C. H. 1965. “An Input-Output Approach to Clique
+Identification.” Sociometry 28:377–99.</p>
+<p>Hughes, Raymond M. 1925. A Study of the Graduate Schools of America.
+Oxford, OH: Miami University Press.</p>
+<p>. 1934. Report of Committee on Graduate Instruction. Washington, DC:
+American Council on Education.</p>
+<p>Jacobs, David. 1999. “Ascription or Productivity? The Determinants of
+Departmental Success in the NRC Quality Ratings.” Social Science
+Research 28:228–39.</p>
+<p>Jones, Lyle V., Gardner Lindzey, and Porter E. Coggeshall. 1982. An
+Assessment of Research-Doctorate Programs in the United States.
+Washington, DC: National Academy Press.</p>
+<p>Katz, L. 1953. “A New Status Index Derived from Sociometric
+Analysis.” Psychometrika 18:39–43.</p>
+<p>Keith, Bruce. 1994. “The Institutional Structure of Eminence:
+Alignment of Prestige among Intra-University Academic Departments.”
+Sociological Focus 27:363–80.</p>
+<p>Keith, Bruce and Nicholas Babchuk. 1994. “A Longitudinal Assessment
+of Productivity in Prominent Sociology Journals and Departmental
+Prestige.” American Sociologist 25: 4–27.</p>
+<p>. 1998. “The Quest for Institutional Recognition: A Longitudinal
+Analysis of Scholarly Productivity and Academic Prestige among Sociology
+Departments.” Social Forces 76:1495–1533.</p>
+<p>Kenniston, Hayward. 1959. Graduate Study and Research in the Arts and
+Sciences. Philadelphia, PA: University of Pennsylvania Press.</p>
+<p>Klass, Morton. 1980. Caste: The Emergence of the South Asian Social
+System. Philadelphia, PA: Institute for the Study of Human Issues.</p>
+<p>Knoke, David and Ronald S. Burt. 1983. “Prominence.” Pp. 195–222 in
+Applied Network Anaylsis, edited by Ronald S. Burt and Michael J. Minor.
+Beverly Hills, CA: Sage.</p>
+<p>Lin, Nan. 1999. “Social Networks and Status Attainment.” Annual
+Review of Sociology 25:467–87.</p>
+<p>. 2001. Social Capital: A Theory of Social Structure and Action. New
+York: Cambridge University Press.</p>
+<p>Long, J. Scott. 1978. “Productivity and Academic Position in the
+Scientific Career.” American Sociological Review 43:889–908.</p>
+<p>Long, J. Scott, Paul D. Allison, and Robert McGinnis. 1979. “Entrance
+into the Academic Career.” American Sociological Review 44:816–30.</p>
+<p>Long, J. Scott and Mary Frank Fox. 1995. “Scientific Careers:
+Universalism and Particularism.” Annual Review of Sociology
+21:45–71.</p>
+<p>Long, J. Scott and Robert McGinnis. 1981.</p>
+<p>Weber, Max. 1946 [1916]. “India: The Brahman and the Castes.” Pp.
+396–415 in From Max Weber: Essays in Sociology, edited by H. H. Gerth
+and C. Wright Mills. New York: Oxford University Press. . 1968
+[1921/1922]. Economy and Society. 2 volumes. Edited by Guenther Roth and
+Claus Wittich. Berkeley, CA: University of California Press.</p>
+<p>“Organizational Context and Scientific Productivity.” American
+Sociological Review 46: 422–42.</p>
+<p>Martindale, Don. 1976. The Romance of a Profession: A Case History in
+the Sociology of Sociology. St. Paul, MN: Windflower.</p>
+<p>Marx, Gary T. 1984. “Role Models and Role Distance: A Remembrance of
+Erving Goffman.” Theory and Society 13:649–62.</p>
+<p>McGee, Reece. 1960. “The Function of Institutional Inbreeding.”
+American Journal of Sociology 65:483–88.</p>
+<p>McGinnis, Robert and J. Scott Long. 1988. “Entry into Academia:
+Effects of Stratification, Geography and Ecology.” Pp. 28–51 in Academic
+Labor Markets and Careers, edited by D. Breneman and T. Youn. New York:
+Falmer.</p>
+<p>Merton, Robert K. 1968. “The Matthew Effect in Science.” Science 159:
+56–63.</p>
+<p>. 1973 [1942]. “The Normative Structure of Science.” Pp. 267–78 in
+The Sociology of Science, edited by Norman W. Storer. Chicago, IL:
+University of Chicago Press.</p>
+<p>National Research Council. 1963. Doctorate Production in United
+States Universities, 1920–1962. Washington, DC: National Academy of
+Sciences.</p>
+<p>Podolny, Joel M. 1993. “A Status-based Model of Market Competition.”
+American Journal of Sociology 98:829–72.</p>
+<p>. 1994. “Market Uncertainty and the Social Character of Economic
+Exchange.” Administrative Science Quarterly 39:458–83.</p>
+<p>. 2001. “Networks as the Pipes and Prisms of the Market.” American
+Journal of Sociology 107:33–60.</p>
+<p>Portes, Alejandro. 1998. “Social Capital: Its Origins and
+Applications in Modern Sociology.” Annual Review of Sociology
+24:1–24.</p>
+<p>Powell, Walter. 1985. Getting into Print: The Decision- Making
+Process in Scholarly Publishing. Chicago, IL: University of Chicago
+Press.</p>
+<p>Reskin, Barbara F. 1977. “Scientific Productivity and the Reward
+Structure of Science.” American Sociological Review 42:491–504.</p>
+<p>. 1979. “Academic Sponsorship and Scientist Careers.” Sociology of
+Education 52:129–146.</p>
+<p>Reynolds, H. T. 1977. The Analysis of Cross-Classifications. New
+York: Free Press.</p>
+<p>Roose, Keith D. and Charles J. Anderson. 1970. A Rating of Graduate
+Programs. Washington, DC: American Council on Education.</p>
+<p>Shamblin, Don H. 1970. “Prestige and the Sociology Establishment.”
+American Sociologist 5:154–56.</p>
+<p>Sharma, Ursula. 1999. Caste. Buckingham, England: Open University
+Press.</p>
+<p>Shichor, David. 1970. “Prestige of Sociology Departments and the
+Placing of New PhDs.” American Sociologist 5:157–60.</p>
+<p>Sibley, Eldridge. 1963. The Education of Sociologists in the United
+States. New York: Russell Sage Foundation.</p>
+<p>Smelser, Neil J. and Robin Content. 1980. The Changing Academic
+Market. Berkeley, CA: University of California Press.</p>
+<p>Swartz, David. 1997. Culture and Power: The Sociology of Pierre
+Bourdieu. Chicago, IL: University of Chicago Press.</p>
+<p>Toennies, Ferdinand. 1966 [1931]. “Estates and Classes.” Pp. 12–21 in
+Class, Status, and Power, edited by Reinhard Bendix and Semour Martin
+Lipset. 2d ed. New York: Free Press.</p>
+<p>Turner, Stephen Park and Jonathan H. Turner. 1990. The Impossible
+Science: An Institutional Analysis of American Sociology. Newbury Park,
+CA: Sage Publications.</p>
+<p>Warner, W. Lloyd. 1960. Social Class in America. New York: Harper
+&amp; Row.</p>
+<p>Wasserman, Stanley and Katherine Faust. 1994. Social Network
+Analysis: Methods and Applications. New York: Cambridge University
+Press.</p>
+<p>Zuckerman, Harriet. 1970. “Stratification in American Science.”
+Sociological Inquiry 40:235–257.</p>
+<p>. 1988. “The Sociology of Science.” Pp. 511–574 in Handbook of
+Sociology, edited by Neil J. Smelser. Newbury Park, CA: Sage
+Publications.</p>
+</body>
+</html>
